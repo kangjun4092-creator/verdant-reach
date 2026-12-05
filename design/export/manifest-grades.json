@@ -1,0 +1,128 @@
+[
+ {
+  "id": "items6_bow",
+  "file": "design/export/items6_bow.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 6
+ },
+ {
+  "id": "items6_dagger",
+  "file": "design/export/items6_dagger.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 6
+ },
+ {
+  "id": "items6_armor",
+  "file": "design/export/items6_armor.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 6
+ },
+ {
+  "id": "items6_boots",
+  "file": "design/export/items6_boots.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 6
+ },
+ {
+  "id": "items6_ring",
+  "file": "design/export/items6_ring.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 6
+ },
+ {
+  "id": "items6_necklace",
+  "file": "design/export/items6_necklace.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 6
+ },
+ {
+  "id": "weapon_bow_g1",
+  "file": "design/export/weapon_bow_g1.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 3
+ },
+ {
+  "id": "weapon_bow_g2",
+  "file": "design/export/weapon_bow_g2.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 3
+ },
+ {
+  "id": "weapon_bow_g3",
+  "file": "design/export/weapon_bow_g3.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 3
+ },
+ {
+  "id": "weapon_bow_g4",
+  "file": "design/export/weapon_bow_g4.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 3
+ },
+ {
+  "id": "weapon_bow_g5",
+  "file": "design/export/weapon_bow_g5.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 3
+ },
+ {
+  "id": "weapon_bow_g6",
+  "file": "design/export/weapon_bow_g6.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 3
+ },
+ {
+  "id": "weapon_dagger_g1",
+  "file": "design/export/weapon_dagger_g1.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 1
+ },
+ {
+  "id": "weapon_dagger_g2",
+  "file": "design/export/weapon_dagger_g2.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 1
+ },
+ {
+  "id": "weapon_dagger_g3",
+  "file": "design/export/weapon_dagger_g3.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 1
+ },
+ {
+  "id": "weapon_dagger_g4",
+  "file": "design/export/weapon_dagger_g4.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 1
+ },
+ {
+  "id": "weapon_dagger_g5",
+  "file": "design/export/weapon_dagger_g5.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 1
+ },
+ {
+  "id": "weapon_dagger_g6",
+  "file": "design/export/weapon_dagger_g6.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 1
+ }
+]

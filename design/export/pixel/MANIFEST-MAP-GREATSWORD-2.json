@@ -1,0 +1,91 @@
+{
+ "_readme": "대검 2차 통합용 초안(12/05). _new_ids를 MANIFEST-MAP.json(또는 assets/manifest.json)에 병합. src·assets는 수정하지 않음. 이펙트 항목은 pixelfx-export.mjs --apply와 같은 필드. setgear_greatsword는 setgear_bow와 같은 규격(24x24 x 7칸, 칸 = SETS 인덱스).",
+ "_new_ids": {
+  "fx_wfx_rune_greatsword": {
+   "id": "fx_wfx_rune_greatsword",
+   "file": "design/export/pixelfx/fx_wfx_rune_greatsword.png",
+   "frameW": 41,
+   "frameH": 23,
+   "frames": 36,
+   "fps": 15,
+   "loop": true,
+   "px": 1,
+   "pivot": [
+    18,
+    13
+   ],
+   "light": true,
+   "src": "pixelfx:gs-heavy"
+  },
+  "fx_wfx_pillar_greatsword": {
+   "id": "fx_wfx_pillar_greatsword",
+   "file": "design/export/pixelfx/fx_wfx_pillar_greatsword.png",
+   "frameW": 35,
+   "frameH": 37,
+   "frames": 48,
+   "fps": 15,
+   "loop": true,
+   "px": 1,
+   "pivot": [
+    17,
+    32
+   ],
+   "light": true,
+   "src": "pixelfx:gs-heavy"
+  },
+  "fx_wfx_aura_greatsword": {
+   "id": "fx_wfx_aura_greatsword",
+   "file": "design/export/pixelfx/fx_wfx_aura_greatsword.png",
+   "frameW": 42,
+   "frameH": 41,
+   "frames": 36,
+   "fps": 15,
+   "loop": true,
+   "px": 1,
+   "pivot": [
+    21,
+    34
+   ],
+   "light": true,
+   "src": "pixelfx:gs-heavy"
+  },
+  "fx_wfx_shock_greatsword": {
+   "id": "fx_wfx_shock_greatsword",
+   "file": "design/export/pixelfx/fx_wfx_shock_greatsword.png",
+   "frameW": 74,
+   "frameH": 37,
+   "frames": 19,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    37,
+    22
+   ],
+   "light": true,
+   "src": "pixelfx:gs-heavy"
+  },
+  "fx_wfx_halo_greatsword": {
+   "id": "fx_wfx_halo_greatsword",
+   "file": "design/export/pixelfx/fx_wfx_halo_greatsword.png",
+   "frameW": 31,
+   "frameH": 19,
+   "frames": 54,
+   "fps": 15,
+   "loop": true,
+   "px": 1,
+   "pivot": [
+    16,
+    10
+   ],
+   "light": true,
+   "src": "pixelfx:gs-heavy"
+  },
+  "setgear_greatsword": {
+   "file": "design/export/pixel/setgear_greatsword.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 7
+  }
+ }
+}

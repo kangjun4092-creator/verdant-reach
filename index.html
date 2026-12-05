@@ -1,0 +1,380 @@
+<!doctype html>
+<!-- index.html — #app(논리 960x540, 웹 전용 가로 16:9) 안에 캔버스(필드·오버레이) + DOM HUD 레이어 틀. 스타일은 이 파일 안(<style>)에 둔다. -->
+<!-- 한계: HUD 위치(px)는 src/data.js HUD_RECTS·PANEL과 같은 값이어야 한다(두 군데). #app은 main.js fit()이 창에 맞춰 transform: scale로 키우고 줄인다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>버던트 리치 (Verdant Reach) - 탑뷰 픽셀아트 방치형 RPG</title>
+<meta name="description" content="초록 숲을 누비는 리네와 함께 자동 전투·스킬 소환·장비 강화로 성장하는 탑뷰 픽셀아트 방치형 RPG. 브라우저에서 바로 플레이.">
+<!-- 12/06 공유 미리보기. TODO(배포 후): og:image·og:url은 배포 주소가 정해지면 절대 URL로 바꾼다(예: https://<배포 주소>/thumbnail.png). 지금은 상대 경로(배포 루트의 thumbnail.png, 원본 design/export/thumbnail/thumbnail.png 1200x630) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="버던트 리치 (Verdant Reach)">
+<meta property="og:description" content="초록 숲을 누비는 리네와 함께 자동 전투·스킬 소환·장비 강화로 성장하는 탑뷰 픽셀아트 방치형 RPG.">
+<meta property="og:image" content="thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="버던트 리치 (Verdant Reach)">
+<meta name="twitter:description" content="초록 숲을 누비는 리네와 함께 자동 전투·스킬 소환·장비 강화로 성장하는 탑뷰 픽셀아트 방치형 RPG.">
+<meta name="twitter:image" content="thumbnail.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<style>
+  /* ✏️ 수정 포인트: 색은 design/ART.md 2장. 패널 #1F2A44, 테두리 #2C3A5C, 라임 #9BE22D. 좌표는 논리 px(960x540 기준) */
+  /* 가정: 글자는 논리 px 기준 HUD 14~18px, 패널 14px(1280x720 창에서 약 0.67배 x 2 = 실제 18~24px). 시스템 글꼴 유지 */
+  html,body{margin:0;height:100%;background:#0B0F1A;overflow:hidden;touch-action:manipulation;overscroll-behavior:none;font-family:Pretendard,Galmuri11,system-ui,sans-serif;color:#F2F5FA;user-select:none}
+  #app{position:absolute;left:0;top:0;width:960px;height:540px;transform-origin:0 0;background:#141B2D;overflow:hidden}
+  #field,#over{position:absolute;left:0;top:0;width:960px;height:540px}
+  #over{pointer-events:none;z-index:20}   /* 보스 경고·배너: 입력을 막지 않는다 */
+  #ui{position:absolute;inset:0;pointer-events:none}
+  #ui>*{position:absolute;pointer-events:auto}
+  button{font:inherit;color:inherit;cursor:pointer}
+  button:hover{filter:brightness(1.25)}
+  kbd{font:700 11px system-ui,sans-serif;color:#A9B4C8;background:#0B0F1A;border:1px solid #2C3A5C;border-radius:3px;padding:0 3px;line-height:14px}
+  /* 상단 바(0~48): 좌 스테이지·챕터·레벨·XP / 가운데 보스 게이지 / 우 재화 */
+  #top{left:0;top:0;width:960px;height:48px;background:#141B2D;border-bottom:2px solid #2C3A5C;box-sizing:border-box;box-shadow:0 3px 0 #0B0F1A;pointer-events:none}
+  #top .l{position:absolute;left:12px;top:3px;width:316px;white-space:nowrap}
+  #stage{font-weight:800;font-size:18px;color:#9BE22D}#chapter{font-size:14px;color:#A9B4C8;margin-left:6px}
+  /* 스테이지 선택 버튼(S)·반복 사냥 배지(E1): 상단 바 안이라 #top의 pointer-events:none을 버튼만 되살린다 */
+  #stagesel{pointer-events:auto;margin-left:5px;height:20px;padding:0 5px;font-size:12px;font-weight:800;background:#1F2A44;border:1px solid #4FA7D8;border-radius:4px;vertical-align:2px;line-height:16px}#stagesel.on{background:#4FA7D8;color:#141B2D}#stagesel kbd{padding:0 2px;line-height:12px;font-size:10px}
+  #farmbadge{margin-left:5px;padding:0 5px;font-size:12px;font-weight:800;color:#141B2D;background:#2CE8F5;border-radius:4px;vertical-align:2px}#farmbadge[hidden]{display:none}
+  #xptxt{font-size:12px;font-weight:700;color:#A9B4C8;margin-left:5px;vertical-align:middle}
+  #lv{font-size:14px;font-weight:700;display:inline-block;width:52px}
+  #xp{display:inline-block;width:160px;height:10px;background:#0B0F1A;border:1px solid #2C3A5C;vertical-align:middle}#xpfill{height:100%;background:#9BE22D;width:0}
+  #top .r{position:absolute;right:12px;top:12px;display:flex;gap:18px;font-size:16px;font-weight:700;line-height:20px}
+  .ico{image-rendering:pixelated;vertical-align:middle}
+  .cico{display:inline-block;margin-right:5px;vertical-align:middle;line-height:0}
+  .cico:empty{width:12px;height:12px;border:1px solid #1A1C2C;margin-right:6px}   /* 아이콘이 없을 때 임시 네모 */
+  .cico.g:empty{background:#FFCD4B}.cico.m:empty{background:#B6FF3B}.cico.s:empty{background:#94B0C2}
+  #boss{left:330px;top:4px;width:300px;height:40px;box-sizing:border-box;padding:3px 8px;background:#1F2A44;border:2px solid #2C3A5C;border-radius:6px;pointer-events:none}
+  #boss[hidden]{display:none}
+  #bossname{font-size:14px;font-weight:700;text-align:center;line-height:16px}
+  #bossbar{height:10px;background:#0B0F1A;margin-top:3px}#bossfill{height:100%;background:#E43B44;width:100%}
+  #boss.rage{animation:blink .5s steps(2) infinite}@keyframes blink{50%{border-color:#FFCD4B}}
+  /* 왼쪽 미션 버튼(x 8~64, y 56~104). 온라인 아이콘(이벤트·랭킹·우편)은 13장에 따라 없앰 */
+  #side{left:8px;top:56px;width:56px;display:flex;flex-direction:column;gap:8px}
+  .round.on{color:#141B2D;background:#9BE22D;border-color:#9BE22D}
+  .badge{position:absolute;right:-8px;top:-8px;width:16px;height:16px;border-radius:8px;background:#E43B44;border:2px solid #F2F5FA;color:#fff;font:900 11px/14px system-ui,sans-serif;font-style:normal;text-align:center}.badge[hidden]{display:none}
+  /* 등급 프레임 아이콘(ui.js gradeFrame): 테두리 = --c(data.js GRADE_COLOR), 안쪽 광택 그라데이션, SS 이상 발광(.glow), SSS 깜빡임(.blink). 아이콘 없으면 글자 */
+  .gf{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;box-sizing:content-box;border:2px solid var(--c);border-radius:6px;vertical-align:middle;overflow:hidden;
+      background:linear-gradient(155deg,rgba(255,255,255,.22),rgba(255,255,255,0) 42%),radial-gradient(circle at 50% 62%,color-mix(in srgb,var(--c) 38%,#141B2D),#0B0F1A 90%)}
+  .gf b{font-size:11px;font-weight:800;color:var(--c);white-space:nowrap}
+  .gf.glow{box-shadow:0 0 6px var(--c),inset 0 0 5px var(--c)}
+  .gf.blink{animation:gfb 1s steps(2) infinite}@keyframes gfb{50%{border-color:#FFFFFF;box-shadow:0 0 11px var(--c),inset 0 0 8px var(--c)}}
+  .sic{display:block;image-rendering:pixelated}
+  .psv{display:block;flex:none}   /* 패시브 임시 도트 아이콘(ui.js passiveSvg) */
+  .round{position:relative;width:56px;height:48px;border-radius:10px;background:#1F2A44;border:2px solid #2C3A5C;box-shadow:0 3px 0 #0B0F1A;font-size:13px;font-weight:700;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+  /* 버프 아이콘(우측 상단 아래 x 856~952, y 52~84) */
+  #buffs{right:8px;top:52px;width:96px;display:flex;flex-direction:row-reverse;gap:4px;pointer-events:none}
+  .bf{position:relative;width:30px;height:30px;box-sizing:border-box;border:2px solid #FFCD4B;border-radius:6px;background:#1F2A44;display:flex;align-items:center;justify-content:center;font-size:11px}
+  .bf span{position:absolute;right:1px;bottom:-2px;font-size:12px;font-weight:800;text-shadow:0 0 2px #0B0F1A,0 0 2px #0B0F1A}
+  .bf.end{animation:bfend .25s steps(2) infinite}@keyframes bfend{50%{opacity:.25}}
+  /* 오른쪽 세로 탭 메뉴(x 896~952, y 96~368) */
+  #tabs{left:896px;top:96px;width:56px;display:flex;flex-direction:column;gap:8px}
+  #tabs button{height:48px;background:#1F2A44;border:2px solid #2C3A5C;border-radius:8px;box-shadow:0 3px 0 #0B0F1A;font-size:15px;font-weight:700;color:#F2F5FA;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+  #tabs button.on{color:#141B2D;background:#9BE22D;border-color:#9BE22D}#tabs button.on kbd{color:#141B2D;background:#B6FF3B}
+  /* 하단 가운데 스킬 바(x 318~638, y 464~532): 스킬 5칸(1~5). 스킬은 항상 자동 발동(오토 버튼 없음), 누르면 수동 발동. 무기 스왑 버튼 없음(장비 탭에서 교체) */
+  #skills{left:322px;top:470px;display:flex;gap:8px;pointer-events:none}
+  /* 스킬 버튼(E1 가독성): 아이콘 뒤 밝은 남색 배경, 쿨타임 = 어두운 시계 방향 스윕(.cdw, 알파 0.35 = ui.js CD_MAX_ALPHA, --a = 지난 시간 각도) + 오른쪽 아래 작은 숫자(12px 외곽선),
+     준비 완료 = 라임 테두리 발광(.ready) + 짧은 펄스(.pulse), 시전 순간 흰 번쩍임(.castfx). ✏️ 수정 포인트: 색·알파·애니 길이 */
+  .skill{position:relative;width:56px;height:56px;border-radius:10px;background:radial-gradient(circle at 50% 40%,#5B82C8,#34508C 72%,#2A4174);border:2px solid #5C7DB8;box-shadow:0 3px 0 #0B0F1A;padding:0;pointer-events:auto;overflow:hidden}
+  .skill .ico{position:absolute;left:6px;top:6px}.skill.locked .ico{opacity:.35}.skill b{position:relative;font-size:14px}.skill.locked{border-color:#2C3A5C;color:#A9B4C8;background:#1F2A44}.skill.locked b{font-size:11px}
+  .skill kbd,.btn kbd{position:absolute;left:2px;top:2px;z-index:3}
+  .skill .cdw{position:absolute;inset:0;display:none;background:conic-gradient(transparent 0deg var(--a,0deg),rgba(11,15,26,.35) var(--a,0deg) 360deg);z-index:1;pointer-events:none}
+  .skill.cd .cdw{display:block}
+  .skill i{position:absolute;right:3px;bottom:2px;display:none;font:800 12px/12px system-ui,sans-serif;font-style:normal;color:#FFFFFF;text-shadow:-1px 0 #0B0F1A,1px 0 #0B0F1A,0 -1px #0B0F1A,0 1px #0B0F1A,0 0 3px #0B0F1A;z-index:3;pointer-events:none}
+  .skill.cd i{display:block}
+  .skill.ready{border-color:#B6FF3B;box-shadow:0 3px 0 #0B0F1A,0 0 7px #B6FF3B,inset 0 0 6px rgba(182,255,59,.45)}
+  .skill.pulse{animation:skp .45s ease-out}@keyframes skp{0%{transform:scale(1)}40%{transform:scale(1.1);box-shadow:0 0 16px #E8FF9A,inset 0 0 10px #B6FF3B}100%{transform:scale(1)}}
+  .skill.castfx::after{content:'';position:absolute;inset:0;background:#FFFFFF;opacity:0;animation:skc .3s ease-out;z-index:2;pointer-events:none}@keyframes skc{0%{opacity:.85}100%{opacity:0}}
+  .btn{position:absolute;width:56px;height:56px;border-radius:10px;background:#1F2A44;border:2px solid #2C3A5C;box-shadow:0 3px 0 #0B0F1A;font-size:13px;font-weight:800;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:14px}
+  .btn span{font-size:12px}.btn .ico{flex:none}
+  .btn:active,.round:active,.skill:active,#tabs button:active{transform:translateY(1px);box-shadow:none}
+  /* 하단 왼쪽 보스 조작(x 8~268, y 454~532): 처치 n/20(반복 사냥 = ∞ 아이콘 + 문구) + 자동 진행(G) + [보스 도전] 버튼(B, 자동 진행 OFF 전용, ui.js·stage.js challengeView) */
+  #kills{left:12px;top:456px;width:252px;height:20px;background:#0B0F1A;border:1px solid #2C3A5C;box-sizing:border-box;font-size:13px;font-weight:800;line-height:18px;text-align:center;pointer-events:none}#killfill{position:absolute;left:0;top:0;height:100%;background:#4BB482;width:0}#killtxt{position:relative}
+  #kills.boss #killfill{background:#E43B44;width:100%!important}
+  #killinf{display:none;position:relative;font:900 18px/16px system-ui,sans-serif;font-style:normal;color:#2CE8F5;margin-right:6px;vertical-align:-2px;text-shadow:0 0 4px #2CE8F5}
+  #kills.inf #killinf{display:inline}#kills.inf #killfill{background:#2B6F8C}
+  /* 보물 던전 HUD: 같은 자리(처치 n/20 줄 + 아래 버튼)에서 층·남은 시간·[포기]로 바뀐다 */
+  #vhud{position:absolute;left:12px;top:456px;width:252px;height:20px;background:#0B0F1A;border:2px solid #2C3A5C;box-sizing:border-box;display:flex;align-items:center;gap:6px;padding:0 4px;font:800 12px/16px system-ui,sans-serif;pointer-events:none}#vhud[hidden]{display:none}
+  #vbar{flex:1;height:10px;background:#141B2D;border:1px solid #2C3A5C;position:relative;overflow:hidden}#vfill{position:absolute;left:0;top:0;height:100%;background:#FFCD4B}#vhud.low #vfill{background:#E43B44}#vhud.low #vtime{color:#FF5A64}
+  #vquit{left:12px;top:482px;width:120px;height:46px;font-size:14px}#vquit[hidden]{display:none}
+  .round .tk{background:#FFCD4B;color:#141B2D;border-color:#141B2D}.round span{font-size:12px}
+  #autoboss{left:12px;top:482px;width:120px;height:46px;font-size:14px}#autoboss.on{background:#9BE22D;color:#141B2D;border-color:#9BE22D}#autoboss.farm{border-color:#2CE8F5;color:#2CE8F5}
+  /* 비활성(회색, 처치 n/20) → 활성 빨강([보스 도전]). ✏️ 수정 포인트: 색·점멸 속도 */
+  #challenge{left:140px;top:482px;width:124px;height:46px;font-size:14px;background:#2A3248;border-color:#4A5678;color:#7D89A6;cursor:default}#challenge[hidden]{display:none}#challenge small{font-size:11px;color:inherit}#challenge b{padding-left:14px}
+  #challenge:not(:disabled){background:#E43B44;border-color:#FFCD4B;color:#FFFFFF;cursor:pointer}
+  #challenge.blink{animation:chb .6s steps(2) infinite}@keyframes chb{50%{filter:brightness(1.35);box-shadow:0 0 10px #FFCD4B,0 3px 0 #0B0F1A}}
+  /* 탭 패널: 우측(위치는 ui.js가 data.js PANEL로 적용). 머리(제목·닫기) + 스크롤 본문 */
+  #sheet{display:flex;flex-direction:column;background:rgba(31,42,68,.97);border:2px solid #2C3A5C;border-radius:8px;box-sizing:border-box;box-shadow:0 4px 0 #0B0F1A;font-size:14px;z-index:4}
+  #sheet[hidden]{display:none}
+  #sheet .head{display:flex;align-items:center;justify-content:space-between;padding:4px 6px 4px 12px;border-bottom:2px solid #2C3A5C;flex:none}
+  #sheettitle{font-size:16px;color:#9BE22D}
+  #sheetclose{width:72px;height:32px;background:#141B2D;border:2px solid #2C3A5C;border-radius:6px;font-size:13px;font-weight:700}
+  #sheetbody{flex:1;overflow-y:auto;padding:8px 10px}
+  #sheet .stats{font-weight:700;color:#9BE22D;padding:2px 0 8px}#sheet .sub{font-size:13px;color:#A9B4C8;margin-top:2px}#sheet small{font-size:12px;color:#A9B4C8;display:block}
+  #sheet .empty{padding:12px;color:#A9B4C8;text-align:center}#sheet .empty.big{font-size:20px;font-weight:700;padding-top:140px}
+  #sheet .slots{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+  #sheet .slots button,#sheet .row,#sheet .act{min-height:40px;background:#141B2D;border:2px solid #2C3A5C;border-radius:6px;padding:3px 8px;font-size:14px;font-weight:700}
+  #sheet .slots button.on,#sheet .row.on{border-color:#9BE22D}
+  #sheet .slots .slot{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;padding:5px 2px}#sheet .slots .slot small{white-space:nowrap;font-size:11px}   /* 장비 칸 5개(무기·갑옷·신발·반지·목걸이) 한 줄 */
+  #sheet .slots.s4{grid-template-columns:repeat(4,1fr)}#sheet .slots.s4 .slot{position:relative}#sheet .slots.s4 .slot b{font-size:12px;white-space:nowrap}#sheet .slots.s4 .slot kbd{position:absolute;left:3px;top:3px}#sheet .slots.s4 .slot:disabled{opacity:.55;cursor:default}   /* 10A 스킬 슬롯 4칸 */
+  #sheet .synth .ok{color:#9BE22D}#sheet .synth .no{color:#E8828A}#sheet .skprobs{margin-top:8px}#sheet .skprobs summary{cursor:pointer;font-weight:700;color:#9BE22D}#sheet .skprobs .probs{margin-top:6px;font-size:12px}
+  .skill.empty{background:#1F2A44;border-style:dashed;border-color:#3A4A6C}
+  /* 무기 강화 이펙트 미리보기(ui.js wfxIcon, 단계 = feel.js weaponFxStage): s1 반짝임, s2 + 등급 색 외곽 발광(--w), s3 + 불꽃 반짝임, s4 강한 오라 맥동. wflash = 강화 성공 번쩍임 */
+  .wfx{position:relative;display:inline-flex;flex:none;border-radius:7px}
+  .wfx::after,.wfx.s3::before,.wfx.s4::before,.wfx.s5::before,.wfx.s6::before{content:'';position:absolute;right:0;top:0;width:7px;height:7px;background:#FFFFFF;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:wsp 1.3s ease-in-out infinite;pointer-events:none;z-index:1}
+  .wfx.s0::after{display:none}
+  .wfx.s3::before,.wfx.s4::before,.wfx.s5::before,.wfx.s6::before{right:auto;top:auto;left:1px;bottom:1px;background:#FFB347;animation-delay:.6s}
+  .wfx.s2,.wfx.s3{box-shadow:0 0 6px var(--w),0 0 2px var(--w)}
+  .wfx.s4,.wfx.s5,.wfx.s6{box-shadow:0 0 12px var(--w),0 0 4px var(--w),inset 0 0 6px var(--w);animation:wau 1s ease-in-out infinite}
+  .wfx.s6{outline:1px solid #FFFFFF;outline-offset:1px}
+  .wfx.wflash{animation:wfl .4s ease-out}
+  @keyframes wsp{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1.15)}}
+  @keyframes wau{50%{box-shadow:0 0 18px var(--w),0 0 6px var(--w),inset 0 0 9px var(--w)}}
+  @keyframes wfl{0%{filter:brightness(3) drop-shadow(0 0 8px #FFFFFF)}100%{filter:none}}
+  #sheet .row .gf{margin-right:8px}#sheet .row em{flex:1;font-style:normal}
+  #sheet .dhead{display:flex;gap:10px;align-items:center}#sheet .merge{display:flex;align-items:center;gap:6px;margin-top:6px}
+  #sheet .list{margin:8px 0;display:flex;flex-direction:column;gap:4px}
+  #sheet .row{display:flex;justify-content:space-between;align-items:center;text-align:left}#sheet .row span{color:#A9B4C8;font-size:13px}
+  #sheet .detail{background:#141B2D;border:2px solid #2C3A5C;border-radius:6px;padding:8px 10px}
+  #sheet .btns{display:flex;gap:6px;margin-top:8px}#sheet .btns .act{flex:1}
+  #sheet .act{background:#2C3A5C}#sheet .act.off{opacity:.5;cursor:default}
+  #sheet .skrow{display:flex;align-items:center;gap:8px;background:#141B2D;border:2px solid #2C3A5C;border-radius:6px;padding:5px 8px;margin-bottom:5px}
+  #sheet .skrow .ico{flex:none}
+  #sheet .skrow.lock{opacity:.6}#sheet .skinfo{flex:1}#sheet .skrow .act{width:84px;flex:none}
+  #sheet .skrow.nope .gf{filter:grayscale(1) brightness(.7)}#avport{display:inline-block;width:22px;height:22px;vertical-align:middle;margin-right:4px}#avport .sic{border-radius:4px}
+  #sheet .skrow.pick{border-color:#9BE22D}#sheet .petinfo{background:none;border:0;text-align:left;padding:0;color:inherit}#sheet .petinfo .sub{display:block}
+  #sheet .col{display:flex;flex-direction:column;gap:4px;width:84px;flex:none}#sheet .col .act{width:84px}#sheet .btns .act.on{border-color:#9BE22D}#sheet .tag{width:84px;text-align:center;line-height:40px;border-radius:6px;font-size:14px}
+  #sheet .bar{height:8px;background:#0B0F1A;margin:4px 0}#sheet .bar div{height:100%;background:#9BE22D}
+  #sheet .chhead{margin:8px 0 4px;font-size:14px}#sheet .chhead small{display:inline;margin-left:6px}
+  #sheet .sgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+  #sheet .sc{height:36px;padding:0;background:#141B2D;border:2px solid #2C3A5C;border-radius:5px;font-size:13px;font-weight:800;line-height:13px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  #sheet .sc small{font-size:9px;color:inherit;line-height:10px}#sheet .sc.bn{border-color:#8C5A2C}#sheet .sc.top{border-color:#FFCD4B;color:#FFCD4B}#sheet .sc.cur{background:#9BE22D;color:#141B2D;border-color:#9BE22D}
+  #sheet .sc.lock{color:#4A5678;cursor:default;background:repeating-linear-gradient(135deg,#141B2D 0 5px,#1A2238 5px 10px);filter:none}
+  #sheet .probs{display:flex;flex-wrap:wrap;gap:3px 10px;font-size:13px;font-weight:700}#sheet .probs .z{color:#5A6784;font-weight:400}#sheet .sumcard{margin-bottom:8px}
+  #sheet .rate .warnc{color:#FFCD4B}#sheet .rtab{display:inline}#sheet .rtab summary{display:inline;cursor:pointer;color:#7FE3FF;font-size:11px}#sheet .rtab .probs{font-size:11px;gap:2px 8px;margin-top:2px}#sheet .rtab .probs .on{color:#FFCD4B}
+  /* 소환 카테고리 선택(E2): 카드 2x2(12/04: 그림 52px·여백 축소 → 패널 안에서 스크롤 없이 4장 전부·천장 줄까지 보임) — 대표 그림·이름·한 줄 설명·보유 젬. 소환 화면 머리: [뒤로]·제목·젬 */
+  #sheet .sumcats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  #sheet .sumcat{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 6px 7px;background:#141B2D;border:2px solid #2C3A5C;border-radius:8px;text-align:center}
+  #sheet .sumcat:hover{border-color:#9BE22D;background:#1A2440}#sheet .sumcat>b{font-size:15px;line-height:18px}#sheet .sumcat small{line-height:14px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#sheet .sumcat em{font-style:normal;font-size:12px;color:#FFCD4B;font-weight:800}
+  #sheet .catpic{width:52px;height:52px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:radial-gradient(#2C3A5C,#141B2D 70%)}#sheet .catpic b{font-size:20px;color:#9BE22D}
+  #sheet .sumhead{display:flex;align-items:center;gap:10px;margin-bottom:8px}#sheet .sumhead .act{min-height:34px;padding:2px 10px;flex:none}#sheet .sumhead b{flex:1;font-size:17px}#sheet .sumhead span{color:#9BE22D;font-weight:700}
+  /* 장비·스킬 탭 아이템창(ui.js equipHtml·skillHtml, #sheet.inv): 어두운 갈색 둥근 패널 + 상단 탭(선택 = 주황) + 우측 상단 재화(#sheetcur) + 6열 정사각 칸(테두리 = 등급색 --c) + 고정 머리(.invtop)·고정 바닥 상세(.idetail).
+     ✏️ 수정 포인트: 갈색 #2B1D14/#3D2A1C/#1E140D, 테두리 #5C4029/#6B4A2E, 주황 #E8822C/#FFB347. 도트 아이콘은 assets 교체 시 그대로 따라감 */
+  #sheetcur{margin-left:auto;margin-right:8px;display:flex;gap:10px;align-items:center;font-size:13px;font-weight:800;color:#FFD58A;white-space:nowrap}#sheetcur:empty{display:none}#sheetcur span{display:flex;align-items:center;gap:3px}
+  #sheet.inv{background:rgba(43,29,20,.98);border:3px solid #6B4A2E;border-radius:14px;box-shadow:0 4px 0 #120B06,inset 0 0 0 2px #1A110B}
+  #sheet.inv .head{border-bottom-color:#5C4029}#sheet.inv #sheettitle{color:#FFB347}#sheet.inv #sheetclose{background:#1E140D;border-color:#5C4029}
+  #sheet.inv #sheetbody{scrollbar-width:thin;scrollbar-color:#6B4A2E #1E140D}#sheet.inv .empty{color:#C9B497}
+  #sheet .invtop{position:sticky;top:-8px;z-index:3;background:#2B1D14;margin:-8px -10px 6px;padding:7px 10px 6px;border-bottom:2px solid #1A110B}
+  #sheet .invtabs{display:flex;gap:4px;margin-bottom:6px}
+  #sheet .invtabs button{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;height:28px;padding:0 2px;background:#3D2A1C;border:2px solid #5C4029;border-radius:7px;font-size:13px;font-weight:800;color:#E8D5BC;white-space:nowrap}
+  #sheet .invtabs button.on{background:#E8822C;border-color:#FFB347;color:#1A0F08}
+  #sheet .wpchips{display:flex;gap:4px;margin:0 0 6px}#sheet .wpchips button{flex:1 1 0;height:26px;background:#2B1D12;border:2px solid #5C4029;border-radius:13px;font-size:12px;font-weight:800;color:#E8D5BC}#sheet .wpchips button.on{background:#E8822C;border-color:#FFB347;color:#1A0F08}
+  #sheet .sub.warn{color:#FFCD4B}
+  #sheet .invtabs .sort{flex:none;padding:0 5px;background:#1E140D;color:#FFD58A;font-size:12px}#sheet .invtabs .sort.on{background:#5C4029}
+  #sheet small.inl{display:inline;font-size:11px;color:inherit;margin-left:2px}
+  #sheet .eqrow{display:flex;gap:6px}   /* 장착 칸 묶음: 무기(1) | 방어구(갑옷·신발) | 악세(반지·목걸이), 묶음마다 작은 제목 + 세로 구분선 */
+  #sheet .eqg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;min-width:0;position:relative;padding-top:12px}#sheet .eqg.weapon{flex:1 1 0}#sheet .eqg.gear,#sheet .eqg.acc{flex:2 1 0}
+  #sheet .eqg+.eqg::before{content:'';position:absolute;left:-4px;top:2px;bottom:0;width:2px;background:#5C4029}
+  #sheet .eqgl{position:absolute;left:2px;top:0;font-size:10px;line-height:11px;font-weight:800;color:#E8A85C;letter-spacing:.5px;white-space:nowrap}
+  #sheet .igh{grid-column:1/-1;display:flex;align-items:center;gap:5px;height:16px;font-size:11px;font-weight:800;color:#E8A85C;border-bottom:1px solid #5C4029;margin-top:2px}#sheet .igh small{display:inline;font-size:10px;color:#C9B497}
+  #sheet .eqc{position:relative;display:flex;align-items:center;gap:3px;min-width:0;height:36px;padding:0 3px;background:#1E140D;border:2px solid var(--c,#4A3526);border-radius:8px;text-align:left}#sheet .eqc>span:last-child{display:flex;flex-direction:column;min-width:0;overflow:hidden}
+  #sheet .eqc small{font-size:10px;line-height:12px;color:#C9B497;white-space:nowrap}#sheet .eqc i{font:800 10px/12px system-ui,sans-serif;font-style:normal;color:#FFD58A;white-space:nowrap}
+  #sheet .eqc.none,#sheet .skc.none{border-style:dashed;border-color:#5C4029}#sheet .eqc .ph{display:block;flex:none;width:26px;height:26px;border-radius:5px;background:#120B06}
+  #sheet .eqc.on,#sheet .icell.on,#sheet .skc.on{box-shadow:0 0 0 2px #FFB347,0 0 8px #E8822C}
+  /* 세트 활성 반짝임(12/05 백로그 3): live(2부위↑) = 아이콘 위를 지나가는 1px 빛줄기 + 별 반짝임(세트 색 --c), full(5부위) = 테두리 맥동 + 더 잦은 반짝임. 도트 느낌 유지(steps) */
+  #sheet .setc.live{position:relative;overflow:hidden;border-color:var(--c)}
+  #sheet .setc.live::before{content:'';position:absolute;top:0;bottom:0;left:-6px;width:3px;background:var(--c);opacity:.55;transform:skewX(-20deg);animation:setsw 2.4s steps(16) infinite;pointer-events:none}
+  #sheet .setc.live::after{content:'';position:absolute;left:3px;top:1px;width:5px;height:5px;background:#FFFFFF;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:wsp 1.6s steps(4) infinite;pointer-events:none}
+  #sheet .setc.full{box-shadow:0 0 0 1px var(--c);animation:setfull 1.2s steps(3) infinite}
+  #sheet .setc.full::before{animation-duration:1.2s;opacity:.8}
+  #sheet .setc.full::after{animation-duration:.8s}
+  @keyframes setsw{0%{left:-6px}60%,100%{left:110%}}
+  @keyframes setfull{0%,100%{box-shadow:0 0 0 1px var(--c)}50%{box-shadow:0 0 0 2px var(--c)}}
+  @media (prefers-reduced-motion:reduce){#sheet .setc.live::before,#sheet .setc.live::after,#sheet .setc.full{animation:none}}
+  #sheet .setrow{display:flex;flex-wrap:wrap;gap:3px 6px;margin-top:4px;min-height:16px}#sheet .setc{display:inline-flex;align-items:center;gap:3px;padding:0 5px;height:16px;border:1px solid #5C4029;border-radius:8px;font-size:10px;color:#C9B497;white-space:nowrap}
+  #sheet .setc.live{border-color:var(--c);color:#FFE7B8;box-shadow:0 0 4px var(--c)}#sheet .setc b{font-weight:800}#sheet .setc i{font-style:normal;font-size:9px;width:11px;height:11px;line-height:11px;text-align:center;border-radius:50%;background:#120B06;color:#5C4029}#sheet .setc i.on{background:var(--c);color:#1A1C2C}
+  #sheet .setd{font-size:10px;line-height:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#sheet .setd .sic,#sheet .setc .sic{display:inline-block;vertical-align:middle}#sheet .setd b{color:var(--c);margin-left:2px}#sheet .setd span{margin-left:6px;color:#9A8A75;white-space:nowrap}#sheet .setd span.on{color:#9BE22D;font-weight:700}#sheet .idetail .sub.rate{font-size:11px}
+  /* 장비 옵션(12/05 백로그 6): 단계 배지(하/중/상/최상 색 --t) + 값. 재설정 후보 줄은 노란 점선 테두리 */
+  #sheet .sub.opts,#sheet .sub.reroll{display:flex;flex-wrap:wrap;gap:2px 6px;align-items:center;font-size:11px}#sheet .sub.opts>b,#sheet .sub.reroll>b{color:#E8D5BC;margin-right:2px}#sheet .opt{white-space:nowrap;color:#E8D5BC}#sheet .opt i{font-style:normal;font-size:9px;padding:0 2px;margin-right:2px;border:1px solid var(--t);color:var(--t)}#sheet .opt.none{color:#9A8A75}
+  /* 스킬 룬 줄(12/05 백로그 6): 룬 칩 = 색 마름모(--rc) + 이름 ×빈 개수 */
+  #sheet .sub.runes{display:flex;flex-wrap:wrap;gap:3px 6px;align-items:center;font-size:11px;margin-top:2px}#sheet .sub.runes>b{color:#E8D5BC}#sheet .rch{font-style:normal;color:var(--rc);margin-right:1px}#sheet .rlock,#sheet .rnone{color:#9A8A75}#sheet .rcur small{color:#C9B497}
+  #sheet .rbtn{font:inherit;font-size:11px;padding:1px 4px;background:#5C4029;border:1px solid #7A5636;color:#F2E4CF;cursor:pointer;white-space:nowrap}#sheet .rbtn.off,#sheet .rbtn:disabled{opacity:.45;cursor:default}#sheet .rlist{display:flex;flex-wrap:wrap;gap:3px}#sheet .rshard{color:#7FE3FF;display:flex;gap:4px;align-items:center}
+  #sheet .sub.reroll{border:1px dashed #FFCD4B;padding:3px 4px;margin-top:3px}#sheet .sub.reroll .btns{flex-basis:100%;margin-top:3px}
+  #sheet .xchg{display:flex;align-items:center;gap:4px;margin-top:4px;font-size:11px;font-weight:700;color:#C9B497}#sheet .xchg span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:inline-flex;align-items:center;gap:2px}#sheet .xchg button{height:30px;min-width:52px;padding:0 6px;background:#5C4029;border:1px solid #7A5636;border-radius:5px;font-size:11px;font-weight:800;color:#FFD58A}#sheet .xchg button:disabled{opacity:.4}
+  #sheet .invstat{font-size:11px;line-height:13px;font-weight:700;color:#FFD58A;margin-top:4px;text-align:center}
+  #sheet .igrid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}   /* 6열(패널 428 기준 칸 약 63px) — 한 화면에 더 많은 칸 */
+  #sheet .icell{position:relative;aspect-ratio:1;min-width:0;padding:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--c) 22%,#2B1D14),#1A110B 75%);border:2px solid var(--c);border-radius:8px}
+  #sheet .icell>span:last-child{position:absolute;left:0;right:0;bottom:1px;font-size:10px;font-weight:800;line-height:12px;color:#F2E6D4;text-shadow:0 0 2px #000,0 0 2px #000;white-space:nowrap}
+  #sheet .icell .gl{position:absolute;left:3px;top:1px;z-index:2;font:900 11px/12px system-ui,sans-serif;font-style:normal;color:var(--c);text-shadow:0 0 2px #000,0 0 2px #000}#sheet .icell .gl small{display:inline;font-size:9px;color:#FFD58A}
+  #sheet .icell em{position:absolute;right:2px;top:2px;z-index:2;padding:0 3px;border-radius:3px;font:900 9px/12px system-ui,sans-serif;font-style:normal;background:#E8822C;color:#1A0F08}
+  #sheet .icell em.nb{background:#E43B44;color:#FFFFFF}#sheet .icell em.up{background:#4BB482;color:#0B0F1A}
+  #sheet .icell.eq{background:radial-gradient(circle at 50% 42%,color-mix(in srgb,#E8822C 30%,#2B1D14),#1A110B 75%)}
+  #sheet .icell.lock .ico,#sheet .icell.lock .ab{filter:grayscale(1) brightness(.5)}#sheet .icell.lock>span:last-child{color:#8C7A64}
+  #sheet .ab{font-size:13px;font-weight:800;color:var(--c,#FFD58A)}
+  #sheet .idetail{max-height:130px;overflow-y:auto;scrollbar-width:thin;position:sticky;bottom:-8px;z-index:3;margin:8px -10px -8px;padding:7px 10px 8px;background:#3D2A1C;border-top:3px solid var(--c,#5C4029);box-shadow:0 -4px 8px rgba(0,0,0,.45)}
+  /* 12/06: 상세(.idetail)는 스크롤 칸(.invscroll) 밖 패널 바닥에 고정 높이로 둔다(오버레이 아님) — 목록은 남은 높이에서 계속 스크롤. 자세히(옵션·비용·확률)는 상세 안에서만 스크롤 */
+  #sheet.inv #sheetbody{display:flex;flex-direction:column;overflow:hidden;padding:0}#sheet.inv .invscroll{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;padding:8px 10px;scrollbar-width:thin;scrollbar-color:#6B4A2E #1E140D}#sheet.inv #sheetbody>.idetail{flex:none}
+  #sheet .invinfo.tail{margin-top:8px}#sheet .idetail{height:104px;max-height:none;position:static;margin:0;box-shadow:none;box-sizing:border-box;border-top:3px solid var(--c,#5C4029);padding:5px 10px 6px}#sheet .idetail.hint{display:flex;align-items:center;justify-content:center}   /* 3차 QA: 내용이 짧아도 상세 칸을 패널 맨 아래에 붙여 빈 공간이 생기지 않게 */
+  #sheet .idetail.hint{font-size:12px;color:#C9B497;text-align:center;padding:9px}
+  #sheet .idetail .dtxt{flex:1;min-width:0;font-size:13px;line-height:16px}#sheet .idetail .sub{font-size:12px;line-height:15px;margin-top:0;color:#D9C6AC}#sheet .idetail .dhead{align-items:flex-start}#sheet .idetail .dtxt small.inl{color:#C9B497}
+  #sheet .idetail .btns{margin-top:4px}#sheet .idetail .act{min-height:28px;padding:2px 4px;background:#5C4029;border-color:#7A5636;font-size:13px}#sheet .idetail .act small{font-size:10px;color:#E8D5BC}
+  #sheet .sklabel{font-size:12px;font-weight:700;color:#FFD58A;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#sheet .sklabel .pk{color:#FFB347}
+  #sheet .skslots{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+  #sheet .skc{position:relative;display:flex;flex-direction:column;align-items:center;gap:0;min-width:0;padding:3px 2px 2px;background:#1E140D;border:2px solid var(--c,#4A3526);border-radius:9px}
+  #sheet .skc kbd{position:absolute;left:2px;top:2px}#sheet .skc>b{font-size:10px;letter-spacing:-.4px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#sheet .skc small{font-size:10px;white-space:nowrap}
+  #sheet .skc .ph{display:block;width:32px;height:32px;border-radius:6px;background:#120B06}
+  #sheet .skc.pick{border-color:#FFB347;border-style:solid;background:#4A2E14;animation:skpk 1s ease-in-out infinite}@keyframes skpk{0%,100%{box-shadow:0 0 0 2px #E8822C,0 0 6px #E8822C}50%{box-shadow:0 0 0 2px #FFB347,0 0 14px #FFB347}}
+  #sheet .hint{font-size:11px;margin-top:4px;color:#C9B497;line-height:13px}
+  /* 소환 천장 표시(ui.js pityLines): 카테고리 카드 아래 작은 줄 */
+  #sheet .sumcat .pity{font-style:normal;font-size:11px;line-height:13px;color:#FFB347;font-weight:700}#sheet .pityl{color:#FFB347}
+  #modal{inset:0;background:rgba(11,15,26,.75);display:flex;align-items:center;justify-content:center;z-index:10}#modal[hidden]{display:none}
+  #modal .box{width:400px;max-height:480px;overflow-y:auto;background:#1F2A44;border:2px solid #9BE22D;border-radius:8px;padding:14px;box-sizing:border-box;font-size:15px}
+  #modal h3{margin:0 0 10px;font-size:20px;color:#9BE22D;text-align:center}#modal .reslist>div{padding:3px 0;border-bottom:1px solid #2C3A5C;display:flex;align-items:center;gap:6px}#modal em{color:#FFCD4B;font-style:normal;font-size:12px;font-weight:800}
+  #modal .sub{font-size:14px;color:#A9B4C8}
+  #modal .act{display:block;width:100%;min-height:44px;margin-top:12px;background:#9BE22D;color:#141B2D;border:0;border-radius:6px;font-weight:800;font-size:16px}
+  #modal .g-a b,#modal .g-s b{color:#FFCD4B}#modal .g-ss b,#modal .g-sss b{color:#E43B44}#modal .reslist .gf b{color:var(--c)}
+  #sfxcatch{inset:0;z-index:15;cursor:pointer}#sfxcatch[hidden]{display:none}   /* 소환 연출 중 입력 잠금 + 클릭 건너뛰기(그림은 #over) */
+  #toast{left:330px;top:396px;width:300px;text-align:center;padding:10px;font-size:15px;background:#1F2A44;border:2px solid #2C3A5C;border-radius:6px;box-sizing:border-box;opacity:0;transition:opacity .2s;pointer-events:none;z-index:5}
+  #testbox{position:fixed;left:4px;top:64px;z-index:99;background:rgba(0,0,0,.8);color:#fff;font:12px monospace;padding:4px 6px;white-space:pre-wrap}
+
+  /* ---- 12/05 HUD 리디자인(사용자 피드백 9): 도트 톤 패널 = 2px 테두리 + 1px 어두운 바깥선(이중선) + 안쪽 위 밝은 줄·아래 어두운 줄, 모서리 2px.
+     글자 = system-ui 굵게 + 숫자 고정폭(tabular-nums) + 1px 외곽선. 크기·위치는 HUD_RECTS 안(바깥선 포함). ✏️ 수정 포인트: --hp(패널)·--hl(테두리)·--ho(바깥선) */
+  #ui{--hp:#1A2338;--hl:#3A4A6C;--ho:#0B0F1A;font-variant-numeric:tabular-nums}
+  #top{background:linear-gradient(#1D2740,#141B2D);border-bottom:2px solid var(--hl);box-shadow:0 2px 0 var(--ho),inset 0 1px 0 rgba(255,255,255,.07)}
+  #top .l{top:4px}
+  #stage{text-shadow:0 1px 0 var(--ho)}
+  #lv{width:auto;min-width:44px;margin-right:6px;font-size:13px;font-weight:800;color:#F2F5FA;text-shadow:0 1px 0 var(--ho)}
+  #xp{position:relative;width:170px;height:14px;box-sizing:border-box;background:var(--ho);border:1px solid var(--hl);outline:1px solid var(--ho);border-radius:2px;overflow:hidden}
+  #xpfill{background:linear-gradient(#B6FF3B,#7CC21E);box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+  #xptxt{position:absolute;inset:0;margin:0;font:800 11px/12px system-ui,sans-serif;color:#FFFFFF;text-align:center;text-shadow:-1px 0 var(--ho),1px 0 var(--ho),0 -1px var(--ho),0 1px var(--ho)}
+  #top .r{top:11px;gap:8px;font-size:15px;line-height:22px}
+  #top .chip{min-width:84px;height:24px;box-sizing:border-box;padding:0 8px 0 4px;display:flex;align-items:center;justify-content:space-between;background:var(--ho);border:1px solid var(--hl);border-radius:2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+  #top .chip span:last-child{text-shadow:0 1px 0 #000}
+  /* 처치 위젯: 칼 아이콘 + 진행 바(5칸 눈금) + 글자 + 보스 표시(해골: 흐림 → 20처치 준비 = 금색 깜빡 → 보스전 = 빨강 맥동, 반복 사냥 = 숨김) */
+  #kills{display:flex;align-items:center;gap:4px;padding:0 3px;background:var(--hp);border:2px solid var(--hl);outline:1px solid var(--ho);border-radius:2px;line-height:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+  #kills .kico,#kills .kboss{display:block;flex:none;width:12px;height:12px}
+  #kills .kbar{position:relative;flex:1;height:12px;background:var(--ho);border:1px solid #2C3A5C;overflow:hidden}
+  #kills .kbar::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),rgba(11,15,26,.9) calc(25% - 1px) 25%);pointer-events:none}
+  #killfill{background:linear-gradient(#6BD8A2,#3C9A6C);box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+  #kills .ktxt{position:absolute;inset:0;z-index:1;font:800 11px/12px system-ui,sans-serif;color:#FFFFFF;text-align:center;white-space:nowrap;text-shadow:-1px 0 var(--ho),1px 0 var(--ho),0 -1px var(--ho),0 1px var(--ho)}
+  #killinf{font-size:13px;line-height:12px;vertical-align:0;margin-right:3px}
+  #kills .kbw{flex:none;color:#5A6680;line-height:0}
+  #kills.ready .kbw{color:#FFCD4B;animation:kbr .6s steps(2) infinite}@keyframes kbr{50%{color:#FFF3B0}}
+  #kills.boss .kbw{color:#FF5A64;animation:kbb .5s steps(2) infinite}@keyframes kbb{50%{color:#FFB0B5}}
+  #kills.farm .kbw{display:none}
+  /* 하단 스킬 바·좌하단 버튼: 같은 패널 톤(이중선·2px 모서리·안쪽 명암) */
+  .skill,.btn{border-radius:3px;outline:1px solid var(--ho);box-shadow:inset 0 2px 0 rgba(255,255,255,.12),inset 0 -3px 0 rgba(0,0,0,.3)}
+  .btn{background:linear-gradient(#24304C,var(--hp));border-color:var(--hl)}
+  .skill.ready{box-shadow:inset 0 2px 0 rgba(255,255,255,.12),inset 0 -3px 0 rgba(0,0,0,.3),0 0 7px #B6FF3B,inset 0 0 6px rgba(182,255,59,.45)}
+  .skill kbd,.btn kbd{border-radius:2px}
+  #sheet .sub.one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}   /* 한 줄 고정 설명(아바타 효과 등): 넘치면 말줄임, 전체는 title */
+  /* ---- 12/05 마감(사용자 추가 D): 탭 메뉴·미션 버튼·보스 게이지·일반 패널도 같은 도트 패널 톤(2~4px 모서리, 안쪽 명암 줄, 어두운 바깥선). 패널 본문은 가로 넘침 0(C) ---- */
+  #tabs button,.round{border-radius:4px;border-color:var(--hl);background:linear-gradient(#24304C,var(--hp));box-shadow:inset 0 2px 0 rgba(255,255,255,.1),inset 0 -3px 0 rgba(0,0,0,.3),0 2px 0 var(--ho)}
+  #tabs button.on,.round.on{background:linear-gradient(#B6FF3B,#8CD626);border-color:#D4FF8A}
+  #boss{border-radius:4px;border-color:var(--hl);background:var(--hp);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 0 0 1px var(--ho)}#bossbar{border:1px solid var(--ho)}
+  #sheet{border-radius:6px;border-color:var(--hl);box-shadow:0 0 0 1px var(--ho),0 4px 0 var(--ho),inset 0 1px 0 rgba(255,255,255,.06)}
+  #sheet .head{white-space:nowrap}#sheettitle{text-shadow:0 1px 0 var(--ho)}
+  #sheetbody{overflow-x:hidden;min-width:0}#sheetbody>*{max-width:100%;box-sizing:border-box}
+  #sheet .act,#sheet .row,#sheet .slots button{border-radius:4px}
+  #sheet button.act{white-space:nowrap}
+  /* ---- 12/05 백로그 4: 프롤로그 랜딩(landing.js) + 튜토리얼(tutui.js) + 설정 버튼. 도트 톤 = 이중 테두리(밝은 줄 + 먹색 + 라임), 모서리 2~4px. ✏️ 수정 포인트: 색·크기 ---- */
+  #top .r{align-items:center}
+  #setbtn{pointer-events:auto;width:28px;height:24px;padding:0;display:flex;align-items:center;justify-content:center;color:#D8E6F0;background:var(--ho);border:1px solid var(--hl);border-radius:2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+  #landing{position:absolute;inset:0;z-index:40;background:#0B0F1A;overflow:hidden;cursor:pointer;transition:opacity .35s}
+  #landing.out{opacity:0;pointer-events:none}
+  #landcv{position:absolute;left:0;top:0;width:960px;height:540px;image-rendering:pixelated}
+  #landing .lshade{position:absolute;inset:0;background:linear-gradient(rgba(11,15,26,0) 55%,rgba(11,15,26,.75));pointer-events:none}
+  #landing .llogo{position:absolute;left:50%;top:40px;width:620px;transform:translateX(-50%) scale(.9);opacity:0;transition:opacity .6s,transform .6s;pointer-events:none;text-align:center}
+  #landing .llogo.on{opacity:1;transform:translateX(-50%) scale(1)}
+  #landing .llogo img{width:620px;height:auto;image-rendering:auto;filter:drop-shadow(0 4px 0 #0B0F1A)}
+  #landing .lcode{width:640px;height:176px;image-rendering:pixelated}
+  #landing .lcut{position:absolute;left:120px;right:120px;bottom:28px;min-height:92px;box-sizing:border-box;padding:14px 20px 22px;background:rgba(20,27,45,.92);border:3px solid #9BE22D;border-radius:4px;box-shadow:0 0 0 3px #1A1C2C,0 0 0 6px #2E6B2F,0 6px 0 6px #0B0F1A}
+  #landing .lcut[hidden],#landing .ltitle[hidden],#landing [hidden]{display:none}
+  #landing .ltxt{margin:0;font-size:19px;line-height:30px;font-weight:700;color:#F2F5FA;text-shadow:0 2px 0 #0B0F1A;letter-spacing:.2px;word-break:keep-all}
+  #landing .lnext{position:absolute;right:14px;bottom:4px;font-size:12px;color:#B6FF3B;opacity:0}
+  #landing .lnext.on{opacity:1;animation:lnx .8s steps(2) infinite}@keyframes lnx{50%{transform:translateY(2px)}}
+  #landing .ldots{position:absolute;left:20px;bottom:7px;display:flex;gap:6px}#landing .ldots i{width:8px;height:8px;background:#2C3A5C;outline:1px solid #0B0F1A}#landing .ldots i.on{background:#B6FF3B}
+  #landing .ltitle{position:absolute;left:0;right:0;top:330px;display:flex;flex-direction:column;align-items:center;gap:14px}
+  #landing .ltitle small{font-size:12px;color:#A9B4C8}
+  /* 큰 시작 버튼: 이중 테두리 도트(안쪽 밝은 줄 → 라임 테두리 → 먹색 → 진초록 바깥선) + 아래 그림자, 은은한 맥동 */
+  #landing .lbig{min-width:320px;height:68px;padding:0 36px;font-size:27px;font-weight:900;letter-spacing:1px;color:#141B2D;background:linear-gradient(#D4FF8A,#9BE22D 55%,#7CC21E);border:3px solid #E8FFB0;border-radius:4px;
+    box-shadow:inset 0 -5px 0 rgba(30,94,59,.45),0 0 0 3px #1A1C2C,0 0 0 7px #38B764,0 0 0 10px #1A1C2C,0 10px 0 10px #0B0F1A;text-shadow:0 1px 0 rgba(255,255,255,.5);animation:lbg 1.4s ease-in-out infinite}
+  #landing .lbig:focus{outline:none}#landing .lbig:focus-visible{outline:2px solid #FFF3B0;outline-offset:13px}
+  @keyframes lbg{50%{filter:brightness(1.12) drop-shadow(0 0 10px #B6FF3B)}}
+  #landing .lskip{position:absolute;right:18px;top:16px;height:34px;padding:0 14px;font-size:14px;font-weight:800;color:#E8FFB0;background:rgba(20,27,45,.85);border:2px solid #4A5678;border-radius:3px;box-shadow:0 0 0 1px #0B0F1A}
+  #ui>#tut{position:absolute;inset:0;z-index:25;pointer-events:none}#tut[hidden],#tut .thl[hidden]{display:none}
+  #tut .thl{position:absolute;box-sizing:border-box;border:3px solid #FFCD4B;border-radius:4px;box-shadow:0 0 0 2px #1A1C2C,0 0 12px #FFCD4B;animation:thp .9s ease-in-out infinite;pointer-events:none}
+  @keyframes thp{50%{border-color:#FFF3B0;box-shadow:0 0 0 2px #1A1C2C,0 0 22px #FFCD4B,inset 0 0 10px rgba(255,205,75,.5)}}
+  #tut .tbub{position:absolute;width:280px;box-sizing:border-box;padding:9px 12px 10px;background:#F4ECD8;color:#2B1D14;border:3px solid #2B1D14;border-radius:4px;box-shadow:0 0 0 2px #FFCD4B,0 5px 0 2px #0B0F1A;pointer-events:auto;font-size:13px;line-height:18px}
+  #tut .thd{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}#tut .thd b{font-size:11px;font-weight:900;color:#F4ECD8;background:#2E6B2F;padding:1px 6px;border-radius:2px;white-space:nowrap}#tut .thd span{font-size:15px;font-weight:900}
+  #tut .tx{margin:0 0 8px;word-break:keep-all}
+  #tut .tbt{display:flex;justify-content:flex-end;gap:6px}#tut .tbt button{height:28px;padding:0 10px;font-size:12px;font-weight:800;border-radius:3px;border:2px solid #2B1D14;background:#E2D4B4;color:#2B1D14}
+  #tut .tbt .tnx{background:#2E6B2F;color:#F4ECD8}
+  /* 3차 QA(모바일): 화면 배율 k<0.9면 .small — 버튼 최소 높이를 화면 24px(논리 24/k)로, 튜토리얼 말풍선은 작게 해 필드를 덜 가린다 */
+  #app.small button{min-height:calc(24px*var(--px,1))}#app.small #stagesel{min-width:calc(24px*var(--px,1))}#app.small #setbtn{min-width:calc(28px*var(--px,1))}
+  #app.small #tut .tbub{width:224px;padding:6px 9px 7px;font-size:12px;line-height:16px}#app.small #tut .tx{margin-bottom:5px}#app.small #tut .thd{margin-bottom:2px}
+  #tut .tar{position:absolute;width:0;height:0;border:9px solid transparent}
+  #tut .tbub[data-side=below] .tar{top:-21px;left:calc(var(--ar) - 9px);border-bottom:12px solid #2B1D14}
+  #tut .tbub[data-side=above] .tar{bottom:-21px;left:calc(var(--ar) - 9px);border-top:12px solid #2B1D14}
+  #tut .tbub[data-side=left] .tar{right:-21px;top:calc(var(--ar) - 9px);border-left:12px solid #2B1D14}
+  #tut .tbub[data-side=right] .tar{left:-21px;top:calc(var(--ar) - 9px);border-right:12px solid #2B1D14}
+  #modal .act.sec{background:#2E6B2F;color:#F2F5FA}
+  @media (prefers-reduced-motion:reduce){#tut .thl,#landing .lbig,#landing .lnext.on{animation:none}}
+  /* ---- 12/05 QA 수정: HP 바(상단 바 둘째 줄, XP 옆) · 사망 배너(좌상단 필드 위) · 한국어 줄바꿈(keep-all) · 포커스 테두리는 키보드일 때만 · 패널/소환 연출 중 배치 ---- */
+  #ui{word-break:keep-all;overflow-wrap:anywhere}#sheet .skinfo{min-width:0}
+  button:focus{outline:none}button:focus-visible{outline:2px solid #FFF3B0;outline-offset:1px}
+  #xp{width:104px}
+  #hp{position:relative;display:inline-block;width:126px;height:14px;margin-left:6px;box-sizing:border-box;background:var(--ho);border:1px solid var(--hl);outline:1px solid var(--ho);border-radius:2px;overflow:hidden;vertical-align:middle}
+  #hpfill{height:100%;width:100%;background:linear-gradient(#FF7A80,#C9303A);box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+  #hptxt{position:absolute;inset:0;font:800 11px/12px system-ui,sans-serif;color:#FFFFFF;text-align:center;white-space:nowrap;text-shadow:-1px 0 var(--ho),1px 0 var(--ho),0 -1px var(--ho),0 1px var(--ho)}
+  #hp.low{border-color:#FF5A64}#hp.low #hpfill{background:linear-gradient(#FF4A4A,#8C1820)}#hp.low #hptxt{color:#FFE0E0}
+  #deathban{left:72px;top:54px;width:300px;box-sizing:border-box;padding:8px 10px 9px;background:rgba(42,14,22,.86);border:2px solid #E43B44;outline:1px solid var(--ho);border-radius:4px;box-shadow:0 4px 0 var(--ho);z-index:6;font-size:12px;line-height:15px}   /* 12/05 QA2 N10: 덜 가리게 반투명·작게 */
+  #deathban[hidden]{display:none}
+  #deathban h4{margin:0 0 3px;font-size:16px;line-height:20px;color:#FF8A90}
+  #deathban p{margin:2px 0;color:#EAD6D8}#deathban p b{color:#FFCD4B}#deathban p.st{color:#FFB347;font-weight:700}
+  #deathban .db{display:flex;gap:4px;margin-top:7px}#deathban .db button{flex:1 1 auto;height:28px;padding:0 4px;font-size:12px;font-weight:800;white-space:nowrap;background:#3A1A22;border:1px solid #8C3A44;border-radius:3px}
+  #deathban .db .go{background:#E43B44;border-color:#FFCD4B}#deathban .db .x{flex:0 0 auto}
+  #app.panel #toast{left:96px;top:400px}
+  #app.sfx #sheet,#app.sfx #skills,#app.sfx #deathban{visibility:hidden}
+  #sheet .cmp{font-size:12px;font-weight:800;white-space:nowrap}#sheet .cmp.up{color:#6BE07A}#sheet .cmp.dn{color:#FF7A80}
+  #sheet .idetail details.more summary{cursor:pointer;font-size:11px;color:#FFB347;font-weight:700;margin-top:2px}#sheet .idetail details.more[open] summary{margin-bottom:2px}
+  #sheet .setd{white-space:normal;overflow:visible}#sheet .setd span{display:inline-block}
+  #sheet .icell em.sl{background:#1E140D;color:#FFB347;border:1px solid #FFB347;font-size:8px;padding:0 2px}
+  #sheet .sub b.ok{color:#9BE22D}#sheet .sub b.no{color:#E8828A}
+  #landing .ltitle small{margin-top:12px}
+  #autoboss span{white-space:nowrap}#autoboss span::before{content:"● "}
+  .skill.castfx::after{animation-name:skc2}@keyframes skc2{0%{opacity:.45}100%{opacity:0}}
+  #modal label{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;cursor:pointer}#modal label input{width:18px;height:18px}
+</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="field"></canvas>
+  <canvas id="over"></canvas>
+  <div id="ui">
+    <div id="top">
+      <div class="l"><div><span id="stage"></span><button id="stagesel" title="스테이지 선택 (S): 클리어한 스테이지로 이동(반복 사냥)">선택 <kbd>S</kbd></button><span id="farmbadge" hidden title="지난 스테이지: 보스 없이 몬스터가 계속 나옵니다">반복 사냥</span><span id="chapter"></span></div><div><span id="lv"></span><span id="xp"><div id="xpfill"></div><span id="xptxt"></span></span><span id="hp" title="체력(HP)"><div id="hpfill"></div><span id="hptxt"></span></span></div></div>
+      <div class="r"><div class="chip"><span class="cico g"></span><span id="gold"></span></div><div class="chip"><span class="cico m"></span><span id="gem"></span></div><div class="chip"><span class="cico s"></span><span id="stone"></span></div></div>
+    </div>
+    <div id="boss" hidden><div id="bossname"></div><div id="bossbar"><div id="bossfill"></div></div></div>
+    <div id="side"></div>
+    <div id="buffs"></div>
+    <div id="tabs"></div>
+    <div id="skills"></div>
+    <div id="kills"><svg class="kico" viewBox="0 0 8 8" width="16" height="16" shape-rendering="crispEdges" fill="#D8E6F0" aria-hidden="true"><rect x="6" y="0" width="1" height="1"/><rect x="7" y="0" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="0" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/></svg><div class="kbar"><div id="killfill"></div><span class="ktxt"><i id="killinf" title="반복 사냥(무한)">∞</i><span id="killtxt"></span></span></div><span class="kbw" title="보스"><svg class="kboss" viewBox="0 0 8 8" width="16" height="16" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="7" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="1" y="7" width="1" height="1"/><rect x="3" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/></svg></span></div>
+    <div id="vhud" hidden><span id="vfloor"></span><div id="vbar"><div id="vfill"></div></div><span id="vtime"></span></div>
+    <button id="vquit" class="btn" hidden>포기</button>
+    <button id="autoboss" class="btn" title="자동 진행 (G): 켜짐 = 20마리 처치 후 보스 자동 도전·다음 스테이지로 / 꺼짐 = 현재 스테이지 반복 사냥(보스는 [보스 도전]으로만). 지난 스테이지에서는 항상 반복 사냥"></button>
+    <button id="challenge" class="btn" title="보스 도전 (B): 자동 진행이 꺼져 있을 때 20마리 처치 후 보스에 도전" hidden><b>보스 도전</b><kbd>B</kbd></button>
+    <div id="sheet" hidden><div class="head"><b id="sheettitle"></b><span id="sheetcur"></span><button id="sheetclose" title="닫기 (Esc)">닫기 <kbd>Esc</kbd></button></div><div id="sheetbody"></div></div>
+    <div id="deathban" hidden></div>
+    <div id="toast"></div>
+    <div id="modal" hidden></div>
+    <div id="sfxcatch" hidden title="클릭: 소환 연출 건너뛰기"></div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fx_rage_mossback",
+    "file": "design/export/fx_rage_mossback.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_rage_ember",
+    "file": "design/export/fx_rage_ember.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_rage_treant",
+    "file": "design/export/fx_rage_treant.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_rage_serpent",
+    "file": "design/export/fx_rage_serpent.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_rage_gloomcap",
+    "file": "design/export/fx_rage_gloomcap.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  }
+]

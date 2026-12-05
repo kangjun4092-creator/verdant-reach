@@ -1,0 +1,156 @@
+[
+ {
+  "id": "mon_twiglet",
+  "file": "design/export/mon_twiglet.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_barkbeetle",
+  "file": "design/export/mon_barkbeetle.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_glubby",
+  "file": "design/export/mon_glubby.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_reedsnap",
+  "file": "design/export/mon_reedsnap.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_murkshroom",
+  "file": "design/export/mon_murkshroom.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_duskmoth",
+  "file": "design/export/mon_duskmoth.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "boss_ember",
+  "file": "design/export/boss_ember.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 2
+ },
+ {
+  "id": "boss_treant",
+  "file": "design/export/boss_treant.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 2
+ },
+ {
+  "id": "boss_serpent",
+  "file": "design/export/boss_serpent.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 2
+ },
+ {
+  "id": "boss_gloomcap",
+  "file": "design/export/boss_gloomcap.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 2
+ },
+ {
+  "id": "tile_ch2",
+  "file": "design/export/tile_ch2.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "tile_ch3",
+  "file": "design/export/tile_ch3.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "tile_ch4",
+  "file": "design/export/tile_ch4.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "tile_ch5",
+  "file": "design/export/tile_ch5.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "pet_pip",
+  "file": "design/export/pet_pip.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_bolt",
+  "file": "design/export/pet_bolt.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_moss",
+  "file": "design/export/pet_moss.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_cinderpaw",
+  "file": "design/export/pet_cinderpaw.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_puddlepup",
+  "file": "design/export/pet_puddlepup.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_thistlehog",
+  "file": "design/export/pet_thistlehog.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_flarefinch",
+  "file": "design/export/pet_flarefinch.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ },
+ {
+  "id": "pet_tidewhisker",
+  "file": "design/export/pet_tidewhisker.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 2
+ }
+]

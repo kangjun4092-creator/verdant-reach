@@ -1,0 +1,74 @@
+{
+  "weapon_greatsword_g1": {
+    "file": "design/export/pixel/weapon_greatsword_g1.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "grip": [
+      16,
+      25
+    ]
+  },
+  "weapon_greatsword_g2": {
+    "file": "design/export/pixel/weapon_greatsword_g2.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "grip": [
+      16,
+      25
+    ]
+  },
+  "weapon_greatsword_g3": {
+    "file": "design/export/pixel/weapon_greatsword_g3.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "grip": [
+      16,
+      25
+    ]
+  },
+  "weapon_greatsword_g4": {
+    "file": "design/export/pixel/weapon_greatsword_g4.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "grip": [
+      16,
+      25
+    ]
+  },
+  "weapon_greatsword_g5": {
+    "file": "design/export/pixel/weapon_greatsword_g5.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "grip": [
+      16,
+      25
+    ]
+  },
+  "weapon_greatsword_g6": {
+    "file": "design/export/pixel/weapon_greatsword_g6.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "grip": [
+      16,
+      25
+    ]
+  }
+}

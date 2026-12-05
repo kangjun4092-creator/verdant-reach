@@ -1,0 +1,488 @@
+[
+ {
+  "id": "mon_puffcap_walk",
+  "file": "design/export/mon_puffcap_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_puffcap_atk",
+  "file": "design/export/mon_puffcap_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_burrbit_walk",
+  "file": "design/export/mon_burrbit_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_burrbit_atk",
+  "file": "design/export/mon_burrbit_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_cindertot_walk",
+  "file": "design/export/mon_cindertot_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_cindertot_atk",
+  "file": "design/export/mon_cindertot_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_ashwing_walk",
+  "file": "design/export/mon_ashwing_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_ashwing_atk",
+  "file": "design/export/mon_ashwing_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "boss_mossback_walk",
+  "file": "design/export/boss_mossback_walk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 4,
+  "fps": 8,
+  "loop": true
+ },
+ {
+  "id": "boss_mossback_atk",
+  "file": "design/export/boss_mossback_atk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 6,
+  "fps": 14,
+  "loop": false
+ },
+ {
+  "id": "boss_ember_walk",
+  "file": "design/export/boss_ember_walk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 4,
+  "fps": 8,
+  "loop": true
+ },
+ {
+  "id": "boss_ember_atk",
+  "file": "design/export/boss_ember_atk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 6,
+  "fps": 14,
+  "loop": false
+ },
+ {
+  "id": "pet_pip_walk",
+  "file": "design/export/pet_pip_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_pip_idle",
+  "file": "design/export/pet_pip_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_pip_cheer",
+  "file": "design/export/pet_pip_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "mon_twiglet_walk",
+  "file": "design/export/mon_twiglet_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_twiglet_atk",
+  "file": "design/export/mon_twiglet_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_barkbeetle_walk",
+  "file": "design/export/mon_barkbeetle_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_barkbeetle_atk",
+  "file": "design/export/mon_barkbeetle_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_glubby_walk",
+  "file": "design/export/mon_glubby_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_glubby_atk",
+  "file": "design/export/mon_glubby_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_reedsnap_walk",
+  "file": "design/export/mon_reedsnap_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_reedsnap_atk",
+  "file": "design/export/mon_reedsnap_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_murkshroom_walk",
+  "file": "design/export/mon_murkshroom_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_murkshroom_atk",
+  "file": "design/export/mon_murkshroom_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "mon_duskmoth_walk",
+  "file": "design/export/mon_duskmoth_walk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "mon_duskmoth_atk",
+  "file": "design/export/mon_duskmoth_atk.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 4,
+  "fps": 16,
+  "loop": false
+ },
+ {
+  "id": "boss_treant_walk",
+  "file": "design/export/boss_treant_walk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 4,
+  "fps": 8,
+  "loop": true
+ },
+ {
+  "id": "boss_treant_atk",
+  "file": "design/export/boss_treant_atk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 6,
+  "fps": 14,
+  "loop": false
+ },
+ {
+  "id": "boss_serpent_walk",
+  "file": "design/export/boss_serpent_walk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 4,
+  "fps": 8,
+  "loop": true
+ },
+ {
+  "id": "boss_serpent_atk",
+  "file": "design/export/boss_serpent_atk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 6,
+  "fps": 14,
+  "loop": false
+ },
+ {
+  "id": "boss_gloomcap_walk",
+  "file": "design/export/boss_gloomcap_walk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 4,
+  "fps": 8,
+  "loop": true
+ },
+ {
+  "id": "boss_gloomcap_atk",
+  "file": "design/export/boss_gloomcap_atk.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 6,
+  "fps": 14,
+  "loop": false
+ },
+ {
+  "id": "pet_bolt_walk",
+  "file": "design/export/pet_bolt_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_bolt_idle",
+  "file": "design/export/pet_bolt_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_bolt_cheer",
+  "file": "design/export/pet_bolt_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "pet_moss_walk",
+  "file": "design/export/pet_moss_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_moss_idle",
+  "file": "design/export/pet_moss_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_moss_cheer",
+  "file": "design/export/pet_moss_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "pet_cinderpaw_walk",
+  "file": "design/export/pet_cinderpaw_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_cinderpaw_idle",
+  "file": "design/export/pet_cinderpaw_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_cinderpaw_cheer",
+  "file": "design/export/pet_cinderpaw_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "pet_puddlepup_walk",
+  "file": "design/export/pet_puddlepup_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_puddlepup_idle",
+  "file": "design/export/pet_puddlepup_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_puddlepup_cheer",
+  "file": "design/export/pet_puddlepup_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "pet_thistlehog_walk",
+  "file": "design/export/pet_thistlehog_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_thistlehog_idle",
+  "file": "design/export/pet_thistlehog_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_thistlehog_cheer",
+  "file": "design/export/pet_thistlehog_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "pet_flarefinch_walk",
+  "file": "design/export/pet_flarefinch_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_flarefinch_idle",
+  "file": "design/export/pet_flarefinch_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_flarefinch_cheer",
+  "file": "design/export/pet_flarefinch_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ },
+ {
+  "id": "pet_tidewhisker_walk",
+  "file": "design/export/pet_tidewhisker_walk.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 10,
+  "loop": true
+ },
+ {
+  "id": "pet_tidewhisker_idle",
+  "file": "design/export/pet_tidewhisker_idle.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 6,
+  "loop": true
+ },
+ {
+  "id": "pet_tidewhisker_cheer",
+  "file": "design/export/pet_tidewhisker_cheer.png",
+  "frameW": 54,
+  "frameH": 54,
+  "frames": 4,
+  "fps": 12,
+  "loop": false
+ }
+]

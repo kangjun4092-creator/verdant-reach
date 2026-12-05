@@ -1,0 +1,14 @@
+{
+  "weapon_quiver": {
+    "file": "design/export/pixel/weapon_quiver.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  }
+}

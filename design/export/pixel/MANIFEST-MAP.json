@@ -1,0 +1,4359 @@
+{
+ "_readme": "기존 assets/manifest.json id → 도트 재제작 파일. new=null이면 대응 없음(note). fx_* 제외(범위 밖). manifest 형식 {id,file,frameW,frameH,frames}는 그대로, 값만 교체.",
+ "_sheet": {
+  "cell": 32,
+  "footY": 31,
+  "note": "아바타 몸 시트: 32셀, 마지막 불투명 행 30 → data.js SHEET = {cell:32, footY:31}"
+ },
+ "_anchors": {
+  "rina": "design/export/pixel/rina_anchors.json",
+  "fenn": "design/export/pixel/fenn_anchors.json",
+  "sol": "design/export/pixel/sol_anchors.json",
+  "kite": "design/export/pixel/kite_anchors.json",
+  "noir": "design/export/pixel/noir_anchors.json",
+  "aurel": "design/export/pixel/aurel_anchors.json",
+  "brin": "design/export/pixel/brin_anchors.json",
+  "ivo": "design/export/pixel/ivo_anchors.json",
+  "verra": "design/export/pixel/verra_anchors.json"
+ },
+ "_layers": {
+  "weapons6": "design/export/pixel/weapons6.json",
+  "weapons": "design/export/pixel/weapons.json"
+ },
+ "_new_ids": {
+  "rina_portrait": {
+   "file": "design/export/pixel/rina_portrait.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_keen_fletching": {
+   "file": "design/export/pixel/skill_keen_fletching.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_mossweave": {
+   "file": "design/export/pixel/skill_mossweave.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_hawk_breath": {
+   "file": "design/export/pixel/skill_hawk_breath.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_moss_step": {
+   "file": "design/export/pixel/skill_moss_step.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_weak_sight": {
+   "file": "design/export/pixel/skill_weak_sight.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_thin_out": {
+   "file": "design/export/pixel/skill_thin_out.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_steady_breath": {
+   "file": "design/export/pixel/skill_steady_breath.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "brin_body_idle": {
+   "file": "design/export/pixel/brin_body_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 6
+  },
+  "brin_body_walk": {
+   "file": "design/export/pixel/brin_body_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 8
+  },
+  "brin_body_atk_bow": {
+   "file": "design/export/pixel/brin_body_atk_bow.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "brin_body_atk_dagger": {
+   "file": "design/export/pixel/brin_body_atk_dagger.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "brin_body_cast": {
+   "file": "design/export/pixel/brin_body_cast.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "brin_body_hurt": {
+   "file": "design/export/pixel/brin_body_hurt.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2,
+   "fps": 10
+  },
+  "brin_portrait": {
+   "file": "design/export/pixel/brin_portrait.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "ivo_body_idle": {
+   "file": "design/export/pixel/ivo_body_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 6
+  },
+  "ivo_body_walk": {
+   "file": "design/export/pixel/ivo_body_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 8
+  },
+  "ivo_body_atk_bow": {
+   "file": "design/export/pixel/ivo_body_atk_bow.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "ivo_body_atk_dagger": {
+   "file": "design/export/pixel/ivo_body_atk_dagger.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "ivo_body_cast": {
+   "file": "design/export/pixel/ivo_body_cast.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "ivo_body_hurt": {
+   "file": "design/export/pixel/ivo_body_hurt.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2,
+   "fps": 10
+  },
+  "ivo_portrait": {
+   "file": "design/export/pixel/ivo_portrait.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "verra_body_idle": {
+   "file": "design/export/pixel/verra_body_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 6
+  },
+  "verra_body_walk": {
+   "file": "design/export/pixel/verra_body_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 8
+  },
+  "verra_body_atk_bow": {
+   "file": "design/export/pixel/verra_body_atk_bow.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "verra_body_atk_dagger": {
+   "file": "design/export/pixel/verra_body_atk_dagger.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "verra_body_cast": {
+   "file": "design/export/pixel/verra_body_cast.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4,
+   "fps": 12
+  },
+  "verra_body_hurt": {
+   "file": "design/export/pixel/verra_body_hurt.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2,
+   "fps": 10
+  },
+  "verra_portrait": {
+   "file": "design/export/pixel/verra_portrait.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "mon_budsnail": {
+   "file": "design/export/pixel/mon_budsnail.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "mon_budsnail_walk": {
+   "file": "design/export/pixel/mon_budsnail_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_budsnail_atk": {
+   "file": "design/export/pixel/mon_budsnail_atk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_slagmole": {
+   "file": "design/export/pixel/mon_slagmole.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "mon_slagmole_walk": {
+   "file": "design/export/pixel/mon_slagmole_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_slagmole_atk": {
+   "file": "design/export/pixel/mon_slagmole_atk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_pinecurl": {
+   "file": "design/export/pixel/mon_pinecurl.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "mon_pinecurl_walk": {
+   "file": "design/export/pixel/mon_pinecurl_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_pinecurl_atk": {
+   "file": "design/export/pixel/mon_pinecurl_atk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_lilytoad": {
+   "file": "design/export/pixel/mon_lilytoad.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "mon_lilytoad_walk": {
+   "file": "design/export/pixel/mon_lilytoad_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_lilytoad_atk": {
+   "file": "design/export/pixel/mon_lilytoad_atk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_glintcrab": {
+   "file": "design/export/pixel/mon_glintcrab.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "mon_glintcrab_walk": {
+   "file": "design/export/pixel/mon_glintcrab_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_glintcrab_atk": {
+   "file": "design/export/pixel/mon_glintcrab_atk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_runepebble": {
+   "file": "design/export/pixel/mon_runepebble.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "mon_runepebble_walk": {
+   "file": "design/export/pixel/mon_runepebble_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "mon_runepebble_atk": {
+   "file": "design/export/pixel/mon_runepebble_atk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "boss_runemane": {
+   "file": "design/export/pixel/boss_runemane.png",
+   "frameW": 64,
+   "frameH": 64,
+   "frames": 4
+  },
+  "boss_runemane_walk": {
+   "file": "design/export/pixel/boss_runemane_walk.png",
+   "frameW": 64,
+   "frameH": 64,
+   "frames": 4
+  },
+  "boss_runemane_atk": {
+   "file": "design/export/pixel/boss_runemane_atk.png",
+   "frameW": 64,
+   "frameH": 64,
+   "frames": 6
+  },
+  "boss_rimetusk": {
+   "file": "design/export/pixel/boss_rimetusk.png",
+   "frameW": 64,
+   "frameH": 64,
+   "frames": 4
+  },
+  "boss_rimetusk_walk": {
+   "file": "design/export/pixel/boss_rimetusk_walk.png",
+   "frameW": 64,
+   "frameH": 64,
+   "frames": 4
+  },
+  "boss_rimetusk_atk": {
+   "file": "design/export/pixel/boss_rimetusk_atk.png",
+   "frameW": 64,
+   "frameH": 64,
+   "frames": 6
+  },
+  "pet_clovelamb": {
+   "file": "design/export/pixel/pet_clovelamb.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "pet_clovelamb_idle": {
+   "file": "design/export/pixel/pet_clovelamb_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_clovelamb_walk": {
+   "file": "design/export/pixel/pet_clovelamb_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_clovelamb_cheer": {
+   "file": "design/export/pixel/pet_clovelamb_cheer.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_coalcub": {
+   "file": "design/export/pixel/pet_coalcub.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "pet_coalcub_idle": {
+   "file": "design/export/pixel/pet_coalcub_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_coalcub_walk": {
+   "file": "design/export/pixel/pet_coalcub_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_coalcub_cheer": {
+   "file": "design/export/pixel/pet_coalcub_cheer.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_bobbleseal": {
+   "file": "design/export/pixel/pet_bobbleseal.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "pet_bobbleseal_idle": {
+   "file": "design/export/pixel/pet_bobbleseal_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_bobbleseal_walk": {
+   "file": "design/export/pixel/pet_bobbleseal_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_bobbleseal_cheer": {
+   "file": "design/export/pixel/pet_bobbleseal_cheer.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_mossfawn": {
+   "file": "design/export/pixel/pet_mossfawn.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 2
+  },
+  "pet_mossfawn_idle": {
+   "file": "design/export/pixel/pet_mossfawn_idle.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_mossfawn_walk": {
+   "file": "design/export/pixel/pet_mossfawn_walk.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "pet_mossfawn_cheer": {
+   "file": "design/export/pixel/pet_mossfawn_cheer.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 4
+  },
+  "setgear_bow": {
+   "file": "design/export/pixel/setgear_bow.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 7
+  },
+  "setgear_armor": {
+   "file": "design/export/pixel/setgear_armor.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 7
+  },
+  "setgear_boots": {
+   "file": "design/export/pixel/setgear_boots.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 7
+  },
+  "setgear_ring": {
+   "file": "design/export/pixel/setgear_ring.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 7
+  },
+  "setgear_necklace": {
+   "file": "design/export/pixel/setgear_necklace.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 7
+  },
+  "weapon_greatsword_g1": {"file":"design/export/pixel/weapon_greatsword_g1.png","frameW":32,"frameH":32,"frames":1},
+  "weapon_greatsword_g2": {"file":"design/export/pixel/weapon_greatsword_g2.png","frameW":32,"frameH":32,"frames":1},
+  "weapon_greatsword_g3": {"file":"design/export/pixel/weapon_greatsword_g3.png","frameW":32,"frameH":32,"frames":1},
+  "weapon_greatsword_g4": {"file":"design/export/pixel/weapon_greatsword_g4.png","frameW":32,"frameH":32,"frames":1},
+  "weapon_greatsword_g5": {"file":"design/export/pixel/weapon_greatsword_g5.png","frameW":32,"frameH":32,"frames":1},
+  "weapon_greatsword_g6": {"file":"design/export/pixel/weapon_greatsword_g6.png","frameW":32,"frameH":32,"frames":1},
+  "items6_greatsword": {"file":"design/export/pixel/items6_greatsword.png","frameW":24,"frameH":24,"frames":6},
+  "fx_wfx_rune_greatsword": {"id":"fx_wfx_rune_greatsword","file":"design/export/pixelfx/fx_wfx_rune_greatsword.png","frameW":41,"frameH":23,"frames":36,"fps":15,"loop":true,"px":1,"pivot":[18,13],"light":true,"src":"pixelfx:gs-heavy"},
+  "fx_wfx_pillar_greatsword": {"id":"fx_wfx_pillar_greatsword","file":"design/export/pixelfx/fx_wfx_pillar_greatsword.png","frameW":35,"frameH":37,"frames":48,"fps":15,"loop":true,"px":1,"pivot":[17,32],"light":true,"src":"pixelfx:gs-heavy"},
+  "fx_wfx_aura_greatsword": {"id":"fx_wfx_aura_greatsword","file":"design/export/pixelfx/fx_wfx_aura_greatsword.png","frameW":42,"frameH":41,"frames":36,"fps":15,"loop":true,"px":1,"pivot":[21,34],"light":true,"src":"pixelfx:gs-heavy"},
+  "fx_wfx_shock_greatsword": {"id":"fx_wfx_shock_greatsword","file":"design/export/pixelfx/fx_wfx_shock_greatsword.png","frameW":74,"frameH":37,"frames":19,"fps":20,"loop":false,"px":1,"pivot":[37,22],"light":true,"src":"pixelfx:gs-heavy"},
+  "fx_wfx_halo_greatsword": {"id":"fx_wfx_halo_greatsword","file":"design/export/pixelfx/fx_wfx_halo_greatsword.png","frameW":31,"frameH":19,"frames":54,"fps":15,"loop":true,"px":1,"pivot":[16,10],"light":true,"src":"pixelfx:gs-heavy"},
+  "setgear_greatsword": {"file":"design/export/pixel/setgear_greatsword.png","frameW":24,"frameH":24,"frames":7},
+  "tile_vault": {"file":"design/export/pixel/tile_vault.png","frameW":16,"frameH":16,"frames":8},
+  "vault_wall": {"file":"design/export/pixel/vault_wall.png","frameW":16,"frameH":16,"frames":4},
+  "vault_pillar": {"file":"design/export/pixel/vault_pillar.png","frameW":16,"frameH":32,"frames":2},
+  "vault_torch": {"file":"design/export/pixel/vault_torch.png","frameW":16,"frameH":24,"frames":4,"fps":6,"loop":true},
+  "vault_chest": {"file":"design/export/pixel/vault_chest.png","frameW":24,"frameH":24,"frames":2},
+  "ui_vault_enter": {"file":"design/export/pixel/ui_vault_enter.png","frameW":24,"frameH":24,"frames":1},
+  "ui_vault_key": {"file":"design/export/pixel/ui_vault_key.png","frameW":24,"frameH":24,"frames":1},
+  "ui_vault_chest": {"file":"design/export/pixel/ui_vault_chest.png","frameW":24,"frameH":24,"frames":1},
+  "skill_heavy_cleave": {"file":"design/export/pixel/skill_heavy_cleave.png","frameW":24,"frameH":24,"frames":1},
+  "skill_earth_rend": {"file":"design/export/pixel/skill_earth_rend.png","frameW":24,"frameH":24,"frames":1},
+  "skill_whirlwind_blade": {"file":"design/export/pixel/skill_whirlwind_blade.png","frameW":24,"frameH":24,"frames":1},
+  "skill_iron_stance": {"file":"design/export/pixel/skill_iron_stance.png","frameW":24,"frameH":24,"frames":1},
+  "skill_forest_judgment": {"file":"design/export/pixel/skill_forest_judgment.png","frameW":24,"frameH":24,"frames":1},
+  "skill_titan_grip": {"file":"design/export/pixel/skill_titan_grip.png","frameW":24,"frameH":24,"frames":1},
+  "skill_bark_skin": {"file":"design/export/pixel/skill_bark_skin.png","frameW":24,"frameH":24,"frames":1},
+  "fx_gs_swing": {"id":"fx_gs_swing","file":"design/export/pixelfx/fx_gs_swing.png","frameW":120,"frameH":95,"frames":15,"fps":20,"loop":false,"px":1,"pivot":[41,77],"light":true,"rot":true,"src":"pixelfx:melee/sword-slash"},
+  "fx_skill_heavy_cleave": {"id":"fx_skill_heavy_cleave","file":"design/export/pixelfx/fx_skill_heavy_cleave.png","frameW":154,"frameH":97,"frames":21,"fps":20,"loop":false,"px":1,"pivot":[50,66],"light":true,"rot":true,"world":70,"src":"pixelfx:melee/heavy-cleave"},
+  "fx_skill_earth_rend": {"id":"fx_skill_earth_rend","file":"design/export/pixelfx/fx_skill_earth_rend.png","frameW":200,"frameH":169,"frames":33,"fps":20,"loop":false,"px":1,"pivot":[94,130],"light":true,"world":70,"src":"pixelfx:impacts/ground-slam"},
+  "fx_skill_whirlwind_blade": {"id":"fx_skill_whirlwind_blade","file":"design/export/pixelfx/fx_skill_whirlwind_blade.png","frameW":192,"frameH":76,"frames":17,"fps":20,"loop":false,"px":1,"pivot":[88,49],"light":true,"world":56,"src":"pixelfx:melee/spin-slash"},
+  "fx_skill_iron_stance": {"id":"fx_skill_iron_stance","file":"design/export/pixelfx/fx_skill_iron_stance.png","frameW":54,"frameH":59,"frames":36,"fps":15,"loop":true,"px":1,"pivot":[27,51],"light":true,"src":"pixelfx:holy/divine-shield"},
+  "fx_skill_forest_judgment": {"id":"fx_skill_forest_judgment","file":"design/export/pixelfx/fx_skill_forest_judgment.png","frameW":182,"frameH":176,"frames":36,"fps":20,"loop":false,"px":1,"pivot":[91,148],"light":true,"world":90,"src":"pixelfx:holy/smite"},
+  "fx_gs_shock": {"id":"fx_gs_shock","file":"design/export/pixelfx/fx_gs_shock.png","frameW":122,"frameH":45,"frames":15,"fps":20,"loop":false,"px":1,"pivot":[61,24],"light":true,"world":60,"src":"pixelfx:shock-ring"},
+  "fx_gs_aura": {"id":"fx_gs_aura","file":"design/export/pixelfx/fx_gs_aura.png","frameW":32,"frameH":41,"frames":24,"fps":15,"loop":true,"px":1,"pivot":[18,36],"light":true,"src":"pixelfx:body-aura"}
+ },
+ "_map_layer": {
+  "tile_ch": "16x16 x 8프레임, 0~3 = 입구 블록(챕터 1~10스테이지), 4~7 = 깊은 곳(11~20), 0 = 기본. 모든 프레임 테두리 2px 공유 → 아무 조합이나 이음매 없음. 1 시트px = 1 논리px(fillTile이 32 캔버스로 x2 후 x SPR 0.5 = 16 논리px, 지금 코드 그대로 맞음)",
+  "props_ch": "new.cells = 칸 목록(이름·kind·순서 기존과 같음), new.scale = 1 → 1 시트px = 1 논리px(캐릭터 32셀과 같은 밀도). 게임: applyPixelMap이 v.cells를 복사하고 MAP.propScale = PIXEL(1)",
+  "grove_wisp": "24x24 셀(내용 약 19~21). 1:1 표시는 SKILL_FX.wispSize = 24(지금 s(40) = 20)",
+  "ui": "ui_auto / ui_swap 16x16, 32 CSS px(x2)로 표시"
+ },
+ "map": {
+  "rina_idle": {
+   "old": {
+    "file": "design/export/rina_idle.png",
+    "frameW": 923,
+    "frameH": 1255,
+    "frames": 1
+   },
+   "new": null,
+   "note": "옛 통짜 정지 그림(923x1255). 도트 대응 없음 → rina_portrait 또는 rina_body_idle 0프레임 사용 권장"
+  },
+  "rina_walk": {
+   "old": {
+    "file": "design/export/rina_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_idle_anim": {
+   "old": {
+    "file": "design/export/rina_idle_sheet.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 통짜 정지 그림(923x1255). 도트 대응 없음 → rina_portrait 또는 rina_body_idle 0프레임 사용 권장"
+  },
+  "rina_atk_bow": {
+   "old": {
+    "file": "design/export/rina_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_atk_dagger": {
+   "old": {
+    "file": "design/export/rina_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_hurt": {
+   "old": {
+    "file": "design/export/rina_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "mon_puffcap": {
+   "old": {
+    "file": "design/export/mon_puffcap.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_puffcap.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_burrbit": {
+   "old": {
+    "file": "design/export/mon_burrbit.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_burrbit.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_cindertot": {
+   "old": {
+    "file": "design/export/mon_cindertot.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_cindertot.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_ashwing": {
+   "old": {
+    "file": "design/export/mon_ashwing.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_ashwing.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "boss_mossback": {
+   "old": {
+    "file": "design/export/boss_mossback.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/boss_mossback.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "tile_ch1": {
+   "old": {
+    "file": "design/export/tile_ch1.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/tile_ch1.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 8
+   }
+  },
+  "icon_gold": {
+   "old": {
+    "file": "design/export/icon_gold.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/icon_gold.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "icon_gem": {
+   "old": {
+    "file": "design/export/icon_gem.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/icon_gem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "icon_stone": {
+   "old": {
+    "file": "design/export/icon_stone.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/icon_stone.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "ui_swap": {
+   "old": {
+    "file": "design/export/ui_swap.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/ui_swap.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1
+   }
+  },
+  "ui_auto": {
+   "old": {
+    "file": "design/export/ui_auto.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/ui_auto.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1
+   }
+  },
+  "skill_briar_volley": {
+   "old": {
+    "file": "design/export/skill_briar_volley.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_briar_volley.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_thorn_pierce": {
+   "old": {
+    "file": "design/export/skill_thorn_pierce.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_thorn_pierce.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_gale_rain": {
+   "old": {
+    "file": "design/export/skill_gale_rain.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_gale_rain.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_hawkeye": {
+   "old": {
+    "file": "design/export/skill_hawkeye.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_hawkeye.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_fern_flurry": {
+   "old": {
+    "file": "design/export/skill_fern_flurry.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_fern_flurry.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_shadestep": {
+   "old": {
+    "file": "design/export/skill_shadestep.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_shadestep.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_bramble_whirl": {
+   "old": {
+    "file": "design/export/skill_bramble_whirl.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_bramble_whirl.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_wildheart": {
+   "old": {
+    "file": "design/export/skill_wildheart.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_wildheart.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "rina_dagger_idle": {
+   "old": {
+    "file": "design/export/rina_dagger_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_dagger_walk": {
+   "old": {
+    "file": "design/export/rina_dagger_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_dagger_atk": {
+   "old": {
+    "file": "design/export/rina_dagger_atk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_dagger_hurt": {
+   "old": {
+    "file": "design/export/rina_dagger_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "mon_twiglet": {
+   "old": {
+    "file": "design/export/mon_twiglet.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_twiglet.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_barkbeetle": {
+   "old": {
+    "file": "design/export/mon_barkbeetle.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_barkbeetle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_glubby": {
+   "old": {
+    "file": "design/export/mon_glubby.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_glubby.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_reedsnap": {
+   "old": {
+    "file": "design/export/mon_reedsnap.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_reedsnap.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_murkshroom": {
+   "old": {
+    "file": "design/export/mon_murkshroom.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_murkshroom.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "mon_duskmoth": {
+   "old": {
+    "file": "design/export/mon_duskmoth.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/mon_duskmoth.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "boss_ember": {
+   "old": {
+    "file": "design/export/boss_ember.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/boss_ember.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_treant": {
+   "old": {
+    "file": "design/export/boss_treant.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/boss_treant.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_serpent": {
+   "old": {
+    "file": "design/export/boss_serpent.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/boss_serpent.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_gloomcap": {
+   "old": {
+    "file": "design/export/boss_gloomcap.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/boss_gloomcap.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "tile_ch2": {
+   "old": {
+    "file": "design/export/tile_ch2.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/tile_ch2.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 8
+   }
+  },
+  "tile_ch3": {
+   "old": {
+    "file": "design/export/tile_ch3.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/tile_ch3.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 8
+   }
+  },
+  "tile_ch4": {
+   "old": {
+    "file": "design/export/tile_ch4.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/tile_ch4.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 8
+   }
+  },
+  "tile_ch5": {
+   "old": {
+    "file": "design/export/tile_ch5.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/tile_ch5.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 8
+   }
+  },
+  "pet_pip": {
+   "old": {
+    "file": "design/export/pet_pip.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_pip.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_bolt": {
+   "old": {
+    "file": "design/export/pet_bolt.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_bolt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_moss": {
+   "old": {
+    "file": "design/export/pet_moss.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_moss.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_cinderpaw": {
+   "old": {
+    "file": "design/export/pet_cinderpaw.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_cinderpaw.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_puddlepup": {
+   "old": {
+    "file": "design/export/pet_puddlepup.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_puddlepup.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_thistlehog": {
+   "old": {
+    "file": "design/export/pet_thistlehog.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_thistlehog.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_flarefinch": {
+   "old": {
+    "file": "design/export/pet_flarefinch.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_flarefinch.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "pet_tidewhisker": {
+   "old": {
+    "file": "design/export/pet_tidewhisker.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/pet_tidewhisker.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   }
+  },
+  "rina_cast_bow": {
+   "old": {
+    "file": "design/export/rina_cast_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "rina_cast_dagger": {
+   "old": {
+    "file": "design/export/rina_cast_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": null,
+   "note": "옛 무기 포함 통짜 시트(폴백 전용, anim.js rinaSheet). 레이어 합성(rina_body_* + weapon_*_g*)으로 대체 — 도트판 없음"
+  },
+  "props_ch1": {
+   "old": {
+    "file": "design/export/props_ch1.png",
+    "frameW": null,
+    "frameH": null,
+    "frames": null
+   },
+   "new": {
+    "file": "design/export/pixel/props_ch1.png",
+    "cells": [
+     {
+      "name": "tree_big",
+      "kind": "big",
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 51
+     },
+     {
+      "name": "tree_small",
+      "kind": "big",
+      "x": 49,
+      "y": 13,
+      "w": 26,
+      "h": 38
+     },
+     {
+      "name": "rock_big",
+      "kind": "big",
+      "x": 76,
+      "y": 27,
+      "w": 32,
+      "h": 24
+     },
+     {
+      "name": "bush",
+      "kind": "small",
+      "x": 109,
+      "y": 39,
+      "w": 20,
+      "h": 12
+     },
+     {
+      "name": "flowers",
+      "kind": "small",
+      "x": 130,
+      "y": 39,
+      "w": 16,
+      "h": 12
+     },
+     {
+      "name": "stump",
+      "kind": "small",
+      "x": 147,
+      "y": 41,
+      "w": 16,
+      "h": 10
+     }
+    ],
+    "scale": 1
+   }
+  },
+  "props_ch2": {
+   "old": {
+    "file": "design/export/props_ch2.png",
+    "frameW": null,
+    "frameH": null,
+    "frames": null
+   },
+   "new": {
+    "file": "design/export/pixel/props_ch2.png",
+    "cells": [
+     {
+      "name": "rock_dark",
+      "kind": "big",
+      "x": 0,
+      "y": 21,
+      "w": 40,
+      "h": 25
+     },
+     {
+      "name": "dead_tree",
+      "kind": "big",
+      "x": 41,
+      "y": 0,
+      "w": 44,
+      "h": 46
+     },
+     {
+      "name": "lava_crack",
+      "kind": "big",
+      "x": 86,
+      "y": 34,
+      "w": 38,
+      "h": 12
+     },
+     {
+      "name": "ash_pile",
+      "kind": "small",
+      "x": 125,
+      "y": 39,
+      "w": 18,
+      "h": 7
+     },
+     {
+      "name": "ember_grass",
+      "kind": "small",
+      "x": 144,
+      "y": 38,
+      "w": 12,
+      "h": 8
+     },
+     {
+      "name": "volcanic_pebble",
+      "kind": "small",
+      "x": 157,
+      "y": 40,
+      "w": 12,
+      "h": 6
+     }
+    ],
+    "scale": 1
+   }
+  },
+  "props_ch3": {
+   "old": {
+    "file": "design/export/props_ch3.png",
+    "frameW": null,
+    "frameH": null,
+    "frames": null
+   },
+   "new": {
+    "file": "design/export/pixel/props_ch3.png",
+    "cells": [
+     {
+      "name": "maple_tree",
+      "kind": "big",
+      "x": 0,
+      "y": 0,
+      "w": 50,
+      "h": 51
+     },
+     {
+      "name": "mossy_rock",
+      "kind": "big",
+      "x": 51,
+      "y": 30,
+      "w": 32,
+      "h": 21
+     },
+     {
+      "name": "fallen_log",
+      "kind": "big",
+      "x": 84,
+      "y": 33,
+      "w": 32,
+      "h": 18
+     },
+     {
+      "name": "leaf_pile",
+      "kind": "small",
+      "x": 117,
+      "y": 43,
+      "w": 17,
+      "h": 8
+     },
+     {
+      "name": "mushrooms",
+      "kind": "small",
+      "x": 135,
+      "y": 41,
+      "w": 14,
+      "h": 10
+     },
+     {
+      "name": "acorn_bush",
+      "kind": "small",
+      "x": 150,
+      "y": 38,
+      "w": 20,
+      "h": 13
+     }
+    ],
+    "scale": 1
+   }
+  },
+  "props_ch4": {
+   "old": {
+    "file": "design/export/props_ch4.png",
+    "frameW": null,
+    "frameH": null,
+    "frames": null
+   },
+   "new": {
+    "file": "design/export/pixel/props_ch4.png",
+    "cells": [
+     {
+      "name": "root_tree",
+      "kind": "big",
+      "x": 0,
+      "y": 0,
+      "w": 46,
+      "h": 58
+     },
+     {
+      "name": "weed_rock",
+      "kind": "big",
+      "x": 47,
+      "y": 39,
+      "w": 32,
+      "h": 19
+     },
+     {
+      "name": "reeds",
+      "kind": "big",
+      "x": 80,
+      "y": 23,
+      "w": 24,
+      "h": 35
+     },
+     {
+      "name": "puddle",
+      "kind": "small",
+      "x": 105,
+      "y": 51,
+      "w": 20,
+      "h": 7
+     },
+     {
+      "name": "lotus",
+      "kind": "small",
+      "x": 126,
+      "y": 48,
+      "w": 18,
+      "h": 10
+     },
+     {
+      "name": "shell_pile",
+      "kind": "small",
+      "x": 145,
+      "y": 48,
+      "w": 16,
+      "h": 10
+     }
+    ],
+    "scale": 1
+   }
+  },
+  "props_ch5": {
+   "old": {
+    "file": "design/export/props_ch5.png",
+    "frameW": null,
+    "frameH": null,
+    "frames": null
+   },
+   "new": {
+    "file": "design/export/pixel/props_ch5.png",
+    "cells": [
+     {
+      "name": "crystal_cluster",
+      "kind": "big",
+      "x": 0,
+      "y": 0,
+      "w": 39,
+      "h": 48
+     },
+     {
+      "name": "stalagmite",
+      "kind": "big",
+      "x": 40,
+      "y": 11,
+      "w": 22,
+      "h": 37
+     },
+     {
+      "name": "bat_rock",
+      "kind": "big",
+      "x": 63,
+      "y": 20,
+      "w": 34,
+      "h": 28
+     },
+     {
+      "name": "glow_shrooms",
+      "kind": "small",
+      "x": 98,
+      "y": 33,
+      "w": 18,
+      "h": 15
+     },
+     {
+      "name": "crystal_small",
+      "kind": "small",
+      "x": 117,
+      "y": 34,
+      "w": 11,
+      "h": 14
+     },
+     {
+      "name": "dark_rock",
+      "kind": "small",
+      "x": 129,
+      "y": 37,
+      "w": 18,
+      "h": 11
+     }
+    ],
+    "scale": 1
+   }
+  },
+  "items_bow": {
+   "old": {
+    "file": "design/export/items_bow.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 4단계 아이콘(폴백 전용). items6_* 로 대체"
+  },
+  "items_dagger": {
+   "old": {
+    "file": "design/export/items_dagger.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 4단계 아이콘(폴백 전용). items6_* 로 대체"
+  },
+  "items_armor": {
+   "old": {
+    "file": "design/export/items_armor.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 4단계 아이콘(폴백 전용). items6_* 로 대체"
+  },
+  "items_boots": {
+   "old": {
+    "file": "design/export/items_boots.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 4단계 아이콘(폴백 전용). items6_* 로 대체"
+  },
+  "items_ring": {
+   "old": {
+    "file": "design/export/items_ring.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 4단계 아이콘(폴백 전용). items6_* 로 대체"
+  },
+  "items_necklace": {
+   "old": {
+    "file": "design/export/items_necklace.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "new": null,
+   "note": "옛 4단계 아이콘(폴백 전용). items6_* 로 대체"
+  },
+  "mon_puffcap_walk": {
+   "old": {
+    "file": "design/export/mon_puffcap_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_puffcap_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_puffcap_atk": {
+   "old": {
+    "file": "design/export/mon_puffcap_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_puffcap_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_burrbit_walk": {
+   "old": {
+    "file": "design/export/mon_burrbit_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_burrbit_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_burrbit_atk": {
+   "old": {
+    "file": "design/export/mon_burrbit_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_burrbit_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_cindertot_walk": {
+   "old": {
+    "file": "design/export/mon_cindertot_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_cindertot_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_cindertot_atk": {
+   "old": {
+    "file": "design/export/mon_cindertot_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_cindertot_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_ashwing_walk": {
+   "old": {
+    "file": "design/export/mon_ashwing_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_ashwing_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_ashwing_atk": {
+   "old": {
+    "file": "design/export/mon_ashwing_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_ashwing_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "boss_mossback_walk": {
+   "old": {
+    "file": "design/export/boss_mossback_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/boss_mossback_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_mossback_atk": {
+   "old": {
+    "file": "design/export/boss_mossback_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/boss_mossback_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   }
+  },
+  "boss_ember_walk": {
+   "old": {
+    "file": "design/export/boss_ember_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/boss_ember_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_ember_atk": {
+   "old": {
+    "file": "design/export/boss_ember_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/boss_ember_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   }
+  },
+  "pet_pip_walk": {
+   "old": {
+    "file": "design/export/pet_pip_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_pip_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_pip_idle": {
+   "old": {
+    "file": "design/export/pet_pip_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_pip_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_pip_cheer": {
+   "old": {
+    "file": "design/export/pet_pip_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_pip_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_twiglet_walk": {
+   "old": {
+    "file": "design/export/mon_twiglet_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_twiglet_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_twiglet_atk": {
+   "old": {
+    "file": "design/export/mon_twiglet_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_twiglet_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_barkbeetle_walk": {
+   "old": {
+    "file": "design/export/mon_barkbeetle_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_barkbeetle_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_barkbeetle_atk": {
+   "old": {
+    "file": "design/export/mon_barkbeetle_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_barkbeetle_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_glubby_walk": {
+   "old": {
+    "file": "design/export/mon_glubby_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_glubby_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_glubby_atk": {
+   "old": {
+    "file": "design/export/mon_glubby_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_glubby_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_reedsnap_walk": {
+   "old": {
+    "file": "design/export/mon_reedsnap_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_reedsnap_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_reedsnap_atk": {
+   "old": {
+    "file": "design/export/mon_reedsnap_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_reedsnap_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_murkshroom_walk": {
+   "old": {
+    "file": "design/export/mon_murkshroom_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_murkshroom_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_murkshroom_atk": {
+   "old": {
+    "file": "design/export/mon_murkshroom_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_murkshroom_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_duskmoth_walk": {
+   "old": {
+    "file": "design/export/mon_duskmoth_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_duskmoth_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "mon_duskmoth_atk": {
+   "old": {
+    "file": "design/export/mon_duskmoth_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/mon_duskmoth_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "boss_treant_walk": {
+   "old": {
+    "file": "design/export/boss_treant_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/boss_treant_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_treant_atk": {
+   "old": {
+    "file": "design/export/boss_treant_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/boss_treant_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   }
+  },
+  "boss_serpent_walk": {
+   "old": {
+    "file": "design/export/boss_serpent_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/boss_serpent_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_serpent_atk": {
+   "old": {
+    "file": "design/export/boss_serpent_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/boss_serpent_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   }
+  },
+  "boss_gloomcap_walk": {
+   "old": {
+    "file": "design/export/boss_gloomcap_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/boss_gloomcap_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   }
+  },
+  "boss_gloomcap_atk": {
+   "old": {
+    "file": "design/export/boss_gloomcap_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/boss_gloomcap_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   }
+  },
+  "pet_bolt_walk": {
+   "old": {
+    "file": "design/export/pet_bolt_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_bolt_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_bolt_idle": {
+   "old": {
+    "file": "design/export/pet_bolt_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_bolt_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_bolt_cheer": {
+   "old": {
+    "file": "design/export/pet_bolt_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_bolt_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_moss_walk": {
+   "old": {
+    "file": "design/export/pet_moss_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_moss_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_moss_idle": {
+   "old": {
+    "file": "design/export/pet_moss_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_moss_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_moss_cheer": {
+   "old": {
+    "file": "design/export/pet_moss_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_moss_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_cinderpaw_walk": {
+   "old": {
+    "file": "design/export/pet_cinderpaw_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_cinderpaw_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_cinderpaw_idle": {
+   "old": {
+    "file": "design/export/pet_cinderpaw_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_cinderpaw_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_cinderpaw_cheer": {
+   "old": {
+    "file": "design/export/pet_cinderpaw_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_cinderpaw_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_puddlepup_walk": {
+   "old": {
+    "file": "design/export/pet_puddlepup_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_puddlepup_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_puddlepup_idle": {
+   "old": {
+    "file": "design/export/pet_puddlepup_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_puddlepup_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_puddlepup_cheer": {
+   "old": {
+    "file": "design/export/pet_puddlepup_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_puddlepup_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_thistlehog_walk": {
+   "old": {
+    "file": "design/export/pet_thistlehog_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_thistlehog_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_thistlehog_idle": {
+   "old": {
+    "file": "design/export/pet_thistlehog_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_thistlehog_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_thistlehog_cheer": {
+   "old": {
+    "file": "design/export/pet_thistlehog_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_thistlehog_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_flarefinch_walk": {
+   "old": {
+    "file": "design/export/pet_flarefinch_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_flarefinch_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_flarefinch_idle": {
+   "old": {
+    "file": "design/export/pet_flarefinch_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_flarefinch_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_flarefinch_cheer": {
+   "old": {
+    "file": "design/export/pet_flarefinch_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_flarefinch_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_tidewhisker_walk": {
+   "old": {
+    "file": "design/export/pet_tidewhisker_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_tidewhisker_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_tidewhisker_idle": {
+   "old": {
+    "file": "design/export/pet_tidewhisker_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_tidewhisker_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "pet_tidewhisker_cheer": {
+   "old": {
+    "file": "design/export/pet_tidewhisker_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/pet_tidewhisker_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   }
+  },
+  "sol_body_idle": {
+   "old": {
+    "file": "design/export/sol_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/sol_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   }
+  },
+  "sol_body_walk": {
+   "old": {
+    "file": "design/export/sol_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/sol_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   }
+  },
+  "sol_body_atk_bow": {
+   "old": {
+    "file": "design/export/sol_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/sol_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "sol_body_atk_dagger": {
+   "old": {
+    "file": "design/export/sol_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/sol_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "sol_body_cast": {
+   "old": {
+    "file": "design/export/sol_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/sol_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "sol_body_hurt": {
+   "old": {
+    "file": "design/export/sol_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/sol_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   }
+  },
+  "sol_portrait": {
+   "old": {
+    "file": "design/export/sol_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/sol_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "noir_body_idle": {
+   "old": {
+    "file": "design/export/noir_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/noir_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   }
+  },
+  "noir_body_walk": {
+   "old": {
+    "file": "design/export/noir_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/noir_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   }
+  },
+  "noir_body_atk_bow": {
+   "old": {
+    "file": "design/export/noir_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/noir_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "noir_body_atk_dagger": {
+   "old": {
+    "file": "design/export/noir_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/noir_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "noir_body_cast": {
+   "old": {
+    "file": "design/export/noir_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/noir_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "noir_body_hurt": {
+   "old": {
+    "file": "design/export/noir_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/noir_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   }
+  },
+  "noir_portrait": {
+   "old": {
+    "file": "design/export/noir_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/noir_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "rina_body_idle": {
+   "old": {
+    "file": "design/export/rina_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/rina_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   }
+  },
+  "rina_body_walk": {
+   "old": {
+    "file": "design/export/rina_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/rina_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   }
+  },
+  "rina_body_atk_bow": {
+   "old": {
+    "file": "design/export/rina_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/rina_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "rina_body_atk_dagger": {
+   "old": {
+    "file": "design/export/rina_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/rina_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "rina_body_cast": {
+   "old": {
+    "file": "design/export/rina_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/rina_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "rina_body_hurt": {
+   "old": {
+    "file": "design/export/rina_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/rina_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   }
+  },
+  "weapon_bow_t1": {
+   "old": {
+    "file": "design/export/weapon_bow_t1.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_bow_g* 로 대체"
+  },
+  "weapon_bow_t2": {
+   "old": {
+    "file": "design/export/weapon_bow_t2.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_bow_g* 로 대체"
+  },
+  "weapon_bow_t3": {
+   "old": {
+    "file": "design/export/weapon_bow_t3.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_bow_g* 로 대체"
+  },
+  "weapon_bow_t4": {
+   "old": {
+    "file": "design/export/weapon_bow_t4.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_bow_g* 로 대체"
+  },
+  "weapon_dagger_t1": {
+   "old": {
+    "file": "design/export/weapon_dagger_t1.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_dagger_g* 로 대체"
+  },
+  "weapon_dagger_t2": {
+   "old": {
+    "file": "design/export/weapon_dagger_t2.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_dagger_g* 로 대체"
+  },
+  "weapon_dagger_t3": {
+   "old": {
+    "file": "design/export/weapon_dagger_t3.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_dagger_g* 로 대체"
+  },
+  "weapon_dagger_t4": {
+   "old": {
+    "file": "design/export/weapon_dagger_t4.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": null,
+   "note": "옛 4단계 레이어(폴백 전용). weapon_dagger_g* 로 대체"
+  },
+  "weapon_quiver": {
+   "old": {
+    "file": "design/export/weapon_quiver.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_quiver.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "skill_fork_shot": {
+   "old": {
+    "file": "design/export/skill_fork_shot.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_fork_shot.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_homing_arrow": {
+   "old": {
+    "file": "design/export/skill_homing_arrow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_homing_arrow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_dew_burst": {
+   "old": {
+    "file": "design/export/skill_dew_burst.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_dew_burst.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_vine_net": {
+   "old": {
+    "file": "design/export/skill_vine_net.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_vine_net.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_star_fall": {
+   "old": {
+    "file": "design/export/skill_star_fall.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_star_fall.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_echo_draw": {
+   "old": {
+    "file": "design/export/skill_echo_draw.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_echo_draw.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_grove_wisp": {
+   "old": {
+    "file": "design/export/skill_grove_wisp.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_grove_wisp.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_dew_slash": {
+   "old": {
+    "file": "design/export/skill_dew_slash.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_dew_slash.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_venom_leaf": {
+   "old": {
+    "file": "design/export/skill_venom_leaf.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_venom_leaf.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_boomerang_scythe": {
+   "old": {
+    "file": "design/export/skill_boomerang_scythe.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_boomerang_scythe.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_moon_cut": {
+   "old": {
+    "file": "design/export/skill_moon_cut.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_moon_cut.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_gale_step": {
+   "old": {
+    "file": "design/export/skill_gale_step.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_gale_step.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_mist_twin": {
+   "old": {
+    "file": "design/export/skill_mist_twin.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_mist_twin.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_storm_eye": {
+   "old": {
+    "file": "design/export/skill_storm_eye.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/skill_storm_eye.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "grove_wisp_idle": {
+   "old": {
+    "file": "design/export/grove_wisp_idle.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/grove_wisp_idle.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 4
+   }
+  },
+  "grove_wisp_atk": {
+   "old": {
+    "file": "design/export/grove_wisp_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/grove_wisp_atk.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 4
+   }
+  },
+  "items6_bow": {
+   "old": {
+    "file": "design/export/items6_bow.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/items6_bow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 6
+   }
+  },
+  "items6_dagger": {
+   "old": {
+    "file": "design/export/items6_dagger.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/items6_dagger.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 6
+   }
+  },
+  "items6_armor": {
+   "old": {
+    "file": "design/export/items6_armor.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/items6_armor.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 6
+   }
+  },
+  "items6_boots": {
+   "old": {
+    "file": "design/export/items6_boots.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/items6_boots.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 6
+   }
+  },
+  "items6_ring": {
+   "old": {
+    "file": "design/export/items6_ring.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/items6_ring.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 6
+   }
+  },
+  "items6_necklace": {
+   "old": {
+    "file": "design/export/items6_necklace.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/items6_necklace.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 6
+   }
+  },
+  "weapon_bow_g1": {
+   "old": {
+    "file": "design/export/weapon_bow_g1.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_bow_g1.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 3,
+    "grip": [
+     12,
+     12
+    ],
+    "nock_drawn": [
+     3,
+     12
+    ]
+   }
+  },
+  "weapon_bow_g2": {
+   "old": {
+    "file": "design/export/weapon_bow_g2.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_bow_g2.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 3,
+    "grip": [
+     12,
+     12
+    ],
+    "nock_drawn": [
+     3,
+     12
+    ]
+   }
+  },
+  "weapon_bow_g3": {
+   "old": {
+    "file": "design/export/weapon_bow_g3.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_bow_g3.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 3,
+    "grip": [
+     12,
+     12
+    ],
+    "nock_drawn": [
+     3,
+     12
+    ]
+   }
+  },
+  "weapon_bow_g4": {
+   "old": {
+    "file": "design/export/weapon_bow_g4.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_bow_g4.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 3,
+    "grip": [
+     12,
+     12
+    ],
+    "nock_drawn": [
+     3,
+     12
+    ]
+   }
+  },
+  "weapon_bow_g5": {
+   "old": {
+    "file": "design/export/weapon_bow_g5.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_bow_g5.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 3,
+    "grip": [
+     12,
+     12
+    ],
+    "nock_drawn": [
+     3,
+     12
+    ]
+   }
+  },
+  "weapon_bow_g6": {
+   "old": {
+    "file": "design/export/weapon_bow_g6.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_bow_g6.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 3,
+    "grip": [
+     12,
+     12
+    ],
+    "nock_drawn": [
+     3,
+     12
+    ]
+   }
+  },
+  "weapon_dagger_g1": {
+   "old": {
+    "file": "design/export/weapon_dagger_g1.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_dagger_g1.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "weapon_dagger_g2": {
+   "old": {
+    "file": "design/export/weapon_dagger_g2.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_dagger_g2.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "weapon_dagger_g3": {
+   "old": {
+    "file": "design/export/weapon_dagger_g3.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_dagger_g3.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "weapon_dagger_g4": {
+   "old": {
+    "file": "design/export/weapon_dagger_g4.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_dagger_g4.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "weapon_dagger_g5": {
+   "old": {
+    "file": "design/export/weapon_dagger_g5.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_dagger_g5.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "weapon_dagger_g6": {
+   "old": {
+    "file": "design/export/weapon_dagger_g6.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/weapon_dagger_g6.png",
+    "frameW": 16,
+    "frameH": 16,
+    "frames": 1,
+    "grip": [
+     8,
+     8
+    ]
+   }
+  },
+  "fenn_body_idle": {
+   "old": {
+    "file": "design/export/fenn_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   }
+  },
+  "fenn_body_walk": {
+   "old": {
+    "file": "design/export/fenn_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   }
+  },
+  "fenn_body_atk_bow": {
+   "old": {
+    "file": "design/export/fenn_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "fenn_body_atk_dagger": {
+   "old": {
+    "file": "design/export/fenn_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "fenn_body_cast": {
+   "old": {
+    "file": "design/export/fenn_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "fenn_body_hurt": {
+   "old": {
+    "file": "design/export/fenn_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   }
+  },
+  "fenn_portrait": {
+   "old": {
+    "file": "design/export/fenn_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/fenn_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "kite_body_idle": {
+   "old": {
+    "file": "design/export/kite_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/kite_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   }
+  },
+  "kite_body_walk": {
+   "old": {
+    "file": "design/export/kite_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/kite_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   }
+  },
+  "kite_body_atk_bow": {
+   "old": {
+    "file": "design/export/kite_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/kite_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "kite_body_atk_dagger": {
+   "old": {
+    "file": "design/export/kite_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/kite_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "kite_body_cast": {
+   "old": {
+    "file": "design/export/kite_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/kite_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "kite_body_hurt": {
+   "old": {
+    "file": "design/export/kite_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/kite_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   }
+  },
+  "kite_portrait": {
+   "old": {
+    "file": "design/export/kite_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/kite_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "aurel_body_idle": {
+   "old": {
+    "file": "design/export/aurel_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   }
+  },
+  "aurel_body_walk": {
+   "old": {
+    "file": "design/export/aurel_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   }
+  },
+  "aurel_body_atk_bow": {
+   "old": {
+    "file": "design/export/aurel_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "aurel_body_atk_dagger": {
+   "old": {
+    "file": "design/export/aurel_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "aurel_body_cast": {
+   "old": {
+    "file": "design/export/aurel_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   }
+  },
+  "aurel_body_hurt": {
+   "old": {
+    "file": "design/export/aurel_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   }
+  },
+  "aurel_portrait": {
+   "old": {
+    "file": "design/export/aurel_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+   },
+   "new": {
+    "file": "design/export/pixel/aurel_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   }
+  },
+  "skill_keen_fletching": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_keen_fletching.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "skill_mossweave": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_mossweave.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "skill_hawk_breath": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_hawk_breath.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "skill_moss_step": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_moss_step.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "skill_weak_sight": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_weak_sight.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "skill_thin_out": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_thin_out.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "skill_steady_breath": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/skill_steady_breath.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(패시브 아이콘). _new_ids에도 넣어 applyPixelMap이 자동 추가 → 코드 수정 불필요"
+  },
+  "brin_body_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "brin_body_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "brin_body_atk_bow": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "brin_body_atk_dagger": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "brin_body_cast": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "brin_body_hurt": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "brin_portrait": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/brin_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_body_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_body_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_body_atk_bow": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_body_atk_dagger": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_body_cast": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_body_hurt": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "ivo_portrait": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/ivo_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_body_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_body_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_body_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_body_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 8
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_body_atk_bow": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_body_atk_bow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_body_atk_dagger": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_body_atk_dagger.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_body_cast": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_body_cast.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_body_hurt": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_body_hurt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2,
+    "fps": 10
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "verra_portrait": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/verra_portrait.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 1
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_budsnail": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_budsnail.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_budsnail_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_budsnail_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_budsnail_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_budsnail_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_slagmole": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_slagmole.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_slagmole_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_slagmole_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_slagmole_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_slagmole_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_pinecurl": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_pinecurl.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_pinecurl_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_pinecurl_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_pinecurl_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_pinecurl_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_lilytoad": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_lilytoad.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_lilytoad_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_lilytoad_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_lilytoad_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_lilytoad_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_glintcrab": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_glintcrab.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_glintcrab_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_glintcrab_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_glintcrab_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_glintcrab_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_runepebble": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_runepebble.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_runepebble_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_runepebble_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "mon_runepebble_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/mon_runepebble_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "boss_runemane": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/boss_runemane.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "boss_runemane_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/boss_runemane_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "boss_runemane_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/boss_runemane_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "boss_rimetusk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/boss_rimetusk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "boss_rimetusk_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/boss_rimetusk_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "boss_rimetusk_atk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/boss_rimetusk_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_clovelamb": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_clovelamb.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_clovelamb_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_clovelamb_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_clovelamb_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_clovelamb_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_clovelamb_cheer": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_clovelamb_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_coalcub": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_coalcub.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_coalcub_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_coalcub_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_coalcub_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_coalcub_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_coalcub_cheer": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_coalcub_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_bobbleseal": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_bobbleseal.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_bobbleseal_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_bobbleseal_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_bobbleseal_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_bobbleseal_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_bobbleseal_cheer": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_bobbleseal_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_mossfawn": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_mossfawn.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 2
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_mossfawn_idle": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_mossfawn_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_mossfawn_walk": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_mossfawn_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "pet_mossfawn_cheer": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/pet_mossfawn_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "setgear_bow": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/setgear_bow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 7
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "setgear_armor": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/setgear_armor.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 7
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "setgear_boots": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/setgear_boots.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 7
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "setgear_ring": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/setgear_ring.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 7
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  },
+  "setgear_necklace": {
+   "old": null,
+   "new": {
+    "file": "design/export/pixel/setgear_necklace.png",
+    "frameW": 24,
+    "frameH": 24,
+    "frames": 7
+   },
+   "note": "새 id(12/05 콘텐츠 추가, CONTENT-ADD.md). _new_ids로 applyPixelMap이 manifest에 추가"
+  }
+ },
+ "_content_add": {
+  "doc": "design/export/pixel/CONTENT-ADD.md",
+  "setgear": "setgear_<bow|armor|boots|ring|necklace> 24x24 x 7칸, 칸 = src/data.js SETS 인덱스(sprout … awakened). 단검은 무기 부위 공용 = setgear_bow 또는 items6_dagger"
+ }
+}

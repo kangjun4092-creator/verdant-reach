@@ -1,0 +1,185 @@
+[
+  {
+    "id": "fenn_body_idle",
+    "file": "design/export/fenn_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "fenn_body_walk",
+    "file": "design/export/fenn_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "fenn_body_atk_bow",
+    "file": "design/export/fenn_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_body_atk_dagger",
+    "file": "design/export/fenn_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_body_cast",
+    "file": "design/export/fenn_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_body_hurt",
+    "file": "design/export/fenn_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_portrait",
+    "file": "design/export/fenn_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "kite_body_idle",
+    "file": "design/export/kite_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "kite_body_walk",
+    "file": "design/export/kite_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "kite_body_atk_bow",
+    "file": "design/export/kite_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_body_atk_dagger",
+    "file": "design/export/kite_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_body_cast",
+    "file": "design/export/kite_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_body_hurt",
+    "file": "design/export/kite_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_portrait",
+    "file": "design/export/kite_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "aurel_body_idle",
+    "file": "design/export/aurel_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "aurel_body_walk",
+    "file": "design/export/aurel_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "aurel_body_atk_bow",
+    "file": "design/export/aurel_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_body_atk_dagger",
+    "file": "design/export/aurel_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_body_cast",
+    "file": "design/export/aurel_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_body_hurt",
+    "file": "design/export/aurel_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_portrait",
+    "file": "design/export/aurel_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  }
+]

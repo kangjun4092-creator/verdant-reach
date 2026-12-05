@@ -1,0 +1,119 @@
+[
+  {
+    "id": "rina_body_idle",
+    "file": "design/export/rina_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "rina_body_walk",
+    "file": "design/export/rina_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "rina_body_atk_bow",
+    "file": "design/export/rina_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_body_atk_dagger",
+    "file": "design/export/rina_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_body_cast",
+    "file": "design/export/rina_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_body_hurt",
+    "file": "design/export/rina_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "weapon_bow_t1",
+    "file": "design/export/weapon_bow_t1.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_t2",
+    "file": "design/export/weapon_bow_t2.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_t3",
+    "file": "design/export/weapon_bow_t3.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_t4",
+    "file": "design/export/weapon_bow_t4.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_dagger_t1",
+    "file": "design/export/weapon_dagger_t1.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_t2",
+    "file": "design/export/weapon_dagger_t2.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_t3",
+    "file": "design/export/weapon_dagger_t3.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_t4",
+    "file": "design/export/weapon_dagger_t4.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_quiver",
+    "file": "design/export/weapon_quiver.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  }
+]

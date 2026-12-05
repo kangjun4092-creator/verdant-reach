@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fx_die",
+    "file": "design/export/fx_die.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_crit",
+    "file": "design/export/fx_crit.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 22,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_heal",
+    "file": "design/export/fx_heal.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 8,
+    "fps": 12,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_slash",
+    "file": "design/export/fx_slash.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_explode",
+    "file": "design/export/fx_explode.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 8,
+    "fps": 14,
+    "loop": false,
+    "blend": "lighter"
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "weapon_bow_t1": {
+    "file": "design/export/weapon_bow_t1.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 3,
+    "grip": [
+      48,
+      48
+    ],
+    "nock_drawn": [
+      2,
+      48
+    ]
+  },
+  "weapon_bow_t2": {
+    "file": "design/export/weapon_bow_t2.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 3,
+    "grip": [
+      48,
+      48
+    ],
+    "nock_drawn": [
+      2,
+      48
+    ]
+  },
+  "weapon_bow_t3": {
+    "file": "design/export/weapon_bow_t3.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 3,
+    "grip": [
+      48,
+      48
+    ],
+    "nock_drawn": [
+      2,
+      48
+    ]
+  },
+  "weapon_bow_t4": {
+    "file": "design/export/weapon_bow_t4.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 3,
+    "grip": [
+      48,
+      48
+    ],
+    "nock_drawn": [
+      2,
+      48
+    ]
+  },
+  "weapon_dagger_t1": {
+    "file": "design/export/weapon_dagger_t1.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "grip": [
+      32,
+      32
+    ]
+  },
+  "weapon_dagger_t2": {
+    "file": "design/export/weapon_dagger_t2.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "grip": [
+      32,
+      32
+    ]
+  },
+  "weapon_dagger_t3": {
+    "file": "design/export/weapon_dagger_t3.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "grip": [
+      32,
+      32
+    ]
+  },
+  "weapon_dagger_t4": {
+    "file": "design/export/weapon_dagger_t4.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "grip": [
+      32,
+      32
+    ]
+  },
+  "weapon_quiver": {
+    "file": "design/export/weapon_quiver.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "grip": [
+      32,
+      32
+    ]
+  }
+}

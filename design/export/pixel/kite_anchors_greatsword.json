@@ -1,0 +1,394 @@
+{
+ "avatar": "kite",
+ "weapon": "greatsword",
+ "cell": 32,
+ "note": "\ub300\uac80: hand_r + rot_r\ub9cc \uc0ac\uc6a9(layerPlan dagger \uacbd\ub85c\uc640 \ub3d9\uc77c). \uacf5\uaca9 = \ubab8 \uc2dc\ud2b8 atk_dagger \uc7ac\uc0ac\uc6a9. \uac77\uae30\ub294 ANCHOR_FIX \uc801\uc6a9 \uae08\uc9c0. \ub098\uba38\uc9c0 \ud0a4(hand_l, back, rot_l, bow_f)\ub294 \uc6d0\ubcf8 \ubcf5\uc0ac(\ubbf8\uc0ac\uc6a9).",
+ "states": {
+  "idle": [
+   {
+    "hand_l": [
+     24,
+     22
+    ],
+    "hand_r": [
+     11,
+     22
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -35,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     24,
+     23
+    ],
+    "hand_r": [
+     11,
+     22
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -35,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     24,
+     22
+    ],
+    "hand_r": [
+     11,
+     22
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -38,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     26,
+     22
+    ],
+    "hand_r": [
+     10,
+     22
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -35,
+    "bow_f": 0
+   }
+  ],
+  "walk": [
+   {
+    "hand_l": [
+     25,
+     19
+    ],
+    "hand_r": [
+     18,
+     19
+    ],
+    "back": [
+     15,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -32,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     24,
+     21
+    ],
+    "hand_r": [
+     16,
+     19
+    ],
+    "back": [
+     15,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -28,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     20,
+     20
+    ],
+    "hand_r": [
+     15,
+     19
+    ],
+    "back": [
+     16,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -32,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     20,
+     20
+    ],
+    "hand_r": [
+     17,
+     19
+    ],
+    "back": [
+     16,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -38,
+    "bow_f": 0
+   }
+  ],
+  "atk_bow": [
+   {
+    "hand_l": [
+     24,
+     18
+    ],
+    "hand_r": [
+     11,
+     16
+    ],
+    "back": [
+     13,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": 160,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     24,
+     18
+    ],
+    "hand_r": [
+     10,
+     14
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 0,
+    "rot_r": 160,
+    "bow_f": 1
+   },
+   {
+    "hand_l": [
+     24,
+     18
+    ],
+    "hand_r": [
+     8,
+     19
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 0,
+    "rot_r": 160,
+    "bow_f": 2
+   },
+   {
+    "hand_l": [
+     24,
+     18
+    ],
+    "hand_r": [
+     9,
+     20
+    ],
+    "back": [
+     12,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": 160,
+    "bow_f": 0
+   }
+  ],
+  "atk_dagger": [
+   {
+    "hand_l": [
+     24,
+     19
+    ],
+    "hand_r": [
+     12,
+     15
+    ],
+    "back": [
+     12,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -55,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     17,
+     18
+    ],
+    "hand_r": [
+     23,
+     22
+    ],
+    "back": [
+     15,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": 10,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     14,
+     19
+    ],
+    "hand_r": [
+     25,
+     17
+    ],
+    "back": [
+     16,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": 135,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     13,
+     18
+    ],
+    "hand_r": [
+     24,
+     19
+    ],
+    "back": [
+     13,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": 150,
+    "bow_f": 0
+   }
+  ],
+  "cast": [
+   {
+    "hand_l": [
+     24,
+     22
+    ],
+    "hand_r": [
+     11,
+     22
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -35,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     23,
+     23
+    ],
+    "hand_r": [
+     12,
+     20
+    ],
+    "back": [
+     13,
+     15
+    ],
+    "rot_l": 0,
+    "rot_r": -10,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     25,
+     16
+    ],
+    "hand_r": [
+     8,
+     16
+    ],
+    "back": [
+     13,
+     15
+    ],
+    "rot_l": -10,
+    "rot_r": -5,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     24,
+     22
+    ],
+    "hand_r": [
+     11,
+     22
+    ],
+    "back": [
+     14,
+     15
+    ],
+    "rot_l": 5,
+    "rot_r": -35,
+    "bow_f": 0
+   }
+  ],
+  "hurt": [
+   {
+    "hand_l": [
+     26,
+     20
+    ],
+    "hand_r": [
+     11,
+     18
+    ],
+    "back": [
+     13,
+     15
+    ],
+    "rot_l": -10,
+    "rot_r": -55,
+    "bow_f": 0
+   },
+   {
+    "hand_l": [
+     25,
+     17
+    ],
+    "hand_r": [
+     12,
+     20
+    ],
+    "back": [
+     16,
+     15
+    ],
+    "rot_l": -20,
+    "rot_r": -65,
+    "bow_f": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "mon_puffcap",
+  "file": "design/export/mon_puffcap.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_burrbit",
+  "file": "design/export/mon_burrbit.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_cindertot",
+  "file": "design/export/mon_cindertot.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "mon_ashwing",
+  "file": "design/export/mon_ashwing.png",
+  "frameW": 72,
+  "frameH": 72,
+  "frames": 2
+ },
+ {
+  "id": "boss_mossback",
+  "file": "design/export/boss_mossback.png",
+  "frameW": 192,
+  "frameH": 192,
+  "frames": 2
+ },
+ {
+  "id": "tile_ch1",
+  "file": "design/export/tile_ch1.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "fx_arrow",
+  "file": "design/export/fx_arrow.png",
+  "frameW": 32,
+  "frameH": 16,
+  "frames": 1
+ },
+ {
+  "id": "icon_gold",
+  "file": "design/export/icon_gold.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "icon_gem",
+  "file": "design/export/icon_gem.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "icon_stone",
+  "file": "design/export/icon_stone.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "ui_swap",
+  "file": "design/export/ui_swap.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "ui_auto",
+  "file": "design/export/ui_auto.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_briar_volley",
+  "file": "design/export/skill_briar_volley.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_thorn_pierce",
+  "file": "design/export/skill_thorn_pierce.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_gale_rain",
+  "file": "design/export/skill_gale_rain.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_hawkeye",
+  "file": "design/export/skill_hawkeye.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_fern_flurry",
+  "file": "design/export/skill_fern_flurry.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_shadestep",
+  "file": "design/export/skill_shadestep.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_bramble_whirl",
+  "file": "design/export/skill_bramble_whirl.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ },
+ {
+  "id": "skill_wildheart",
+  "file": "design/export/skill_wildheart.png",
+  "frameW": 32,
+  "frameH": 32,
+  "frames": 1
+ }
+]

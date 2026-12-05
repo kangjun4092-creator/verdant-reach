@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rina_walk",
+    "file": "design/export/rina_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "rina_idle_anim",
+    "file": "design/export/rina_idle_sheet.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "rina_atk_bow",
+    "file": "design/export/rina_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_atk_dagger",
+    "file": "design/export/rina_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_hurt",
+    "file": "design/export/rina_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "props_ch1",
+  "file": "design/export/props_ch1.png",
+  "cells": [
+   {
+    "name": "tree_big",
+    "kind": "big",
+    "x": 0,
+    "y": 0,
+    "w": 51,
+    "h": 52
+   },
+   {
+    "name": "tree_small",
+    "kind": "big",
+    "x": 51,
+    "y": 14,
+    "w": 27,
+    "h": 38
+   },
+   {
+    "name": "rock_big",
+    "kind": "big",
+    "x": 78,
+    "y": 21,
+    "w": 38,
+    "h": 31
+   },
+   {
+    "name": "bush",
+    "kind": "small",
+    "x": 116,
+    "y": 35,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "name": "flowers",
+    "kind": "small",
+    "x": 140,
+    "y": 37,
+    "w": 16,
+    "h": 15
+   },
+   {
+    "name": "stump",
+    "kind": "small",
+    "x": 156,
+    "y": 36,
+    "w": 24,
+    "h": 16
+   }
+  ]
+ },
+ {
+  "id": "props_ch2",
+  "file": "design/export/props_ch2.png",
+  "cells": [
+   {
+    "name": "rock_dark",
+    "kind": "big",
+    "x": 0,
+    "y": 20,
+    "w": 64,
+    "h": 44
+   },
+   {
+    "name": "dead_tree",
+    "kind": "big",
+    "x": 64,
+    "y": 0,
+    "w": 58,
+    "h": 64
+   },
+   {
+    "name": "lava_crack",
+    "kind": "big",
+    "x": 122,
+    "y": 47,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "name": "ash_pile",
+    "kind": "small",
+    "x": 169,
+    "y": 52,
+    "w": 24,
+    "h": 12
+   },
+   {
+    "name": "ember_grass",
+    "kind": "small",
+    "x": 193,
+    "y": 51,
+    "w": 15,
+    "h": 13
+   },
+   {
+    "name": "volcanic_pebble",
+    "kind": "small",
+    "x": 208,
+    "y": 56,
+    "w": 16,
+    "h": 8
+   }
+  ]
+ },
+ {
+  "id": "props_ch3",
+  "file": "design/export/props_ch3.png",
+  "cells": [
+   {
+    "name": "maple_tree",
+    "kind": "big",
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   {
+    "name": "mossy_rock",
+    "kind": "big",
+    "x": 64,
+    "y": 28,
+    "w": 48,
+    "h": 36
+   },
+   {
+    "name": "fallen_log",
+    "kind": "big",
+    "x": 112,
+    "y": 34,
+    "w": 48,
+    "h": 30
+   },
+   {
+    "name": "leaf_pile",
+    "kind": "small",
+    "x": 160,
+    "y": 52,
+    "w": 23,
+    "h": 12
+   },
+   {
+    "name": "mushrooms",
+    "kind": "small",
+    "x": 183,
+    "y": 48,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "name": "acorn_bush",
+    "kind": "small",
+    "x": 203,
+    "y": 48,
+    "w": 24,
+    "h": 16
+   }
+  ]
+ },
+ {
+  "id": "props_ch4",
+  "file": "design/export/props_ch4.png",
+  "cells": [
+   {
+    "name": "root_tree",
+    "kind": "big",
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 60
+   },
+   {
+    "name": "weed_rock",
+    "kind": "big",
+    "x": 64,
+    "y": 25,
+    "w": 48,
+    "h": 35
+   },
+   {
+    "name": "reeds",
+    "kind": "big",
+    "x": 112,
+    "y": 11,
+    "w": 37,
+    "h": 49
+   },
+   {
+    "name": "puddle",
+    "kind": "small",
+    "x": 149,
+    "y": 49,
+    "w": 24,
+    "h": 11
+   },
+   {
+    "name": "lotus",
+    "kind": "small",
+    "x": 173,
+    "y": 46,
+    "w": 24,
+    "h": 14
+   },
+   {
+    "name": "shell_pile",
+    "kind": "small",
+    "x": 197,
+    "y": 44,
+    "w": 24,
+    "h": 16
+   }
+  ]
+ },
+ {
+  "id": "props_ch5",
+  "file": "design/export/props_ch5.png",
+  "cells": [
+   {
+    "name": "crystal_cluster",
+    "kind": "big",
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 63
+   },
+   {
+    "name": "stalagmite",
+    "kind": "big",
+    "x": 64,
+    "y": 15,
+    "w": 34,
+    "h": 48
+   },
+   {
+    "name": "bat_rock",
+    "kind": "big",
+    "x": 98,
+    "y": 25,
+    "w": 49,
+    "h": 38
+   },
+   {
+    "name": "glow_shrooms",
+    "kind": "small",
+    "x": 147,
+    "y": 42,
+    "w": 24,
+    "h": 21
+   },
+   {
+    "name": "crystal_small",
+    "kind": "small",
+    "x": 171,
+    "y": 47,
+    "w": 14,
+    "h": 16
+   },
+   {
+    "name": "dark_rock",
+    "kind": "small",
+    "x": 185,
+    "y": 47,
+    "w": 24,
+    "h": 16
+   }
+  ]
+ }
+]

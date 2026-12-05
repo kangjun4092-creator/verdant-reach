@@ -1,0 +1,2897 @@
+{
+ "fx_hit": {
+  "id": "fx_hit",
+  "file": "design/export/pixelfx/fx_hit.png",
+  "frameW": 98,
+  "frameH": 57,
+  "frames": 9,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   17,
+   35
+  ],
+  "light": true,
+  "src": "pixelfx:impacts/hit-spark",
+  "role": "기본 타격 스파크(피격)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "height": 12
+  },
+  "speed": 1.25,
+  "reach": 77
+ },
+ "fx_crit": {
+  "id": "fx_crit",
+  "file": "design/export/pixelfx/fx_crit.png",
+  "frameW": 155,
+  "frameH": 89,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   61,
+   49
+  ],
+  "light": true,
+  "src": "pixelfx:impacts/crit-hit",
+  "role": "치명타",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "height": 14
+  },
+  "speed": 1.3,
+  "reach": 0
+ },
+ "fx_slash": {
+  "id": "fx_slash",
+  "file": "design/export/pixelfx/fx_slash.png",
+  "frameW": 93,
+  "frameH": 83,
+  "frames": 13,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   47,
+   42
+  ],
+  "light": true,
+  "src": "pixelfx:melee/sword-slash",
+  "role": "단검 기본 베기",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "radius": 20,
+   "sparks": [
+    "#FFFFFF",
+    "#E8FF9A",
+    "#B6FF3B",
+    "#38B764"
+   ]
+  },
+  "speed": 1.25,
+  "reach": 45
+ },
+ "fx_die": {
+  "id": "fx_die",
+  "file": "design/export/pixelfx/fx_die.png",
+  "frameW": 83,
+  "frameH": 71,
+  "frames": 21,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   42,
+   36
+  ],
+  "light": true,
+  "src": "pixelfx:spawn/poof",
+  "role": "일반 몬스터 처치",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#FFFFFF"
+   ],
+   "stars": [
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.6,
+  "reach": 39
+ },
+ "fx_explode": {
+  "id": "fx_explode",
+  "file": "design/export/pixelfx/fx_explode.png",
+  "frameW": 200,
+  "frameH": 191,
+  "frames": 32,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   101,
+   93
+  ],
+  "light": true,
+  "src": "pixelfx:explosions/plasma-explosion",
+  "role": "보스 처치 폭발",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "accent": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#B6FF3B",
+    "#E8FF9A"
+   ]
+  },
+  "speed": 1.1,
+  "reach": 101
+ },
+ "fx_heal": {
+  "id": "fx_heal",
+  "file": "design/export/pixelfx/fx_heal.png",
+  "frameW": 38,
+  "frameH": 78,
+  "frames": 30,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   19,
+   69
+  ],
+  "light": true,
+  "src": "pixelfx:holy/heal",
+  "role": "부활·스테이지 클리어 회복",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.3,
+  "reach": 19
+ },
+ "fx_levelup": {
+  "id": "fx_levelup",
+  "file": "design/export/pixelfx/fx_levelup.png",
+  "frameW": 156,
+  "frameH": 128,
+  "frames": 41,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   78,
+   108
+  ],
+  "light": true,
+  "src": "pixelfx:ui/level-up",
+  "role": "레벨업·정예 처치",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "text": ""
+  },
+  "speed": 1.6,
+  "reach": 78
+ },
+ "fx_pickup": {
+  "id": "fx_pickup",
+  "file": "design/export/pixelfx/fx_pickup.png",
+  "frameW": 72,
+  "frameH": 79,
+  "frames": 22,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   36,
+   40
+  ],
+  "light": true,
+  "src": "pixelfx:pickups/collect-burst",
+  "role": "전리품·보상 획득, 강화 성공",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.3,
+  "reach": 34
+ },
+ "fx_arrow": {
+  "id": "fx_arrow",
+  "file": "design/export/pixelfx/fx_arrow.png",
+  "frameW": 63,
+  "frameH": 13,
+  "frames": 1,
+  "px": 1,
+  "pivot": [
+   32,
+   7
+  ],
+  "light": true,
+  "src": "pixelfx:projectiles/arrow",
+  "role": "기본 화살(투사체, 1프레임)",
+  "opts": {
+   "palette": [
+    "#1E5E3B",
+    "#38B764",
+    "#E8E2D6",
+    "#FFFFFF"
+   ],
+   "wind": "#A7F070"
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_rage": {
+  "id": "fx_rage",
+  "file": "design/export/pixelfx/fx_rage.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "보스 분노(기본)",
+  "opts": {
+   "palette": [
+    "#1A0208",
+    "#4A0612",
+    "#8A0C1C",
+    "#C81828",
+    "#E43B44",
+    "#FF7A7A",
+    "#FFC8C8",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#3A1010",
+    "#8A0C1C",
+    "#E43B44",
+    "#FF7A7A",
+    "#4A0612",
+    "#C81828",
+    "#FF3040",
+    "#FFC8C8",
+    "#2A0508",
+    "#8A0C1C",
+    "#E0302C",
+    "#FF9A9A"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_rage_mossback": {
+  "id": "fx_rage_mossback",
+  "file": "design/export/pixelfx/fx_rage_mossback.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 이끼 골렘",
+  "opts": {
+   "palette": [
+    "#1A0208",
+    "#4A0612",
+    "#8A0C1C",
+    "#C81828",
+    "#E43B44",
+    "#FF7A7A",
+    "#FFC8C8",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#123818",
+    "#2E6B2F",
+    "#5FA83A",
+    "#B6FF3B",
+    "#3B4048",
+    "#6B7280",
+    "#9AA3AD",
+    "#E8FF9A",
+    "#123818",
+    "#2E6B2F",
+    "#5FA83A",
+    "#B6FF3B"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_rage_ember": {
+  "id": "fx_rage_ember",
+  "file": "design/export/pixelfx/fx_rage_ember.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 불씨 보스",
+  "opts": {
+   "palette": [
+    "#1f0b10",
+    "#4a1118",
+    "#8c1d1c",
+    "#cc3a1a",
+    "#f2701f",
+    "#ffae35",
+    "#ffe27a",
+    "#fff8d6"
+   ],
+   "leaves": [
+    "#4A1712",
+    "#C9281F",
+    "#F2561D",
+    "#FFB070",
+    "#5A0A0A",
+    "#C8281A",
+    "#FF7A2A",
+    "#FFD27A",
+    "#3A1010",
+    "#9A2E1C",
+    "#E0642A",
+    "#FFE26B"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_rage_treant": {
+  "id": "fx_rage_treant",
+  "file": "design/export/pixelfx/fx_rage_treant.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 나무 거인",
+  "opts": {
+   "palette": [
+    "#1A0208",
+    "#4A0612",
+    "#8A0C1C",
+    "#C81828",
+    "#E43B44",
+    "#FF7A7A",
+    "#FFC8C8",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#123818",
+    "#2F7A2A",
+    "#6CB83A",
+    "#C8F070",
+    "#1E5E3B",
+    "#38B764",
+    "#A7F070",
+    "#E8FF9A",
+    "#1E5E3B",
+    "#38B764",
+    "#B6FF3B",
+    "#E8FF9A"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_rage_serpent": {
+  "id": "fx_rage_serpent",
+  "file": "design/export/pixelfx/fx_rage_serpent.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 뱀",
+  "opts": {
+   "palette": [
+    "#0d1a0c",
+    "#173a14",
+    "#265e18",
+    "#3f8a1e",
+    "#6cb82a",
+    "#a8e04a",
+    "#e0ff8a"
+   ],
+   "leaves": [
+    "#173320",
+    "#318232",
+    "#8EEA3F",
+    "#CFFF63",
+    "#0E1D14",
+    "#23552E",
+    "#55B92F",
+    "#F6FFC2",
+    "#2C1A3A",
+    "#5A2E8E",
+    "#8EEA3F",
+    "#CFFF63"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_rage_gloomcap": {
+  "id": "fx_rage_gloomcap",
+  "file": "design/export/pixelfx/fx_rage_gloomcap.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 그늘버섯",
+  "opts": {
+   "palette": [
+    "#050308",
+    "#0f0a18",
+    "#1c1230",
+    "#2c1a4a",
+    "#432468",
+    "#5e3290",
+    "#8048b8",
+    "#a970e0"
+   ],
+   "leaves": [
+    "#150C26",
+    "#461A84",
+    "#9D5CEC",
+    "#CFA6FF",
+    "#06040B",
+    "#2A1150",
+    "#6F2CC0",
+    "#F6EAFF",
+    "#150C26",
+    "#461A84",
+    "#9D5CEC",
+    "#CFA6FF"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_skill_briar_volley": {
+  "id": "fx_skill_briar_volley",
+  "file": "design/export/pixelfx/fx_skill_briar_volley.png",
+  "frameW": 113,
+  "frameH": 44,
+  "frames": 28,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   57,
+   23
+  ],
+  "light": true,
+  "src": "pixelfx:nature/root-snare",
+  "role": "가시 연사(대상에 가시 덩굴)",
+  "opts": {
+   "glow": [
+    "#123818",
+    "#2F7A2A",
+    "#6CB83A",
+    "#B6FF3B"
+   ]
+  },
+  "speed": 2,
+  "reach": 0
+ },
+ "fx_skill_thorn_pierce": {
+  "id": "fx_skill_thorn_pierce",
+  "file": "design/export/pixelfx/fx_skill_thorn_pierce.png",
+  "frameW": 212,
+  "frameH": 83,
+  "frames": 12,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   17,
+   54
+  ],
+  "light": true,
+  "rot": true,
+  "src": "pixelfx:arcane/arcane-beam",
+  "role": "가시 관통(직선 광선)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 194
+ },
+ "fx_skill_gale_rain": {
+  "id": "fx_skill_gale_rain",
+  "file": "design/export/pixelfx/fx_skill_gale_rain.png",
+  "frameW": 156,
+  "frameH": 144,
+  "frames": 41,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   92,
+   128
+  ],
+  "light": true,
+  "world": 70,
+  "src": "pixelfx:arcane/star-fall",
+  "role": "질풍 화살비(반경 70 장판)",
+  "opts": {
+   "palette": [
+    "#0B1A2C",
+    "#14485E",
+    "#1F7F96",
+    "#2CB8D0",
+    "#7FE3FF",
+    "#BFF4FF",
+    "#E8FDFF",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.25,
+  "reach": 92
+ },
+ "fx_skill_hawkeye": {
+  "id": "fx_skill_hawkeye",
+  "file": "design/export/pixelfx/fx_skill_hawkeye.png",
+  "frameW": 169,
+  "frameH": 130,
+  "frames": 24,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   85,
+   65
+  ],
+  "light": true,
+  "src": "pixelfx:arcane/mana-burst",
+  "role": "매의 눈 집중(공격 버프)",
+  "opts": {
+   "palette": [
+    "#2A0E04",
+    "#5E2408",
+    "#A0440E",
+    "#E07A18",
+    "#FFB02E",
+    "#FFD27A",
+    "#FFF0C8",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.6,
+  "reach": 85
+ },
+ "fx_skill_homing_arrow": {
+  "id": "fx_skill_homing_arrow",
+  "file": "design/export/pixelfx/fx_skill_homing_arrow.png",
+  "frameW": 81,
+  "frameH": 15,
+  "frames": 12,
+  "fps": 20,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   41,
+   8
+  ],
+  "light": true,
+  "rot": true,
+  "src": "pixelfx:projectiles/arrow",
+  "role": "길잡이 화살(유도 투사체 루프)",
+  "opts": {
+   "palette": [
+    "#14485E",
+    "#2CB8D0",
+    "#BFF4FF",
+    "#FFFFFF"
+   ],
+   "wind": "#7FE3FF"
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_skill_vine_net": {
+  "id": "fx_skill_vine_net",
+  "file": "design/export/pixelfx/fx_skill_vine_net.png",
+  "frameW": 136,
+  "frameH": 86,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   68,
+   64
+  ],
+  "light": true,
+  "world": 60,
+  "src": "pixelfx:vine-circle",
+  "role": "덩굴 그물(반경 60 감속 장판 루프)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "radius": 60
+  },
+  "speed": 1,
+  "reach": 67
+ },
+ "fx_skill_star_fall": {
+  "id": "fx_skill_star_fall",
+  "file": "design/export/pixelfx/fx_skill_star_fall.png",
+  "frameW": 152,
+  "frameH": 172,
+  "frames": 49,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   85,
+   148
+  ],
+  "light": true,
+  "world": 45,
+  "src": "pixelfx:star-strike",
+  "role": "별똥 낙하(지점당 반경 45)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "reach": 45
+  },
+  "speed": 1,
+  "reach": 84
+ },
+ "fx_skill_dew_burst": {
+  "id": "fx_skill_dew_burst",
+  "file": "design/export/pixelfx/fx_skill_dew_burst.png",
+  "frameW": 85,
+  "frameH": 101,
+  "frames": 33,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   44,
+   57
+  ],
+  "light": true,
+  "world": 50,
+  "src": "pixelfx:ice/snowflake-burst",
+  "role": "이슬 폭죽 착탄(반경 50)",
+  "opts": {
+   "palette": [
+    "#0A1630",
+    "#123063",
+    "#1B5596",
+    "#2A7FC4",
+    "#45A9E3",
+    "#9FE8FF",
+    "#DFF8FF",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 2,
+  "reach": 44
+ },
+ "fx_skill_grove_wisp": {
+  "id": "fx_skill_grove_wisp",
+  "file": "design/export/pixelfx/fx_skill_grove_wisp.png",
+  "frameW": 87,
+  "frameH": 106,
+  "frames": 31,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   45,
+   88
+  ],
+  "light": true,
+  "src": "pixelfx:nature/healing-bloom",
+  "role": "숲지기 정령 소환",
+  "opts": {
+   "palette": [
+    "#0A1F18",
+    "#0F3D2E",
+    "#147052",
+    "#1FA878",
+    "#4FE0A0",
+    "#8CFFB4",
+    "#D8FFE6",
+    "#FFFFFF"
+   ],
+   "heart": [
+    "#147052",
+    "#4FE0A0",
+    "#8CFFB4",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 2.2,
+  "reach": 45
+ },
+ "fx_skill_fern_flurry": {
+  "id": "fx_skill_fern_flurry",
+  "file": "design/export/pixelfx/fx_skill_fern_flurry.png",
+  "frameW": 106,
+  "frameH": 90,
+  "frames": 14,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   53,
+   45
+  ],
+  "light": true,
+  "src": "pixelfx:melee/double-slash",
+  "role": "고사리 난도(연속 베기)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "sparks": [
+    "#FFFFFF",
+    "#E8FF9A",
+    "#B6FF3B",
+    "#38B764"
+   ]
+  },
+  "speed": 1.2,
+  "reach": 46
+ },
+ "fx_skill_shadestep": {
+  "id": "fx_skill_shadestep",
+  "file": "design/export/pixelfx/fx_skill_shadestep.png",
+  "frameW": 83,
+  "frameH": 73,
+  "frames": 21,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   42,
+   37
+  ],
+  "light": true,
+  "src": "pixelfx:arcane/blink-in",
+  "role": "그늘 걸음(순간 이동 도착)",
+  "opts": {
+   "palette": [
+    "#140A26",
+    "#2B1252",
+    "#481C88",
+    "#6B2CC0",
+    "#9A48EC",
+    "#B48CFF",
+    "#ECC8FF",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.4,
+  "reach": 33
+ },
+ "fx_skill_bramble_whirl": {
+  "id": "fx_skill_bramble_whirl",
+  "file": "design/export/pixelfx/fx_skill_bramble_whirl.png",
+  "frameW": 188,
+  "frameH": 79,
+  "frames": 17,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   84,
+   52
+  ],
+  "light": true,
+  "world": 50,
+  "src": "pixelfx:melee/spin-slash",
+  "role": "가시 회오리(반경 50 회전 베기)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "radius": 50,
+   "sparks": [
+    "#FFFFFF",
+    "#E8FF9A",
+    "#B6FF3B",
+    "#38B764"
+   ]
+  },
+  "speed": 1,
+  "reach": 103
+ },
+ "fx_skill_wildheart": {
+  "id": "fx_skill_wildheart",
+  "file": "design/export/pixelfx/fx_skill_wildheart.png",
+  "frameW": 101,
+  "frameH": 93,
+  "frames": 24,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "야성 폭주(공속 버프, 발밑)",
+  "opts": {
+   "palette": [
+    "#06202A",
+    "#0B4452",
+    "#12707E",
+    "#1AA6B4",
+    "#2CE8F5",
+    "#9CF6FF",
+    "#E0FDFF",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#06202A",
+    "#12707E",
+    "#2CE8F5",
+    "#E0FDFF",
+    "#0B4452",
+    "#1AA6B4",
+    "#9CF6FF",
+    "#FFFFFF",
+    "#06202A",
+    "#12707E",
+    "#2CE8F5",
+    "#E0FDFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_skill_dew_slash": {
+  "id": "fx_skill_dew_slash",
+  "file": "design/export/pixelfx/fx_skill_dew_slash.png",
+  "frameW": 136,
+  "frameH": 98,
+  "frames": 13,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   44,
+   78
+  ],
+  "light": true,
+  "rot": true,
+  "world": 64,
+  "src": "pixelfx:melee/sword-slash",
+  "role": "이슬 베기(전방 부채꼴 반경 64)",
+  "opts": {
+   "palette": [
+    "#0A1630",
+    "#123063",
+    "#1B5596",
+    "#2A7FC4",
+    "#45A9E3",
+    "#9FE8FF",
+    "#DFF8FF",
+    "#FFFFFF"
+   ],
+   "radius": 64,
+   "sparks": [
+    "#FFFFFF",
+    "#DFF8FF",
+    "#9FE8FF",
+    "#45A9E3"
+   ]
+  },
+  "speed": 1.25,
+  "reach": 91
+ },
+ "fx_skill_venom_leaf": {
+  "id": "fx_skill_venom_leaf",
+  "file": "design/export/pixelfx/fx_skill_venom_leaf.png",
+  "frameW": 50,
+  "frameH": 58,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   23,
+   48
+  ],
+  "light": true,
+  "src": "pixelfx:nature/toxic-puddle",
+  "role": "독잎(중독 표시 루프, 발밑 독 웅덩이)",
+  "opts": {
+   "width": 18,
+   "sheen": [
+    "#1E5E3B",
+    "#38B764",
+    "#7CFF4F",
+    "#CFFF63"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_skill_boomerang_scythe": {
+  "id": "fx_skill_boomerang_scythe",
+  "file": "design/export/pixelfx/fx_skill_boomerang_scythe.png",
+  "frameW": 95,
+  "frameH": 46,
+  "frames": 10,
+  "fps": 20,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   48,
+   23
+  ],
+  "light": true,
+  "rot": true,
+  "src": "pixelfx:projectiles/energy-disc",
+  "role": "회전 낫(왕복 투사체 루프)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF"
+   ],
+   "speed": 0,
+   "size": 9
+  },
+  "speed": 1,
+  "reach": 48
+ },
+ "fx_skill_storm_eye": {
+  "id": "fx_skill_storm_eye",
+  "file": "design/export/pixelfx/fx_skill_storm_eye.png",
+  "frameW": 140,
+  "frameH": 86,
+  "frames": 45,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   70,
+   43
+  ],
+  "light": true,
+  "world": 70,
+  "src": "pixelfx:storm-eye",
+  "role": "폭풍의 눈(반경 70 견인 장판 루프)",
+  "opts": {
+   "palette": [
+    "#0B1A2C",
+    "#14485E",
+    "#1F7F96",
+    "#2CB8D0",
+    "#7FE3FF",
+    "#BFF4FF",
+    "#E8FDFF",
+    "#FFFFFF"
+   ],
+   "radius": 70
+  },
+  "speed": 1,
+  "reach": 70
+ },
+ "fx_summon_burst_b": {
+  "id": "fx_summon_burst_b",
+  "file": "design/export/pixelfx/fx_summon_burst_b.png",
+  "frameW": 166,
+  "frameH": 141,
+  "frames": 25,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   83,
+   71
+  ],
+  "light": true,
+  "src": "pixelfx:arcane/mana-burst",
+  "role": "소환 개봉 폭발 B·A(파랑)",
+  "opts": {
+   "palette": [
+    "#0A1630",
+    "#123063",
+    "#1B5596",
+    "#2A7FC4",
+    "#45A9E3",
+    "#9FE8FF",
+    "#DFF8FF",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.5,
+  "reach": 83
+ },
+ "fx_summon_burst_s": {
+  "id": "fx_summon_burst_s",
+  "file": "design/export/pixelfx/fx_summon_burst_s.png",
+  "frameW": 166,
+  "frameH": 141,
+  "frames": 25,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   83,
+   71
+  ],
+  "light": true,
+  "src": "pixelfx:arcane/mana-burst",
+  "role": "소환 개봉 폭발 S(금)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.5,
+  "reach": 83
+ },
+ "fx_summon_burst_ss": {
+  "id": "fx_summon_burst_ss",
+  "file": "design/export/pixelfx/fx_summon_burst_ss.png",
+  "frameW": 166,
+  "frameH": 141,
+  "frames": 25,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   83,
+   71
+  ],
+  "light": true,
+  "src": "pixelfx:arcane/mana-burst",
+  "role": "소환 개봉 폭발 SS·SSS(라임)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.5,
+  "reach": 83
+ },
+ "fx_summon_beam_s": {
+  "id": "fx_summon_beam_s",
+  "file": "design/export/pixelfx/fx_summon_beam_s.png",
+  "frameW": 56,
+  "frameH": 164,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   28,
+   157
+  ],
+  "light": true,
+  "src": "pixelfx:pickups/loot-beam",
+  "role": "소환 빛기둥 S(금, 루프)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 28
+ },
+ "fx_summon_beam_ss": {
+  "id": "fx_summon_beam_ss",
+  "file": "design/export/pixelfx/fx_summon_beam_ss.png",
+  "frameW": 56,
+  "frameH": 164,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   28,
+   157
+  ],
+  "light": true,
+  "src": "pixelfx:pickups/loot-beam",
+  "role": "소환 빛기둥 SS·SSS(라임, 루프)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 28
+ },
+ "fx_wfx_aura_bow": {
+  "id": "fx_wfx_aura_bow",
+  "file": "design/export/pixelfx/fx_wfx_aura_bow.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "무기 강화 +20 오라(활, 잎)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#123818",
+    "#2F7A2A",
+    "#6CB83A",
+    "#C8F070",
+    "#1E5E3B",
+    "#38B764",
+    "#A7F070",
+    "#E8FF9A",
+    "#1E5E3B",
+    "#38B764",
+    "#B6FF3B",
+    "#E8FF9A"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_wfx_aura_dagger": {
+  "id": "fx_wfx_aura_dagger",
+  "file": "design/export/pixelfx/fx_wfx_aura_dagger.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "무기 강화 +20 오라(단검, 불씨)",
+  "opts": {
+   "palette": [
+    "#1f0b10",
+    "#4a1118",
+    "#8c1d1c",
+    "#cc3a1a",
+    "#f2701f",
+    "#ffae35",
+    "#ffe27a",
+    "#fff8d6"
+   ],
+   "leaves": [
+    "#4A1712",
+    "#C9281F",
+    "#F2561D",
+    "#FFB070",
+    "#5A0A0A",
+    "#C8281A",
+    "#FF7A2A",
+    "#FFD27A",
+    "#3A1010",
+    "#9A2E1C",
+    "#E0642A",
+    "#FFE26B"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_wfx_rune_bow": {
+  "id": "fx_wfx_rune_bow",
+  "file": "design/export/pixelfx/fx_wfx_rune_bow.png",
+  "frameW": 52,
+  "frameH": 68,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   26,
+   54
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "무기 강화 +10 룬 링(활, 사각)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "radius": 18,
+   "runes": 8,
+   "column": 0.35,
+   "motes": 22
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_rune_dagger": {
+  "id": "fx_wfx_rune_dagger",
+  "file": "design/export/pixelfx/fx_wfx_rune_dagger.png",
+  "frameW": 52,
+  "frameH": 68,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   26,
+   54
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "무기 강화 +10 룬 링(단검, 8각 별)",
+  "opts": {
+   "palette": [
+    "#2A0E04",
+    "#5E2408",
+    "#A0440E",
+    "#E07A18",
+    "#FFB02E",
+    "#FFD27A",
+    "#FFF0C8",
+    "#FFFFFF"
+   ],
+   "radius": 18,
+   "runes": 8,
+   "star": true,
+   "column": 0.35,
+   "motes": 22
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_pillar_bow": {
+  "id": "fx_wfx_pillar_bow",
+  "file": "design/export/pixelfx/fx_wfx_pillar_bow.png",
+  "frameW": 30,
+  "frameH": 43,
+  "frames": 24,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   16,
+   38
+  ],
+  "light": true,
+  "src": "pixelfx:body-aura",
+  "role": "무기 강화 +15 번개 오라(활)",
+  "opts": {
+   "palette": [
+    "#0B1A2C",
+    "#14485E",
+    "#1F7F96",
+    "#2CB8D0",
+    "#7FE3FF",
+    "#BFF4FF",
+    "#E8FDFF",
+    "#FFFFFF"
+   ],
+   "shape": "bolt",
+   "count": 12,
+   "width": 12,
+   "height": 34
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_pillar_dagger": {
+  "id": "fx_wfx_pillar_dagger",
+  "file": "design/export/pixelfx/fx_wfx_pillar_dagger.png",
+  "frameW": 30,
+  "frameH": 38,
+  "frames": 24,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   16,
+   34
+  ],
+  "light": true,
+  "src": "pixelfx:body-aura",
+  "role": "무기 강화 +15 불꽃 오라(단검)",
+  "opts": {
+   "palette": [
+    "#1f0b10",
+    "#4a1118",
+    "#8c1d1c",
+    "#cc3a1a",
+    "#f2701f",
+    "#ffae35",
+    "#ffe27a",
+    "#fff8d6"
+   ],
+   "shape": "flame",
+   "count": 18,
+   "width": 12,
+   "height": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_shock_bow": {
+  "id": "fx_wfx_shock_bow",
+  "file": "design/export/pixelfx/fx_wfx_shock_bow.png",
+  "frameW": 62,
+  "frameH": 28,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   31,
+   17
+  ],
+  "light": true,
+  "src": "pixelfx:shock-ring",
+  "role": "무기 강화 +25 충격파 바닥 링(활, 단발 반복)",
+  "opts": {
+   "palette": [
+    "#0B1A2C",
+    "#14485E",
+    "#1F7F96",
+    "#2CB8D0",
+    "#7FE3FF",
+    "#BFF4FF",
+    "#E8FDFF",
+    "#FFFFFF"
+   ],
+   "reach": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_shock_dagger": {
+  "id": "fx_wfx_shock_dagger",
+  "file": "design/export/pixelfx/fx_wfx_shock_dagger.png",
+  "frameW": 62,
+  "frameH": 28,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   31,
+   17
+  ],
+  "light": true,
+  "src": "pixelfx:shock-ring",
+  "role": "무기 강화 +25 충격파 바닥 링(단검, 단발 반복)",
+  "opts": {
+   "palette": [
+    "#2A0E04",
+    "#5E2408",
+    "#A0440E",
+    "#E07A18",
+    "#FFB02E",
+    "#FFD27A",
+    "#FFF0C8",
+    "#FFFFFF"
+   ],
+   "reach": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_halo_bow": {
+  "id": "fx_wfx_halo_bow",
+  "file": "design/export/pixelfx/fx_wfx_halo_bow.png",
+  "frameW": 32,
+  "frameH": 33,
+  "frames": 30,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   15,
+   59
+  ],
+  "light": true,
+  "src": "pixelfx:holy/halo",
+  "role": "무기 강화 +30 머리 위 후광(활)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_halo_dagger": {
+  "id": "fx_wfx_halo_dagger",
+  "file": "design/export/pixelfx/fx_wfx_halo_dagger.png",
+  "frameW": 32,
+  "frameH": 33,
+  "frames": 30,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   15,
+   59
+  ],
+  "light": true,
+  "src": "pixelfx:holy/halo",
+  "role": "무기 강화 +30 머리 위 후광(단검)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_enh_spark": {
+  "id": "fx_enh_spark",
+  "file": "design/export/pixelfx/fx_enh_spark.png",
+  "frameW": 168,
+  "frameH": 71,
+  "frames": 16,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   80,
+   59
+  ],
+  "light": true,
+  "src": "pixelfx:impacts/parry",
+  "role": "강화 성공 대장간 타격 스파크",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "height": 16
+  },
+  "speed": 1.3,
+  "reach": 87
+ },
+ "fx_enh_smoke": {
+  "id": "fx_enh_smoke",
+  "file": "design/export/pixelfx/fx_enh_smoke.png",
+  "frameW": 82,
+  "frameH": 73,
+  "frames": 24,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   38,
+   63
+  ],
+  "light": true,
+  "src": "pixelfx:spawn/poof",
+  "role": "강화 실패 작은 연기",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#FFFFFF"
+   ],
+   "stars": [
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0"
+   ]
+  },
+  "speed": 1.4,
+  "reach": 43
+ },
+ "fx_skillup": {
+  "id": "fx_skillup",
+  "file": "design/export/pixelfx/fx_skillup.png",
+  "frameW": 156,
+  "frameH": 128,
+  "frames": 41,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   78,
+   108
+  ],
+  "light": true,
+  "src": "pixelfx:ui/level-up",
+  "role": "스킬 레벨업(라임)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "text": ""
+  },
+  "speed": 1.6,
+  "reach": 78
+ },
+ "fx_cast_wave_s": {
+  "id": "fx_cast_wave_s",
+  "file": "design/export/pixelfx/fx_cast_wave_s.png",
+  "frameW": 70,
+  "frameH": 30,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   35,
+   18
+  ],
+  "light": true,
+  "src": "pixelfx:shock-ring",
+  "role": "스킬 시전 2단계 충격파(작게)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "reach": 34,
+   "sparks": 8
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_cast_wave_l": {
+  "id": "fx_cast_wave_l",
+  "file": "design/export/pixelfx/fx_cast_wave_l.png",
+  "frameW": 122,
+  "frameH": 45,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   61,
+   24
+  ],
+  "light": true,
+  "src": "pixelfx:shock-ring",
+  "role": "스킬 시전 3단계 충격파(크게)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "reach": 60,
+   "sparks": 16
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_0": {
+  "id": "fx_set_ring_0",
+  "file": "design/export/pixelfx/fx_set_ring_0.png",
+  "frameW": 72,
+  "frameH": 73,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 0)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#7F9C8A",
+    "#A7C4A0",
+    "#D8E6D0",
+    "#F4F8F0",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_1": {
+  "id": "fx_set_ring_1",
+  "file": "design/export/pixelfx/fx_set_ring_1.png",
+  "frameW": 72,
+  "frameH": 73,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 1)",
+  "opts": {
+   "palette": [
+    "#0A1F10",
+    "#14452A",
+    "#1E6B3A",
+    "#2E9A4E",
+    "#38B764",
+    "#7CDB8F",
+    "#C8F5D0",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_2": {
+  "id": "fx_set_ring_2",
+  "file": "design/export/pixelfx/fx_set_ring_2.png",
+  "frameW": 72,
+  "frameH": 73,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 2)",
+  "opts": {
+   "palette": [
+    "#0A1630",
+    "#123063",
+    "#1B5596",
+    "#2A7FC4",
+    "#45A9E3",
+    "#9FE8FF",
+    "#DFF8FF",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_3": {
+  "id": "fx_set_ring_3",
+  "file": "design/export/pixelfx/fx_set_ring_3.png",
+  "frameW": 72,
+  "frameH": 74,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 3)",
+  "opts": {
+   "palette": [
+    "#06202A",
+    "#0B4452",
+    "#12707E",
+    "#1AA6B4",
+    "#2CE8F5",
+    "#9CF6FF",
+    "#E0FDFF",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_4": {
+  "id": "fx_set_ring_4",
+  "file": "design/export/pixelfx/fx_set_ring_4.png",
+  "frameW": 72,
+  "frameH": 74,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 4)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_5": {
+  "id": "fx_set_ring_5",
+  "file": "design/export/pixelfx/fx_set_ring_5.png",
+  "frameW": 72,
+  "frameH": 74,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 5)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_ring_6": {
+  "id": "fx_set_ring_6",
+  "file": "design/export/pixelfx/fx_set_ring_6.png",
+  "frameW": 72,
+  "frameH": 74,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   36,
+   56
+  ],
+  "light": true,
+  "src": "pixelfx:rune-ring",
+  "role": "세트 2부위 발밑 룬 링(세트 6)",
+  "opts": {
+   "palette": [
+    "#203010",
+    "#3E5E1E",
+    "#6C9A2E",
+    "#A7D84A",
+    "#D2F57A",
+    "#E8FF9A",
+    "#F8FFE0",
+    "#FFFFFF"
+   ],
+   "radius": 28,
+   "runes": 12,
+   "column": 0.5,
+   "motes": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_aura_0": {
+  "id": "fx_set_aura_0",
+  "file": "design/export/pixelfx/fx_set_aura_0.png",
+  "frameW": 32,
+  "frameH": 40,
+  "frames": 24,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   18,
+   36
+  ],
+  "light": true,
+  "src": "pixelfx:body-aura",
+  "role": "세트 5부위 지속 오라(세트 0)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#7F9C8A",
+    "#A7C4A0",
+    "#D8E6D0",
+    "#F4F8F0",
+    "#FFFFFF"
+   ],
+   "shape": "leaf",
+   "count": 22,
+   "width": 14,
+   "height": 32
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_aura_1": {
+  "id": "fx_set_aura_1",
+  "file": "design/export/pixelfx/fx_set_aura_1.png",
+  "frameW": 50,
+  "frameH": 52,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   25,
+   49
+  ],
+  "light": true,
+  "src": "pixelfx:holy/divine-shield",
+  "role": "세트 5부위 지속 오라(세트 1)",
+  "opts": {
+   "palette": [
+    "#0A1F10",
+    "#14452A",
+    "#1E6B3A",
+    "#2E9A4E",
+    "#38B764",
+    "#7CDB8F",
+    "#C8F5D0",
+    "#FFFFFF"
+   ],
+   "radius": 20
+  },
+  "speed": 1,
+  "reach": 25
+ },
+ "fx_set_aura_2": {
+  "id": "fx_set_aura_2",
+  "file": "design/export/pixelfx/fx_set_aura_2.png",
+  "frameW": 32,
+  "frameH": 39,
+  "frames": 24,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   18,
+   34
+  ],
+  "light": true,
+  "src": "pixelfx:body-aura",
+  "role": "세트 5부위 지속 오라(세트 2)",
+  "opts": {
+   "palette": [
+    "#0A1630",
+    "#123063",
+    "#1B5596",
+    "#2A7FC4",
+    "#45A9E3",
+    "#9FE8FF",
+    "#DFF8FF",
+    "#FFFFFF"
+   ],
+   "shape": "shard",
+   "count": 14,
+   "width": 14,
+   "height": 30
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_aura_3": {
+  "id": "fx_set_aura_3",
+  "file": "design/export/pixelfx/fx_set_aura_3.png",
+  "frameW": 44,
+  "frameH": 78,
+  "frames": 45,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   22,
+   71
+  ],
+  "light": true,
+  "src": "pixelfx:fire/spirit-flame",
+  "role": "세트 5부위 지속 오라(세트 3)",
+  "opts": {
+   "palette": [
+    "#06202A",
+    "#0B4452",
+    "#12707E",
+    "#1AA6B4",
+    "#2CE8F5",
+    "#9CF6FF",
+    "#E0FDFF",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 22
+ },
+ "fx_set_aura_4": {
+  "id": "fx_set_aura_4",
+  "file": "design/export/pixelfx/fx_set_aura_4.png",
+  "frameW": 32,
+  "frameH": 33,
+  "frames": 30,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   15,
+   59
+  ],
+  "light": true,
+  "src": "pixelfx:holy/halo",
+  "role": "세트 5부위 지속 오라(세트 4)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_set_aura_5": {
+  "id": "fx_set_aura_5",
+  "file": "design/export/pixelfx/fx_set_aura_5.png",
+  "frameW": 56,
+  "frameH": 99,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   28,
+   91
+  ],
+  "light": true,
+  "src": "pixelfx:shadow/shadow-flames",
+  "role": "세트 5부위 지속 오라(세트 5)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 28
+ },
+ "fx_set_aura_6": {
+  "id": "fx_set_aura_6",
+  "file": "design/export/pixelfx/fx_set_aura_6.png",
+  "frameW": 100,
+  "frameH": 100,
+  "frames": 60,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   51,
+   50
+  ],
+  "light": true,
+  "src": "pixelfx:holy/sunburst",
+  "role": "세트 5부위 지속 오라(세트 6)",
+  "opts": {
+   "palette": [
+    "#203010",
+    "#3E5E1E",
+    "#6C9A2E",
+    "#A7D84A",
+    "#D2F57A",
+    "#E8FF9A",
+    "#F8FFE0",
+    "#FFFFFF"
+   ],
+   "rays": 8
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_set_open": {
+  "id": "fx_set_open",
+  "file": "design/export/pixelfx/fx_set_open.png",
+  "frameW": 192,
+  "frameH": 218,
+  "frames": 51,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   141,
+   246
+  ],
+  "light": true,
+  "src": "pixelfx:holy/holy-pillar",
+  "role": "세트 5부위 완성 개방 빛기둥",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "shafts": 5
+  },
+  "speed": 1.4,
+  "reach": 0
+ },
+ "fx_rage_runemane": {
+  "id": "fx_rage_runemane",
+  "file": "design/export/pixelfx/fx_rage_runemane.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 룬갈기 수호수(12/05 대보스 변형, 금빛 소용돌이 + 청록 룬 조각)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#06202A",
+    "#12707E",
+    "#2CE8F5",
+    "#E0FDFF",
+    "#0B4452",
+    "#1AA6B4",
+    "#9CF6FF",
+    "#FFFFFF",
+    "#06202A",
+    "#12707E",
+    "#2CE8F5",
+    "#9CF6FF"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_rage_rimetusk": {
+  "id": "fx_rage_rimetusk",
+  "file": "design/export/pixelfx/fx_rage_rimetusk.png",
+  "frameW": 101,
+  "frameH": 92,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   49,
+   85
+  ],
+  "light": true,
+  "src": "pixelfx:nature/leaf-storm",
+  "role": "분노: 서리엄니(12/05 대보스 변형)",
+  "opts": {
+   "palette": [
+    "#0B1A2C",
+    "#14485E",
+    "#1F7F96",
+    "#2CB8D0",
+    "#7FE3FF",
+    "#BFF4FF",
+    "#E8FDFF",
+    "#FFFFFF"
+   ],
+   "leaves": [
+    "#14485E",
+    "#7FE3FF",
+    "#D8E6F0",
+    "#FFFFFF",
+    "#0B1A2C",
+    "#1F7F96",
+    "#BFF4FF",
+    "#F4F8FC",
+    "#14485E",
+    "#2CB8D0",
+    "#E8FDFF",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 51
+ },
+ "fx_gs_swing": {
+  "id": "fx_gs_swing",
+  "file": "design/export/pixelfx/fx_gs_swing.png",
+  "frameW": 120,
+  "frameH": 95,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   41,
+   77
+  ],
+  "light": true,
+  "rot": true,
+  "src": "pixelfx:melee/sword-slash",
+  "role": "대검 기본 공격 베기 호(전방, 큼)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "radius": 44,
+   "sparks": [
+    "#FFFFFF",
+    "#E8FF9A",
+    "#B6FF3B",
+    "#38B764"
+   ]
+  },
+  "speed": 1.1,
+  "reach": 78
+ },
+ "fx_skill_heavy_cleave": {
+  "id": "fx_skill_heavy_cleave",
+  "file": "design/export/pixelfx/fx_skill_heavy_cleave.png",
+  "frameW": 154,
+  "frameH": 97,
+  "frames": 21,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   50,
+   66
+  ],
+  "light": true,
+  "rot": true,
+  "world": 70,
+  "src": "pixelfx:melee/heavy-cleave",
+  "role": "묵직한 베기(전방 넓은 호, 반경 70)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1.9,
+  "reach": 103
+ },
+ "fx_skill_earth_rend": {
+  "id": "fx_skill_earth_rend",
+  "file": "design/export/pixelfx/fx_skill_earth_rend.png",
+  "frameW": 200,
+  "frameH": 169,
+  "frames": 33,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   94,
+   130
+  ],
+  "light": true,
+  "world": 70,
+  "src": "pixelfx:impacts/ground-slam",
+  "role": "대지 가르기(지면 강타 충격파, 반경 70)",
+  "opts": {
+   "palette": [
+    "#2A1405",
+    "#5D3A1A",
+    "#8F5A2B",
+    "#C98A4B",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "stone": "#3B4048",
+   "reach": 70
+  },
+  "speed": 2,
+  "reach": 105
+ },
+ "fx_skill_whirlwind_blade": {
+  "id": "fx_skill_whirlwind_blade",
+  "file": "design/export/pixelfx/fx_skill_whirlwind_blade.png",
+  "frameW": 192,
+  "frameH": 76,
+  "frames": 17,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   88,
+   49
+  ],
+  "light": true,
+  "world": 56,
+  "src": "pixelfx:melee/spin-slash",
+  "role": "회오리 칼날(회전 베기, 반경 56)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "radius": 56,
+   "sparks": [
+    "#FFFFFF",
+    "#E8FF9A",
+    "#B6FF3B",
+    "#38B764"
+   ]
+  },
+  "speed": 1,
+  "reach": 103
+ },
+ "fx_skill_iron_stance": {
+  "id": "fx_skill_iron_stance",
+  "file": "design/export/pixelfx/fx_skill_iron_stance.png",
+  "frameW": 54,
+  "frameH": 59,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   27,
+   51
+  ],
+  "light": true,
+  "src": "pixelfx:holy/divine-shield",
+  "role": "철벽 자세(방어 버프 방패 루프)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "radius": 22
+  },
+  "speed": 1,
+  "reach": 27
+ },
+ "fx_skill_forest_judgment": {
+  "id": "fx_skill_forest_judgment",
+  "file": "design/export/pixelfx/fx_skill_forest_judgment.png",
+  "frameW": 182,
+  "frameH": 176,
+  "frames": 36,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   91,
+   148
+  ],
+  "light": true,
+  "world": 90,
+  "src": "pixelfx:holy/smite",
+  "role": "숲의 심판(최상위 대형 일격, 라임 낙뢰)",
+  "opts": {
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "stone": "#3B4048"
+  },
+  "speed": 1.6,
+  "reach": 91
+ },
+ "fx_gs_shock": {
+  "id": "fx_gs_shock",
+  "file": "design/export/pixelfx/fx_gs_shock.png",
+  "frameW": 122,
+  "frameH": 45,
+  "frames": 15,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   61,
+   24
+  ],
+  "light": true,
+  "world": 60,
+  "src": "pixelfx:shock-ring",
+  "role": "대검 지면 충격파 링(심판 마무리·강타 공용, 반경 60)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "reach": 60,
+   "sparks": 14
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_gs_aura": {
+  "id": "fx_gs_aura",
+  "file": "design/export/pixelfx/fx_gs_aura.png",
+  "frameW": 32,
+  "frameH": 41,
+  "frames": 24,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   18,
+   36
+  ],
+  "light": true,
+  "src": "pixelfx:body-aura",
+  "role": "대검 버프 오라(몸 둘레 강철 조각, 루프)",
+  "opts": {
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "shape": "shard",
+   "count": 16,
+   "width": 14,
+   "height": 32
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_rune_greatsword": {
+  "id": "fx_wfx_rune_greatsword",
+  "file": "design/export/pixelfx/fx_wfx_rune_greatsword.png",
+  "frameW": 41,
+  "frameH": 23,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   18,
+   13
+  ],
+  "light": true,
+  "src": "pixelfx:gs-heavy",
+  "role": "무기 강화 +10 발밑 대지 균열(대검, 루프)",
+  "opts": {
+   "mode": "cracks",
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "accent": [
+    "#2A1405",
+    "#5D3A1A",
+    "#8F5A2B",
+    "#C98A4B",
+    "#FFB02E",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "radius": 24
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_pillar_greatsword": {
+  "id": "fx_wfx_pillar_greatsword",
+  "file": "design/export/pixelfx/fx_wfx_pillar_greatsword.png",
+  "frameW": 35,
+  "frameH": 37,
+  "frames": 48,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   17,
+   32
+  ],
+  "light": true,
+  "src": "pixelfx:gs-heavy",
+  "role": "무기 강화 +15 몸 둘레 에너지 대검 3자루(대검, 루프)",
+  "opts": {
+   "mode": "blades",
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "accent": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_aura_greatsword": {
+  "id": "fx_wfx_aura_greatsword",
+  "file": "design/export/pixelfx/fx_wfx_aura_greatsword.png",
+  "frameW": 42,
+  "frameH": 41,
+  "frames": 36,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   21,
+   34
+  ],
+  "light": true,
+  "src": "pixelfx:gs-heavy",
+  "role": "무기 강화 +20 숲 가시 덩굴(대검, 루프)",
+  "opts": {
+   "mode": "thorns",
+   "palette": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ],
+   "accent": [
+    "#10200F",
+    "#1E5E3B",
+    "#38B764",
+    "#7CD44A",
+    "#A7F070",
+    "#B6FF3B",
+    "#E8FF9A",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_shock_greatsword": {
+  "id": "fx_wfx_shock_greatsword",
+  "file": "design/export/pixelfx/fx_wfx_shock_greatsword.png",
+  "frameW": 74,
+  "frameH": 37,
+  "frames": 19,
+  "fps": 20,
+  "loop": false,
+  "px": 1,
+  "pivot": [
+   37,
+   22
+  ],
+  "light": true,
+  "src": "pixelfx:gs-heavy",
+  "role": "무기 강화 +25 균열 충격 + 바위(대검, 단발 반복)",
+  "opts": {
+   "mode": "quake",
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "accent": [
+    "#2A1405",
+    "#5D3A1A",
+    "#8F5A2B",
+    "#C98A4B",
+    "#FFB02E",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ],
+   "radius": 36
+  },
+  "speed": 1,
+  "reach": 0
+ },
+ "fx_wfx_halo_greatsword": {
+  "id": "fx_wfx_halo_greatsword",
+  "file": "design/export/pixelfx/fx_wfx_halo_greatsword.png",
+  "frameW": 31,
+  "frameH": 19,
+  "frames": 54,
+  "fps": 15,
+  "loop": true,
+  "px": 1,
+  "pivot": [
+   16,
+   10
+  ],
+  "light": true,
+  "src": "pixelfx:gs-heavy",
+  "role": "무기 강화 +30 머리 위 칼 왕관(대검, 루프)",
+  "opts": {
+   "mode": "halo",
+   "palette": [
+    "#1A1C2C",
+    "#333C57",
+    "#566C86",
+    "#94B0C2",
+    "#D8E6F0",
+    "#F4F8FC",
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "accent": [
+    "#2A1405",
+    "#5C3008",
+    "#9A5A0E",
+    "#D48E18",
+    "#F5B92C",
+    "#FFCD4B",
+    "#FFF4BC",
+    "#FFFFFF"
+   ]
+  },
+  "speed": 1,
+  "reach": 0
+ }
+}

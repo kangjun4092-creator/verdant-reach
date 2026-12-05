@@ -1,0 +1,170 @@
+{
+  "weapon_bow_g1": {
+    "file": "design/export/pixel/weapon_bow_g1.png",
+    "cell": [
+      24,
+      24
+    ],
+    "frames": 3,
+    "grip": [
+      12,
+      12
+    ],
+    "nock_drawn": [
+      3,
+      12
+    ]
+  },
+  "weapon_dagger_g1": {
+    "file": "design/export/pixel/weapon_dagger_g1.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  },
+  "weapon_bow_g2": {
+    "file": "design/export/pixel/weapon_bow_g2.png",
+    "cell": [
+      24,
+      24
+    ],
+    "frames": 3,
+    "grip": [
+      12,
+      12
+    ],
+    "nock_drawn": [
+      3,
+      12
+    ]
+  },
+  "weapon_dagger_g2": {
+    "file": "design/export/pixel/weapon_dagger_g2.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  },
+  "weapon_bow_g3": {
+    "file": "design/export/pixel/weapon_bow_g3.png",
+    "cell": [
+      24,
+      24
+    ],
+    "frames": 3,
+    "grip": [
+      12,
+      12
+    ],
+    "nock_drawn": [
+      3,
+      12
+    ]
+  },
+  "weapon_dagger_g3": {
+    "file": "design/export/pixel/weapon_dagger_g3.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  },
+  "weapon_bow_g4": {
+    "file": "design/export/pixel/weapon_bow_g4.png",
+    "cell": [
+      24,
+      24
+    ],
+    "frames": 3,
+    "grip": [
+      12,
+      12
+    ],
+    "nock_drawn": [
+      3,
+      12
+    ]
+  },
+  "weapon_dagger_g4": {
+    "file": "design/export/pixel/weapon_dagger_g4.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  },
+  "weapon_bow_g5": {
+    "file": "design/export/pixel/weapon_bow_g5.png",
+    "cell": [
+      24,
+      24
+    ],
+    "frames": 3,
+    "grip": [
+      12,
+      12
+    ],
+    "nock_drawn": [
+      3,
+      12
+    ]
+  },
+  "weapon_dagger_g5": {
+    "file": "design/export/pixel/weapon_dagger_g5.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  },
+  "weapon_bow_g6": {
+    "file": "design/export/pixel/weapon_bow_g6.png",
+    "cell": [
+      24,
+      24
+    ],
+    "frames": 3,
+    "grip": [
+      12,
+      12
+    ],
+    "nock_drawn": [
+      3,
+      12
+    ]
+  },
+  "weapon_dagger_g6": {
+    "file": "design/export/pixel/weapon_dagger_g6.png",
+    "cell": [
+      16,
+      16
+    ],
+    "frames": 1,
+    "grip": [
+      8,
+      8
+    ]
+  }
+}

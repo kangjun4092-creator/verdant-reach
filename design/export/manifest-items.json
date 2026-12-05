@@ -1,0 +1,44 @@
+[
+ {
+  "id": "items_bow",
+  "file": "design/export/items_bow.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 4
+ },
+ {
+  "id": "items_dagger",
+  "file": "design/export/items_dagger.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 4
+ },
+ {
+  "id": "items_armor",
+  "file": "design/export/items_armor.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 4
+ },
+ {
+  "id": "items_boots",
+  "file": "design/export/items_boots.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 4
+ },
+ {
+  "id": "items_ring",
+  "file": "design/export/items_ring.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 4
+ },
+ {
+  "id": "items_necklace",
+  "file": "design/export/items_necklace.png",
+  "frameW": 64,
+  "frameH": 64,
+  "frames": 4
+ }
+]

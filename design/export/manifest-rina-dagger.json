@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rina_dagger_idle",
+    "file": "design/export/rina_dagger_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "rina_dagger_walk",
+    "file": "design/export/rina_dagger_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "rina_dagger_atk",
+    "file": "design/export/rina_dagger_atk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_dagger_hurt",
+    "file": "design/export/rina_dagger_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  }
+]

@@ -1,0 +1,3215 @@
+[
+  {
+    "id": "rina_idle",
+    "file": "design/export/rina_idle.png",
+    "frameW": 923,
+    "frameH": 1255,
+    "frames": 1
+  },
+  {
+    "id": "rina_walk",
+    "file": "design/export/rina_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "rina_idle_anim",
+    "file": "design/export/rina_idle_sheet.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "rina_atk_bow",
+    "file": "design/export/rina_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_atk_dagger",
+    "file": "design/export/rina_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_hurt",
+    "file": "design/export/rina_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "mon_puffcap",
+    "file": "design/export/mon_puffcap.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_burrbit",
+    "file": "design/export/mon_burrbit.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_cindertot",
+    "file": "design/export/mon_cindertot.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_ashwing",
+    "file": "design/export/mon_ashwing.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "boss_mossback",
+    "file": "design/export/boss_mossback.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+  },
+  {
+    "id": "tile_ch1",
+    "file": "design/export/tile_ch1.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "fx_arrow",
+    "file": "design/export/pixelfx/fx_arrow.png",
+    "frameW": 63,
+    "frameH": 13,
+    "frames": 1,
+    "px": 1,
+    "pivot": [
+      32,
+      7
+    ],
+    "light": true,
+    "src": "pixelfx:projectiles/arrow"
+  },
+  {
+    "id": "icon_gold",
+    "file": "design/export/icon_gold.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "icon_gem",
+    "file": "design/export/icon_gem.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "icon_stone",
+    "file": "design/export/icon_stone.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "ui_auto",
+    "file": "design/export/ui_auto.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_briar_volley",
+    "file": "design/export/skill_briar_volley.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_thorn_pierce",
+    "file": "design/export/skill_thorn_pierce.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_gale_rain",
+    "file": "design/export/skill_gale_rain.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_hawkeye",
+    "file": "design/export/skill_hawkeye.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_fern_flurry",
+    "file": "design/export/skill_fern_flurry.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_shadestep",
+    "file": "design/export/skill_shadestep.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_bramble_whirl",
+    "file": "design/export/skill_bramble_whirl.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_wildheart",
+    "file": "design/export/skill_wildheart.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "rina_dagger_idle",
+    "file": "design/export/rina_dagger_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "rina_dagger_walk",
+    "file": "design/export/rina_dagger_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "rina_dagger_atk",
+    "file": "design/export/rina_dagger_atk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_dagger_hurt",
+    "file": "design/export/rina_dagger_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fx_hit",
+    "file": "design/export/pixelfx/fx_hit.png",
+    "frameW": 98,
+    "frameH": 57,
+    "frames": 9,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      17,
+      35
+    ],
+    "light": true,
+    "src": "pixelfx:impacts/hit-spark"
+  },
+  {
+    "id": "fx_levelup",
+    "file": "design/export/pixelfx/fx_levelup.png",
+    "frameW": 156,
+    "frameH": 128,
+    "frames": 41,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      78,
+      108
+    ],
+    "light": true,
+    "src": "pixelfx:ui/level-up"
+  },
+  {
+    "id": "fx_rage",
+    "file": "design/export/pixelfx/fx_rage.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_pickup",
+    "file": "design/export/pixelfx/fx_pickup.png",
+    "frameW": 72,
+    "frameH": 79,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      36,
+      40
+    ],
+    "light": true,
+    "src": "pixelfx:pickups/collect-burst"
+  },
+  {
+    "id": "fx_skill_briar_volley",
+    "file": "design/export/pixelfx/fx_skill_briar_volley.png",
+    "frameW": 113,
+    "frameH": 44,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      57,
+      23
+    ],
+    "light": true,
+    "src": "pixelfx:nature/root-snare"
+  },
+  {
+    "id": "fx_skill_thorn_pierce",
+    "file": "design/export/pixelfx/fx_skill_thorn_pierce.png",
+    "frameW": 212,
+    "frameH": 83,
+    "frames": 12,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      17,
+      54
+    ],
+    "light": true,
+    "rot": true,
+    "src": "pixelfx:arcane/arcane-beam"
+  },
+  {
+    "id": "fx_skill_gale_rain",
+    "file": "design/export/pixelfx/fx_skill_gale_rain.png",
+    "frameW": 156,
+    "frameH": 144,
+    "frames": 41,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      92,
+      128
+    ],
+    "light": true,
+    "world": 70,
+    "src": "pixelfx:arcane/star-fall"
+  },
+  {
+    "id": "fx_skill_hawkeye",
+    "file": "design/export/pixelfx/fx_skill_hawkeye.png",
+    "frameW": 169,
+    "frameH": 130,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      85,
+      65
+    ],
+    "light": true,
+    "src": "pixelfx:arcane/mana-burst"
+  },
+  {
+    "id": "fx_skill_fern_flurry",
+    "file": "design/export/pixelfx/fx_skill_fern_flurry.png",
+    "frameW": 106,
+    "frameH": 90,
+    "frames": 14,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      53,
+      45
+    ],
+    "light": true,
+    "src": "pixelfx:melee/double-slash"
+  },
+  {
+    "id": "fx_skill_shadestep",
+    "file": "design/export/pixelfx/fx_skill_shadestep.png",
+    "frameW": 83,
+    "frameH": 73,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      42,
+      37
+    ],
+    "light": true,
+    "src": "pixelfx:arcane/blink-in"
+  },
+  {
+    "id": "fx_skill_bramble_whirl",
+    "file": "design/export/pixelfx/fx_skill_bramble_whirl.png",
+    "frameW": 188,
+    "frameH": 79,
+    "frames": 17,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      84,
+      52
+    ],
+    "light": true,
+    "world": 50,
+    "src": "pixelfx:melee/spin-slash"
+  },
+  {
+    "id": "fx_skill_wildheart",
+    "file": "design/export/pixelfx/fx_skill_wildheart.png",
+    "frameW": 101,
+    "frameH": 93,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "mon_twiglet",
+    "file": "design/export/mon_twiglet.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_barkbeetle",
+    "file": "design/export/mon_barkbeetle.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_glubby",
+    "file": "design/export/mon_glubby.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_reedsnap",
+    "file": "design/export/mon_reedsnap.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_murkshroom",
+    "file": "design/export/mon_murkshroom.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "mon_duskmoth",
+    "file": "design/export/mon_duskmoth.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 2
+  },
+  {
+    "id": "boss_ember",
+    "file": "design/export/boss_ember.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+  },
+  {
+    "id": "boss_treant",
+    "file": "design/export/boss_treant.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+  },
+  {
+    "id": "boss_serpent",
+    "file": "design/export/boss_serpent.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+  },
+  {
+    "id": "boss_gloomcap",
+    "file": "design/export/boss_gloomcap.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 2
+  },
+  {
+    "id": "tile_ch2",
+    "file": "design/export/tile_ch2.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "tile_ch3",
+    "file": "design/export/tile_ch3.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "tile_ch4",
+    "file": "design/export/tile_ch4.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "tile_ch5",
+    "file": "design/export/tile_ch5.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "pet_pip",
+    "file": "design/export/pet_pip.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_bolt",
+    "file": "design/export/pet_bolt.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_moss",
+    "file": "design/export/pet_moss.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_cinderpaw",
+    "file": "design/export/pet_cinderpaw.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_puddlepup",
+    "file": "design/export/pet_puddlepup.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_thistlehog",
+    "file": "design/export/pet_thistlehog.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_flarefinch",
+    "file": "design/export/pet_flarefinch.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "pet_tidewhisker",
+    "file": "design/export/pet_tidewhisker.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 2
+  },
+  {
+    "id": "fx_rage_mossback",
+    "file": "design/export/pixelfx/fx_rage_mossback.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_rage_ember",
+    "file": "design/export/pixelfx/fx_rage_ember.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_rage_treant",
+    "file": "design/export/pixelfx/fx_rage_treant.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_rage_serpent",
+    "file": "design/export/pixelfx/fx_rage_serpent.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_rage_gloomcap",
+    "file": "design/export/pixelfx/fx_rage_gloomcap.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_die",
+    "file": "design/export/pixelfx/fx_die.png",
+    "frameW": 83,
+    "frameH": 71,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      42,
+      36
+    ],
+    "light": true,
+    "src": "pixelfx:spawn/poof"
+  },
+  {
+    "id": "fx_crit",
+    "file": "design/export/pixelfx/fx_crit.png",
+    "frameW": 155,
+    "frameH": 89,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      61,
+      49
+    ],
+    "light": true,
+    "src": "pixelfx:impacts/crit-hit"
+  },
+  {
+    "id": "fx_heal",
+    "file": "design/export/pixelfx/fx_heal.png",
+    "frameW": 38,
+    "frameH": 78,
+    "frames": 30,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      19,
+      69
+    ],
+    "light": true,
+    "src": "pixelfx:holy/heal"
+  },
+  {
+    "id": "fx_slash",
+    "file": "design/export/pixelfx/fx_slash.png",
+    "frameW": 93,
+    "frameH": 83,
+    "frames": 13,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      47,
+      42
+    ],
+    "light": true,
+    "src": "pixelfx:melee/sword-slash"
+  },
+  {
+    "id": "fx_explode",
+    "file": "design/export/pixelfx/fx_explode.png",
+    "frameW": 200,
+    "frameH": 191,
+    "frames": 32,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      101,
+      93
+    ],
+    "light": true,
+    "src": "pixelfx:explosions/plasma-explosion"
+  },
+  {
+    "id": "rina_cast_bow",
+    "file": "design/export/rina_cast_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_cast_dagger",
+    "file": "design/export/rina_cast_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "props_ch1",
+    "file": "design/export/props_ch1.png",
+    "cells": [
+      {
+        "name": "tree_big",
+        "kind": "big",
+        "x": 0,
+        "y": 0,
+        "w": 51,
+        "h": 52
+      },
+      {
+        "name": "tree_small",
+        "kind": "big",
+        "x": 51,
+        "y": 14,
+        "w": 27,
+        "h": 38
+      },
+      {
+        "name": "rock_big",
+        "kind": "big",
+        "x": 78,
+        "y": 21,
+        "w": 38,
+        "h": 31
+      },
+      {
+        "name": "bush",
+        "kind": "small",
+        "x": 116,
+        "y": 35,
+        "w": 24,
+        "h": 17
+      },
+      {
+        "name": "flowers",
+        "kind": "small",
+        "x": 140,
+        "y": 37,
+        "w": 16,
+        "h": 15
+      },
+      {
+        "name": "stump",
+        "kind": "small",
+        "x": 156,
+        "y": 36,
+        "w": 24,
+        "h": 16
+      }
+    ]
+  },
+  {
+    "id": "props_ch2",
+    "file": "design/export/props_ch2.png",
+    "cells": [
+      {
+        "name": "rock_dark",
+        "kind": "big",
+        "x": 0,
+        "y": 20,
+        "w": 64,
+        "h": 44
+      },
+      {
+        "name": "dead_tree",
+        "kind": "big",
+        "x": 64,
+        "y": 0,
+        "w": 58,
+        "h": 64
+      },
+      {
+        "name": "lava_crack",
+        "kind": "big",
+        "x": 122,
+        "y": 47,
+        "w": 47,
+        "h": 17
+      },
+      {
+        "name": "ash_pile",
+        "kind": "small",
+        "x": 169,
+        "y": 52,
+        "w": 24,
+        "h": 12
+      },
+      {
+        "name": "ember_grass",
+        "kind": "small",
+        "x": 193,
+        "y": 51,
+        "w": 15,
+        "h": 13
+      },
+      {
+        "name": "volcanic_pebble",
+        "kind": "small",
+        "x": 208,
+        "y": 56,
+        "w": 16,
+        "h": 8
+      }
+    ]
+  },
+  {
+    "id": "props_ch3",
+    "file": "design/export/props_ch3.png",
+    "cells": [
+      {
+        "name": "maple_tree",
+        "kind": "big",
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      {
+        "name": "mossy_rock",
+        "kind": "big",
+        "x": 64,
+        "y": 28,
+        "w": 48,
+        "h": 36
+      },
+      {
+        "name": "fallen_log",
+        "kind": "big",
+        "x": 112,
+        "y": 34,
+        "w": 48,
+        "h": 30
+      },
+      {
+        "name": "leaf_pile",
+        "kind": "small",
+        "x": 160,
+        "y": 52,
+        "w": 23,
+        "h": 12
+      },
+      {
+        "name": "mushrooms",
+        "kind": "small",
+        "x": 183,
+        "y": 48,
+        "w": 20,
+        "h": 16
+      },
+      {
+        "name": "acorn_bush",
+        "kind": "small",
+        "x": 203,
+        "y": 48,
+        "w": 24,
+        "h": 16
+      }
+    ]
+  },
+  {
+    "id": "props_ch4",
+    "file": "design/export/props_ch4.png",
+    "cells": [
+      {
+        "name": "root_tree",
+        "kind": "big",
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 60
+      },
+      {
+        "name": "weed_rock",
+        "kind": "big",
+        "x": 64,
+        "y": 25,
+        "w": 48,
+        "h": 35
+      },
+      {
+        "name": "reeds",
+        "kind": "big",
+        "x": 112,
+        "y": 11,
+        "w": 37,
+        "h": 49
+      },
+      {
+        "name": "puddle",
+        "kind": "small",
+        "x": 149,
+        "y": 49,
+        "w": 24,
+        "h": 11
+      },
+      {
+        "name": "lotus",
+        "kind": "small",
+        "x": 173,
+        "y": 46,
+        "w": 24,
+        "h": 14
+      },
+      {
+        "name": "shell_pile",
+        "kind": "small",
+        "x": 197,
+        "y": 44,
+        "w": 24,
+        "h": 16
+      }
+    ]
+  },
+  {
+    "id": "props_ch5",
+    "file": "design/export/props_ch5.png",
+    "cells": [
+      {
+        "name": "crystal_cluster",
+        "kind": "big",
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 63
+      },
+      {
+        "name": "stalagmite",
+        "kind": "big",
+        "x": 64,
+        "y": 15,
+        "w": 34,
+        "h": 48
+      },
+      {
+        "name": "bat_rock",
+        "kind": "big",
+        "x": 98,
+        "y": 25,
+        "w": 49,
+        "h": 38
+      },
+      {
+        "name": "glow_shrooms",
+        "kind": "small",
+        "x": 147,
+        "y": 42,
+        "w": 24,
+        "h": 21
+      },
+      {
+        "name": "crystal_small",
+        "kind": "small",
+        "x": 171,
+        "y": 47,
+        "w": 14,
+        "h": 16
+      },
+      {
+        "name": "dark_rock",
+        "kind": "small",
+        "x": 185,
+        "y": 47,
+        "w": 24,
+        "h": 16
+      }
+    ]
+  },
+  {
+    "id": "items_bow",
+    "file": "design/export/items_bow.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+  },
+  {
+    "id": "items_dagger",
+    "file": "design/export/items_dagger.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+  },
+  {
+    "id": "items_armor",
+    "file": "design/export/items_armor.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+  },
+  {
+    "id": "items_boots",
+    "file": "design/export/items_boots.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+  },
+  {
+    "id": "items_ring",
+    "file": "design/export/items_ring.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+  },
+  {
+    "id": "items_necklace",
+    "file": "design/export/items_necklace.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4
+  },
+  {
+    "id": "mon_puffcap_walk",
+    "file": "design/export/mon_puffcap_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_puffcap_atk",
+    "file": "design/export/mon_puffcap_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_burrbit_walk",
+    "file": "design/export/mon_burrbit_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_burrbit_atk",
+    "file": "design/export/mon_burrbit_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_cindertot_walk",
+    "file": "design/export/mon_cindertot_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_cindertot_atk",
+    "file": "design/export/mon_cindertot_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_ashwing_walk",
+    "file": "design/export/mon_ashwing_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_ashwing_atk",
+    "file": "design/export/mon_ashwing_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "boss_mossback_walk",
+    "file": "design/export/boss_mossback_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_mossback_atk",
+    "file": "design/export/boss_mossback_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "boss_ember_walk",
+    "file": "design/export/boss_ember_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_ember_atk",
+    "file": "design/export/boss_ember_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "pet_pip_walk",
+    "file": "design/export/pet_pip_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_pip_idle",
+    "file": "design/export/pet_pip_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_pip_cheer",
+    "file": "design/export/pet_pip_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "mon_twiglet_walk",
+    "file": "design/export/mon_twiglet_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_twiglet_atk",
+    "file": "design/export/mon_twiglet_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_barkbeetle_walk",
+    "file": "design/export/mon_barkbeetle_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_barkbeetle_atk",
+    "file": "design/export/mon_barkbeetle_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_glubby_walk",
+    "file": "design/export/mon_glubby_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_glubby_atk",
+    "file": "design/export/mon_glubby_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_reedsnap_walk",
+    "file": "design/export/mon_reedsnap_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_reedsnap_atk",
+    "file": "design/export/mon_reedsnap_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_murkshroom_walk",
+    "file": "design/export/mon_murkshroom_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_murkshroom_atk",
+    "file": "design/export/mon_murkshroom_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_duskmoth_walk",
+    "file": "design/export/mon_duskmoth_walk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_duskmoth_atk",
+    "file": "design/export/mon_duskmoth_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "boss_treant_walk",
+    "file": "design/export/boss_treant_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_treant_atk",
+    "file": "design/export/boss_treant_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "boss_serpent_walk",
+    "file": "design/export/boss_serpent_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_serpent_atk",
+    "file": "design/export/boss_serpent_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "boss_gloomcap_walk",
+    "file": "design/export/boss_gloomcap_walk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_gloomcap_atk",
+    "file": "design/export/boss_gloomcap_atk.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "pet_bolt_walk",
+    "file": "design/export/pet_bolt_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_bolt_idle",
+    "file": "design/export/pet_bolt_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_bolt_cheer",
+    "file": "design/export/pet_bolt_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_moss_walk",
+    "file": "design/export/pet_moss_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_moss_idle",
+    "file": "design/export/pet_moss_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_moss_cheer",
+    "file": "design/export/pet_moss_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_cinderpaw_walk",
+    "file": "design/export/pet_cinderpaw_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_cinderpaw_idle",
+    "file": "design/export/pet_cinderpaw_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_cinderpaw_cheer",
+    "file": "design/export/pet_cinderpaw_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_puddlepup_walk",
+    "file": "design/export/pet_puddlepup_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_puddlepup_idle",
+    "file": "design/export/pet_puddlepup_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_puddlepup_cheer",
+    "file": "design/export/pet_puddlepup_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_thistlehog_walk",
+    "file": "design/export/pet_thistlehog_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_thistlehog_idle",
+    "file": "design/export/pet_thistlehog_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_thistlehog_cheer",
+    "file": "design/export/pet_thistlehog_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_flarefinch_walk",
+    "file": "design/export/pet_flarefinch_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_flarefinch_idle",
+    "file": "design/export/pet_flarefinch_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_flarefinch_cheer",
+    "file": "design/export/pet_flarefinch_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_tidewhisker_walk",
+    "file": "design/export/pet_tidewhisker_walk.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_tidewhisker_idle",
+    "file": "design/export/pet_tidewhisker_idle.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_tidewhisker_cheer",
+    "file": "design/export/pet_tidewhisker_cheer.png",
+    "frameW": 54,
+    "frameH": 54,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "sol_body_idle",
+    "file": "design/export/sol_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "sol_body_walk",
+    "file": "design/export/sol_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "sol_body_atk_bow",
+    "file": "design/export/sol_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "sol_body_atk_dagger",
+    "file": "design/export/sol_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "sol_body_cast",
+    "file": "design/export/sol_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "sol_body_hurt",
+    "file": "design/export/sol_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "sol_portrait",
+    "file": "design/export/sol_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "noir_body_idle",
+    "file": "design/export/noir_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "noir_body_walk",
+    "file": "design/export/noir_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "noir_body_atk_bow",
+    "file": "design/export/noir_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "noir_body_atk_dagger",
+    "file": "design/export/noir_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "noir_body_cast",
+    "file": "design/export/noir_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "noir_body_hurt",
+    "file": "design/export/noir_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "noir_portrait",
+    "file": "design/export/noir_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "rina_body_idle",
+    "file": "design/export/rina_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "rina_body_walk",
+    "file": "design/export/rina_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "rina_body_atk_bow",
+    "file": "design/export/rina_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_body_atk_dagger",
+    "file": "design/export/rina_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_body_cast",
+    "file": "design/export/rina_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_body_hurt",
+    "file": "design/export/rina_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "weapon_bow_t1",
+    "file": "design/export/weapon_bow_t1.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_t2",
+    "file": "design/export/weapon_bow_t2.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_t3",
+    "file": "design/export/weapon_bow_t3.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_t4",
+    "file": "design/export/weapon_bow_t4.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_dagger_t1",
+    "file": "design/export/weapon_dagger_t1.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_t2",
+    "file": "design/export/weapon_dagger_t2.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_t3",
+    "file": "design/export/weapon_dagger_t3.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_t4",
+    "file": "design/export/weapon_dagger_t4.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_quiver",
+    "file": "design/export/weapon_quiver.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "skill_fork_shot",
+    "file": "design/export/skill_fork_shot.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_homing_arrow",
+    "file": "design/export/skill_homing_arrow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_dew_burst",
+    "file": "design/export/skill_dew_burst.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_vine_net",
+    "file": "design/export/skill_vine_net.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_star_fall",
+    "file": "design/export/skill_star_fall.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_echo_draw",
+    "file": "design/export/skill_echo_draw.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_grove_wisp",
+    "file": "design/export/skill_grove_wisp.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_dew_slash",
+    "file": "design/export/skill_dew_slash.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_venom_leaf",
+    "file": "design/export/skill_venom_leaf.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_boomerang_scythe",
+    "file": "design/export/skill_boomerang_scythe.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_moon_cut",
+    "file": "design/export/skill_moon_cut.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_gale_step",
+    "file": "design/export/skill_gale_step.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_mist_twin",
+    "file": "design/export/skill_mist_twin.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_storm_eye",
+    "file": "design/export/skill_storm_eye.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "fx_skill_vine_net",
+    "file": "design/export/pixelfx/fx_skill_vine_net.png",
+    "frameW": 136,
+    "frameH": 86,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      68,
+      64
+    ],
+    "light": true,
+    "world": 60,
+    "src": "pixelfx:vine-circle"
+  },
+  {
+    "id": "fx_skill_homing_arrow",
+    "file": "design/export/pixelfx/fx_skill_homing_arrow.png",
+    "frameW": 81,
+    "frameH": 15,
+    "frames": 12,
+    "fps": 20,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      41,
+      8
+    ],
+    "light": true,
+    "rot": true,
+    "src": "pixelfx:projectiles/arrow"
+  },
+  {
+    "id": "fx_skill_star_fall",
+    "file": "design/export/pixelfx/fx_skill_star_fall.png",
+    "frameW": 152,
+    "frameH": 172,
+    "frames": 49,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      85,
+      148
+    ],
+    "light": true,
+    "world": 45,
+    "src": "pixelfx:star-strike"
+  },
+  {
+    "id": "fx_skill_dew_slash",
+    "file": "design/export/pixelfx/fx_skill_dew_slash.png",
+    "frameW": 136,
+    "frameH": 98,
+    "frames": 13,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      44,
+      78
+    ],
+    "light": true,
+    "rot": true,
+    "world": 64,
+    "src": "pixelfx:melee/sword-slash"
+  },
+  {
+    "id": "fx_skill_venom_leaf",
+    "file": "design/export/pixelfx/fx_skill_venom_leaf.png",
+    "frameW": 50,
+    "frameH": 58,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      23,
+      48
+    ],
+    "light": true,
+    "src": "pixelfx:nature/toxic-puddle"
+  },
+  {
+    "id": "fx_skill_boomerang_scythe",
+    "file": "design/export/pixelfx/fx_skill_boomerang_scythe.png",
+    "frameW": 95,
+    "frameH": 46,
+    "frames": 10,
+    "fps": 20,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      48,
+      23
+    ],
+    "light": true,
+    "rot": true,
+    "src": "pixelfx:projectiles/energy-disc"
+  },
+  {
+    "id": "fx_skill_storm_eye",
+    "file": "design/export/pixelfx/fx_skill_storm_eye.png",
+    "frameW": 140,
+    "frameH": 86,
+    "frames": 45,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      70,
+      43
+    ],
+    "light": true,
+    "world": 70,
+    "src": "pixelfx:storm-eye"
+  },
+  {
+    "id": "fx_skill_grove_wisp",
+    "file": "design/export/pixelfx/fx_skill_grove_wisp.png",
+    "frameW": 87,
+    "frameH": 106,
+    "frames": 31,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      45,
+      88
+    ],
+    "light": true,
+    "src": "pixelfx:nature/healing-bloom"
+  },
+  {
+    "id": "grove_wisp_idle",
+    "file": "design/export/grove_wisp_idle.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "grove_wisp_atk",
+    "file": "design/export/grove_wisp_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "items6_bow",
+    "file": "design/export/items6_bow.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+  },
+  {
+    "id": "items6_dagger",
+    "file": "design/export/items6_dagger.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+  },
+  {
+    "id": "items6_armor",
+    "file": "design/export/items6_armor.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+  },
+  {
+    "id": "items6_boots",
+    "file": "design/export/items6_boots.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+  },
+  {
+    "id": "items6_ring",
+    "file": "design/export/items6_ring.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+  },
+  {
+    "id": "items6_necklace",
+    "file": "design/export/items6_necklace.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6
+  },
+  {
+    "id": "weapon_bow_g1",
+    "file": "design/export/weapon_bow_g1.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_g2",
+    "file": "design/export/weapon_bow_g2.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_g3",
+    "file": "design/export/weapon_bow_g3.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_g4",
+    "file": "design/export/weapon_bow_g4.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_g5",
+    "file": "design/export/weapon_bow_g5.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_bow_g6",
+    "file": "design/export/weapon_bow_g6.png",
+    "frameW": 96,
+    "frameH": 96,
+    "frames": 3
+  },
+  {
+    "id": "weapon_dagger_g1",
+    "file": "design/export/weapon_dagger_g1.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_g2",
+    "file": "design/export/weapon_dagger_g2.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_g3",
+    "file": "design/export/weapon_dagger_g3.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_g4",
+    "file": "design/export/weapon_dagger_g4.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_g5",
+    "file": "design/export/weapon_dagger_g5.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "weapon_dagger_g6",
+    "file": "design/export/weapon_dagger_g6.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "fenn_body_idle",
+    "file": "design/export/fenn_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "fenn_body_walk",
+    "file": "design/export/fenn_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "fenn_body_atk_bow",
+    "file": "design/export/fenn_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_body_atk_dagger",
+    "file": "design/export/fenn_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_body_cast",
+    "file": "design/export/fenn_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_body_hurt",
+    "file": "design/export/fenn_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "fenn_portrait",
+    "file": "design/export/fenn_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "kite_body_idle",
+    "file": "design/export/kite_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "kite_body_walk",
+    "file": "design/export/kite_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "kite_body_atk_bow",
+    "file": "design/export/kite_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_body_atk_dagger",
+    "file": "design/export/kite_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_body_cast",
+    "file": "design/export/kite_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_body_hurt",
+    "file": "design/export/kite_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "kite_portrait",
+    "file": "design/export/kite_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "aurel_body_idle",
+    "file": "design/export/aurel_body_idle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "aurel_body_walk",
+    "file": "design/export/aurel_body_walk.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "id": "aurel_body_atk_bow",
+    "file": "design/export/aurel_body_atk_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_body_atk_dagger",
+    "file": "design/export/aurel_body_atk_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_body_cast",
+    "file": "design/export/aurel_body_cast.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_body_hurt",
+    "file": "design/export/aurel_body_hurt.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 2,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "aurel_portrait",
+    "file": "design/export/aurel_portrait.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 1
+  },
+  {
+    "id": "fx_skill_dew_burst",
+    "file": "design/export/pixelfx/fx_skill_dew_burst.png",
+    "frameW": 85,
+    "frameH": 101,
+    "frames": 33,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      44,
+      57
+    ],
+    "light": true,
+    "world": 50,
+    "src": "pixelfx:ice/snowflake-burst"
+  },
+  {
+    "id": "fx_summon_burst_b",
+    "file": "design/export/pixelfx/fx_summon_burst_b.png",
+    "frameW": 166,
+    "frameH": 141,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      83,
+      71
+    ],
+    "light": true,
+    "src": "pixelfx:arcane/mana-burst"
+  },
+  {
+    "id": "fx_summon_burst_s",
+    "file": "design/export/pixelfx/fx_summon_burst_s.png",
+    "frameW": 166,
+    "frameH": 141,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      83,
+      71
+    ],
+    "light": true,
+    "src": "pixelfx:arcane/mana-burst"
+  },
+  {
+    "id": "fx_summon_burst_ss",
+    "file": "design/export/pixelfx/fx_summon_burst_ss.png",
+    "frameW": 166,
+    "frameH": 141,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      83,
+      71
+    ],
+    "light": true,
+    "src": "pixelfx:arcane/mana-burst"
+  },
+  {
+    "id": "fx_summon_beam_s",
+    "file": "design/export/pixelfx/fx_summon_beam_s.png",
+    "frameW": 56,
+    "frameH": 164,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      28,
+      157
+    ],
+    "light": true,
+    "src": "pixelfx:pickups/loot-beam"
+  },
+  {
+    "id": "fx_summon_beam_ss",
+    "file": "design/export/pixelfx/fx_summon_beam_ss.png",
+    "frameW": 56,
+    "frameH": 164,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      28,
+      157
+    ],
+    "light": true,
+    "src": "pixelfx:pickups/loot-beam"
+  },
+  {
+    "id": "fx_wfx_aura_bow",
+    "file": "design/export/pixelfx/fx_wfx_aura_bow.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_wfx_aura_dagger",
+    "file": "design/export/pixelfx/fx_wfx_aura_dagger.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_wfx_rune_bow",
+    "file": "design/export/pixelfx/fx_wfx_rune_bow.png",
+    "frameW": 52,
+    "frameH": 68,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      26,
+      54
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_wfx_rune_dagger",
+    "file": "design/export/pixelfx/fx_wfx_rune_dagger.png",
+    "frameW": 52,
+    "frameH": 68,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      26,
+      54
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_wfx_pillar_bow",
+    "file": "design/export/pixelfx/fx_wfx_pillar_bow.png",
+    "frameW": 30,
+    "frameH": 43,
+    "frames": 24,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      16,
+      38
+    ],
+    "light": true,
+    "src": "pixelfx:body-aura"
+  },
+  {
+    "id": "fx_wfx_pillar_dagger",
+    "file": "design/export/pixelfx/fx_wfx_pillar_dagger.png",
+    "frameW": 30,
+    "frameH": 38,
+    "frames": 24,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      16,
+      34
+    ],
+    "light": true,
+    "src": "pixelfx:body-aura"
+  },
+  {
+    "id": "fx_wfx_shock_bow",
+    "file": "design/export/pixelfx/fx_wfx_shock_bow.png",
+    "frameW": 62,
+    "frameH": 28,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      31,
+      17
+    ],
+    "light": true,
+    "src": "pixelfx:shock-ring"
+  },
+  {
+    "id": "fx_wfx_shock_dagger",
+    "file": "design/export/pixelfx/fx_wfx_shock_dagger.png",
+    "frameW": 62,
+    "frameH": 28,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      31,
+      17
+    ],
+    "light": true,
+    "src": "pixelfx:shock-ring"
+  },
+  {
+    "id": "fx_wfx_halo_bow",
+    "file": "design/export/pixelfx/fx_wfx_halo_bow.png",
+    "frameW": 32,
+    "frameH": 33,
+    "frames": 30,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      15,
+      59
+    ],
+    "light": true,
+    "src": "pixelfx:holy/halo"
+  },
+  {
+    "id": "fx_wfx_halo_dagger",
+    "file": "design/export/pixelfx/fx_wfx_halo_dagger.png",
+    "frameW": 32,
+    "frameH": 33,
+    "frames": 30,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      15,
+      59
+    ],
+    "light": true,
+    "src": "pixelfx:holy/halo"
+  },
+  {
+    "id": "fx_enh_spark",
+    "file": "design/export/pixelfx/fx_enh_spark.png",
+    "frameW": 168,
+    "frameH": 71,
+    "frames": 16,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      80,
+      59
+    ],
+    "light": true,
+    "src": "pixelfx:impacts/parry"
+  },
+  {
+    "id": "fx_enh_smoke",
+    "file": "design/export/pixelfx/fx_enh_smoke.png",
+    "frameW": 82,
+    "frameH": 73,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      38,
+      63
+    ],
+    "light": true,
+    "src": "pixelfx:spawn/poof"
+  },
+  {
+    "id": "fx_skillup",
+    "file": "design/export/pixelfx/fx_skillup.png",
+    "frameW": 156,
+    "frameH": 128,
+    "frames": 41,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      78,
+      108
+    ],
+    "light": true,
+    "src": "pixelfx:ui/level-up"
+  },
+  {
+    "id": "fx_cast_wave_s",
+    "file": "design/export/pixelfx/fx_cast_wave_s.png",
+    "frameW": 70,
+    "frameH": 30,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      35,
+      18
+    ],
+    "light": true,
+    "src": "pixelfx:shock-ring"
+  },
+  {
+    "id": "fx_cast_wave_l",
+    "file": "design/export/pixelfx/fx_cast_wave_l.png",
+    "frameW": 122,
+    "frameH": 45,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      61,
+      24
+    ],
+    "light": true,
+    "src": "pixelfx:shock-ring"
+  },
+  {
+    "id": "fx_set_ring_0",
+    "file": "design/export/pixelfx/fx_set_ring_0.png",
+    "frameW": 72,
+    "frameH": 73,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_ring_1",
+    "file": "design/export/pixelfx/fx_set_ring_1.png",
+    "frameW": 72,
+    "frameH": 73,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_ring_2",
+    "file": "design/export/pixelfx/fx_set_ring_2.png",
+    "frameW": 72,
+    "frameH": 73,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_ring_3",
+    "file": "design/export/pixelfx/fx_set_ring_3.png",
+    "frameW": 72,
+    "frameH": 74,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_ring_4",
+    "file": "design/export/pixelfx/fx_set_ring_4.png",
+    "frameW": 72,
+    "frameH": 74,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_ring_5",
+    "file": "design/export/pixelfx/fx_set_ring_5.png",
+    "frameW": 72,
+    "frameH": 74,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_ring_6",
+    "file": "design/export/pixelfx/fx_set_ring_6.png",
+    "frameW": 72,
+    "frameH": 74,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      36,
+      56
+    ],
+    "light": true,
+    "src": "pixelfx:rune-ring"
+  },
+  {
+    "id": "fx_set_aura_0",
+    "file": "design/export/pixelfx/fx_set_aura_0.png",
+    "frameW": 32,
+    "frameH": 40,
+    "frames": 24,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      18,
+      36
+    ],
+    "light": true,
+    "src": "pixelfx:body-aura"
+  },
+  {
+    "id": "fx_set_aura_1",
+    "file": "design/export/pixelfx/fx_set_aura_1.png",
+    "frameW": 50,
+    "frameH": 52,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      25,
+      49
+    ],
+    "light": true,
+    "src": "pixelfx:holy/divine-shield"
+  },
+  {
+    "id": "fx_set_aura_2",
+    "file": "design/export/pixelfx/fx_set_aura_2.png",
+    "frameW": 32,
+    "frameH": 39,
+    "frames": 24,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      18,
+      34
+    ],
+    "light": true,
+    "src": "pixelfx:body-aura"
+  },
+  {
+    "id": "fx_set_aura_3",
+    "file": "design/export/pixelfx/fx_set_aura_3.png",
+    "frameW": 44,
+    "frameH": 78,
+    "frames": 45,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      22,
+      71
+    ],
+    "light": true,
+    "src": "pixelfx:fire/spirit-flame"
+  },
+  {
+    "id": "fx_set_aura_4",
+    "file": "design/export/pixelfx/fx_set_aura_4.png",
+    "frameW": 32,
+    "frameH": 33,
+    "frames": 30,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      15,
+      59
+    ],
+    "light": true,
+    "src": "pixelfx:holy/halo"
+  },
+  {
+    "id": "fx_set_aura_5",
+    "file": "design/export/pixelfx/fx_set_aura_5.png",
+    "frameW": 56,
+    "frameH": 99,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      28,
+      91
+    ],
+    "light": true,
+    "src": "pixelfx:shadow/shadow-flames"
+  },
+  {
+    "id": "fx_set_aura_6",
+    "file": "design/export/pixelfx/fx_set_aura_6.png",
+    "frameW": 100,
+    "frameH": 100,
+    "frames": 60,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      51,
+      50
+    ],
+    "light": true,
+    "src": "pixelfx:holy/sunburst"
+  },
+  {
+    "id": "fx_set_open",
+    "file": "design/export/pixelfx/fx_set_open.png",
+    "frameW": 192,
+    "frameH": 218,
+    "frames": 51,
+    "fps": 20,
+    "loop": false,
+    "px": 1,
+    "pivot": [
+      141,
+      246
+    ],
+    "light": true,
+    "src": "pixelfx:holy/holy-pillar"
+  },
+  {
+    "id": "mon_budsnail_walk",
+    "file": "design/export/pixel/mon_budsnail_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_budsnail_atk",
+    "file": "design/export/pixel/mon_budsnail_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_slagmole_walk",
+    "file": "design/export/pixel/mon_slagmole_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_slagmole_atk",
+    "file": "design/export/pixel/mon_slagmole_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_pinecurl_walk",
+    "file": "design/export/pixel/mon_pinecurl_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_pinecurl_atk",
+    "file": "design/export/pixel/mon_pinecurl_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_lilytoad_walk",
+    "file": "design/export/pixel/mon_lilytoad_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_lilytoad_atk",
+    "file": "design/export/pixel/mon_lilytoad_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_glintcrab_walk",
+    "file": "design/export/pixel/mon_glintcrab_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_glintcrab_atk",
+    "file": "design/export/pixel/mon_glintcrab_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "mon_runepebble_walk",
+    "file": "design/export/pixel/mon_runepebble_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "mon_runepebble_atk",
+    "file": "design/export/pixel/mon_runepebble_atk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  },
+  {
+    "id": "boss_runemane_walk",
+    "file": "design/export/pixel/boss_runemane_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_runemane_atk",
+    "file": "design/export/pixel/boss_runemane_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "boss_rimetusk_walk",
+    "file": "design/export/pixel/boss_rimetusk_walk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "boss_rimetusk_atk",
+    "file": "design/export/pixel/boss_rimetusk_atk.png",
+    "frameW": 64,
+    "frameH": 64,
+    "frames": 6,
+    "fps": 14,
+    "loop": false
+  },
+  {
+    "id": "pet_clovelamb_idle",
+    "file": "design/export/pixel/pet_clovelamb_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_clovelamb_walk",
+    "file": "design/export/pixel/pet_clovelamb_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_clovelamb_cheer",
+    "file": "design/export/pixel/pet_clovelamb_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_coalcub_idle",
+    "file": "design/export/pixel/pet_coalcub_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_coalcub_walk",
+    "file": "design/export/pixel/pet_coalcub_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_coalcub_cheer",
+    "file": "design/export/pixel/pet_coalcub_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_bobbleseal_idle",
+    "file": "design/export/pixel/pet_bobbleseal_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_bobbleseal_walk",
+    "file": "design/export/pixel/pet_bobbleseal_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_bobbleseal_cheer",
+    "file": "design/export/pixel/pet_bobbleseal_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "pet_mossfawn_idle",
+    "file": "design/export/pixel/pet_mossfawn_idle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "id": "pet_mossfawn_walk",
+    "file": "design/export/pixel/pet_mossfawn_walk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 10,
+    "loop": true
+  },
+  {
+    "id": "pet_mossfawn_cheer",
+    "file": "design/export/pixel/pet_mossfawn_cheer.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 4,
+    "fps": 12,
+    "loop": false
+  },
+  {
+    "id": "fx_rage_runemane",
+    "file": "design/export/pixelfx/fx_rage_runemane.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  },
+  {
+    "id": "fx_rage_rimetusk",
+    "file": "design/export/pixelfx/fx_rage_rimetusk.png",
+    "frameW": 101,
+    "frameH": 92,
+    "frames": 36,
+    "fps": 15,
+    "loop": true,
+    "px": 1,
+    "pivot": [
+      49,
+      85
+    ],
+    "light": true,
+    "src": "pixelfx:nature/leaf-storm"
+  }
+]

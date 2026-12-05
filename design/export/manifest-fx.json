@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fx_hit",
+    "file": "design/export/fx_hit.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 22,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_levelup",
+    "file": "design/export/fx_levelup.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 8,
+    "fps": 15,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_rage",
+    "file": "design/export/fx_rage.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_pickup",
+    "file": "design/export/fx_pickup.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_briar_volley",
+    "file": "design/export/fx_skill_briar_volley.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_thorn_pierce",
+    "file": "design/export/fx_skill_thorn_pierce.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_gale_rain",
+    "file": "design/export/fx_skill_gale_rain.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 8,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_hawkeye",
+    "file": "design/export/fx_skill_hawkeye.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_fern_flurry",
+    "file": "design/export/fx_skill_fern_flurry.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_shadestep",
+    "file": "design/export/fx_skill_shadestep.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_bramble_whirl",
+    "file": "design/export/fx_skill_bramble_whirl.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 8,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_wildheart",
+    "file": "design/export/fx_skill_wildheart.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 8,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  }
+]

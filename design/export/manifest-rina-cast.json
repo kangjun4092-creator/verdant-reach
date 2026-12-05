@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rina_cast_bow",
+    "file": "design/export/rina_cast_bow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  },
+  {
+    "id": "rina_cast_dagger",
+    "file": "design/export/rina_cast_dagger.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 5,
+    "fps": 20,
+    "loop": false
+  }
+]

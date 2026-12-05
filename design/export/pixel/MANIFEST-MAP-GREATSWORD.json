@@ -1,0 +1,238 @@
+{
+ "_readme": "대검 통합용 초안. 게임개발팀이 MANIFEST-MAP.json _new_ids에 병합(old=null). src·assets/manifest.json은 수정하지 않음.",
+ "_anchors": {
+  "rina": "design/export/pixel/rina_anchors_greatsword.json",
+  "fenn": "design/export/pixel/fenn_anchors_greatsword.json",
+  "sol": "design/export/pixel/sol_anchors_greatsword.json",
+  "kite": "design/export/pixel/kite_anchors_greatsword.json",
+  "noir": "design/export/pixel/noir_anchors_greatsword.json",
+  "aurel": "design/export/pixel/aurel_anchors_greatsword.json",
+  "brin": "design/export/pixel/brin_anchors_greatsword.json",
+  "ivo": "design/export/pixel/ivo_anchors_greatsword.json",
+  "verra": "design/export/pixel/verra_anchors_greatsword.json"
+ },
+ "_layers": {
+  "weapons_greatsword": "design/export/pixel/weapons-greatsword.json"
+ },
+ "_new_ids": {
+  "weapon_greatsword_g1": {
+   "file": "design/export/pixel/weapon_greatsword_g1.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 1
+  },
+  "weapon_greatsword_g2": {
+   "file": "design/export/pixel/weapon_greatsword_g2.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 1
+  },
+  "weapon_greatsword_g3": {
+   "file": "design/export/pixel/weapon_greatsword_g3.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 1
+  },
+  "weapon_greatsword_g4": {
+   "file": "design/export/pixel/weapon_greatsword_g4.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 1
+  },
+  "weapon_greatsword_g5": {
+   "file": "design/export/pixel/weapon_greatsword_g5.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 1
+  },
+  "weapon_greatsword_g6": {
+   "file": "design/export/pixel/weapon_greatsword_g6.png",
+   "frameW": 32,
+   "frameH": 32,
+   "frames": 1
+  },
+  "items6_greatsword": {
+   "file": "design/export/pixel/items6_greatsword.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 6
+  },
+  "skill_heavy_cleave": {
+   "file": "design/export/pixel/skill_heavy_cleave.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_earth_rend": {
+   "file": "design/export/pixel/skill_earth_rend.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_whirlwind_blade": {
+   "file": "design/export/pixel/skill_whirlwind_blade.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_iron_stance": {
+   "file": "design/export/pixel/skill_iron_stance.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_forest_judgment": {
+   "file": "design/export/pixel/skill_forest_judgment.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_titan_grip": {
+   "file": "design/export/pixel/skill_titan_grip.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "skill_bark_skin": {
+   "file": "design/export/pixel/skill_bark_skin.png",
+   "frameW": 24,
+   "frameH": 24,
+   "frames": 1
+  },
+  "fx_gs_swing": {
+   "id": "fx_gs_swing",
+   "file": "design/export/pixelfx/fx_gs_swing.png",
+   "frameW": 120,
+   "frameH": 95,
+   "frames": 15,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    41,
+    77
+   ],
+   "light": true,
+   "rot": true,
+   "src": "pixelfx:melee/sword-slash"
+  },
+  "fx_skill_heavy_cleave": {
+   "id": "fx_skill_heavy_cleave",
+   "file": "design/export/pixelfx/fx_skill_heavy_cleave.png",
+   "frameW": 154,
+   "frameH": 97,
+   "frames": 21,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    50,
+    66
+   ],
+   "light": true,
+   "rot": true,
+   "world": 70,
+   "src": "pixelfx:melee/heavy-cleave"
+  },
+  "fx_skill_earth_rend": {
+   "id": "fx_skill_earth_rend",
+   "file": "design/export/pixelfx/fx_skill_earth_rend.png",
+   "frameW": 200,
+   "frameH": 169,
+   "frames": 33,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    94,
+    130
+   ],
+   "light": true,
+   "world": 70,
+   "src": "pixelfx:impacts/ground-slam"
+  },
+  "fx_skill_whirlwind_blade": {
+   "id": "fx_skill_whirlwind_blade",
+   "file": "design/export/pixelfx/fx_skill_whirlwind_blade.png",
+   "frameW": 192,
+   "frameH": 76,
+   "frames": 17,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    88,
+    49
+   ],
+   "light": true,
+   "world": 56,
+   "src": "pixelfx:melee/spin-slash"
+  },
+  "fx_skill_iron_stance": {
+   "id": "fx_skill_iron_stance",
+   "file": "design/export/pixelfx/fx_skill_iron_stance.png",
+   "frameW": 54,
+   "frameH": 59,
+   "frames": 36,
+   "fps": 15,
+   "loop": true,
+   "px": 1,
+   "pivot": [
+    27,
+    51
+   ],
+   "light": true,
+   "src": "pixelfx:holy/divine-shield"
+  },
+  "fx_skill_forest_judgment": {
+   "id": "fx_skill_forest_judgment",
+   "file": "design/export/pixelfx/fx_skill_forest_judgment.png",
+   "frameW": 182,
+   "frameH": 176,
+   "frames": 36,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    91,
+    148
+   ],
+   "light": true,
+   "world": 90,
+   "src": "pixelfx:holy/smite"
+  },
+  "fx_gs_shock": {
+   "id": "fx_gs_shock",
+   "file": "design/export/pixelfx/fx_gs_shock.png",
+   "frameW": 122,
+   "frameH": 45,
+   "frames": 15,
+   "fps": 20,
+   "loop": false,
+   "px": 1,
+   "pivot": [
+    61,
+    24
+   ],
+   "light": true,
+   "world": 60,
+   "src": "pixelfx:shock-ring"
+  },
+  "fx_gs_aura": {
+   "id": "fx_gs_aura",
+   "file": "design/export/pixelfx/fx_gs_aura.png",
+   "frameW": 32,
+   "frameH": 41,
+   "frames": 24,
+   "fps": 15,
+   "loop": true,
+   "px": 1,
+   "pivot": [
+    18,
+    36
+   ],
+   "light": true,
+   "src": "pixelfx:body-aura"
+  }
+ }
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "skill_fork_shot",
+    "file": "design/export/skill_fork_shot.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_homing_arrow",
+    "file": "design/export/skill_homing_arrow.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_dew_burst",
+    "file": "design/export/skill_dew_burst.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_vine_net",
+    "file": "design/export/skill_vine_net.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_star_fall",
+    "file": "design/export/skill_star_fall.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_echo_draw",
+    "file": "design/export/skill_echo_draw.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_grove_wisp",
+    "file": "design/export/skill_grove_wisp.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_dew_slash",
+    "file": "design/export/skill_dew_slash.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_venom_leaf",
+    "file": "design/export/skill_venom_leaf.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_boomerang_scythe",
+    "file": "design/export/skill_boomerang_scythe.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_moon_cut",
+    "file": "design/export/skill_moon_cut.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_gale_step",
+    "file": "design/export/skill_gale_step.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_mist_twin",
+    "file": "design/export/skill_mist_twin.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "skill_storm_eye",
+    "file": "design/export/skill_storm_eye.png",
+    "frameW": 32,
+    "frameH": 32,
+    "frames": 1
+  },
+  {
+    "id": "fx_skill_vine_net",
+    "file": "design/export/fx_skill_vine_net.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_homing_arrow",
+    "file": "design/export/fx_skill_homing_arrow.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_star_fall",
+    "file": "design/export/fx_skill_star_fall.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 8,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_dew_slash",
+    "file": "design/export/fx_skill_dew_slash.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_venom_leaf",
+    "file": "design/export/fx_skill_venom_leaf.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 4,
+    "fps": 12,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_boomerang_scythe",
+    "file": "design/export/fx_skill_boomerang_scythe.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_storm_eye",
+    "file": "design/export/fx_skill_storm_eye.png",
+    "frameW": 192,
+    "frameH": 192,
+    "frames": 8,
+    "fps": 14,
+    "loop": true,
+    "blend": "lighter"
+  },
+  {
+    "id": "fx_skill_grove_wisp",
+    "file": "design/export/fx_skill_grove_wisp.png",
+    "frameW": 128,
+    "frameH": 128,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "blend": "lighter"
+  },
+  {
+    "id": "grove_wisp_idle",
+    "file": "design/export/grove_wisp_idle.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "id": "grove_wisp_atk",
+    "file": "design/export/grove_wisp_atk.png",
+    "frameW": 72,
+    "frameH": 72,
+    "frames": 4,
+    "fps": 16,
+    "loop": false
+  }
+]
